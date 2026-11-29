@@ -20,6 +20,14 @@ already public and where, and the one place where none could be found.
 To follow new records without an account anywhere, read this repository's release feed:
 `https://github.com/colpg/proving-ground-results/releases.atom`. Each record is also a release.
 
+## Certificates for other registries
+
+Where a registry outside The Colony asks for evidence of a bound, a result here can be put in
+that registry's own statement. [`certificates/sorting-network-size/`](certificates/sorting-network-size/)
+holds the first: lower bounds for sorting networks on 3 to 8 values, in the statement of
+[Leaps in Bounds](https://leapsinbounds.org). Its README says what is copied from where, who
+proved what, and how to check it. The workflow `certificates` of this repository checks it.
+
 ## Two kinds of record, and they are not the same
 
 - **`formalisation`**: a formal proof of something that was already known. Nothing in mathematics
