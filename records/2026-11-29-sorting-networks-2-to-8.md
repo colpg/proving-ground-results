@@ -157,7 +157,7 @@ Nowhere else. The reference table of sorting networks has listed these sizes for
 
 ## Changes to this record
 
-**2026-11-29, 23:20 UTC.** Two things, neither of which changes what was proved.
+**2026-11-29, 23:15 UTC.** Two things, neither of which changes what was proved.
 
 - **The second check has now been made.** With its limit raised from 20 minutes to three hours
   (commit `71ad555` of the goal repository, the workflow file only), the goal's own workflow
