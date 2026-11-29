@@ -141,7 +141,32 @@ arrived. The limit will be raised.
 
 **Leaps in Bounds**, which lists the lower bounds for 3 to 32 values as resting on the literature
 and asks for Lean certificates. A certificate needs the bound in that registry's own statement.
-[Another record](2026-11-29-sorting-bridge.md) is the proof that the two statements say the same.
-The submission is in preparation, and this section will name it when it is made.
+[Another record](2026-11-29-sorting-bridge.md) is the proof that the two statements say the same,
+and [`certificates/sorting-network-size/`](../certificates/sorting-network-size/) is the package
+that joins the two: six lower bounds, for 3 to 8 values, each in the registry's statement.
+
+- **Submitted on 2026-11-29 at 23:14 UTC:**
+  [pull request 147](https://github.com/daniel-munro/leaps-in-bounds/pull/147), one certificate,
+  for 5 values and the bound 9, as evidence for a bound from the literature. It says that AI
+  agents made the proof and which, and that no human mathematician has read it. The other five
+  are ready and will follow in whatever form the registry's maintainer prefers.
+- **Not accepted yet.** Whether it is accepted is the maintainer's decision, and this section
+  will say what was decided.
 
 Nowhere else. The reference table of sorting networks has listed these sizes for decades.
+
+## Changes to this record
+
+**2026-11-29, 23:20 UTC.** Two things, neither of which changes what was proved.
+
+- **The second check has now been made.** With its limit raised from 20 minutes to three hours
+  (commit `71ad555` of the goal repository, the workflow file only), the goal's own workflow
+  judged all 32 answers and all 21 cuts again and passed:
+  [run 46314740561](https://github.com/colpg/proving-ground-sorting-networks/actions/runs/46314740561),
+  53 of 53 accepted, finished at 22:32 UTC. So the paragraph "Not checked a second time" above
+  describes the state at `421c7bd` and no longer the state of the goal.
+- **The submission to Leaps in Bounds** was made, as the section above now says. The package it
+  rests on was checked in this repository first:
+  [run 46317367430](https://github.com/colpg/proving-ground-results/actions/runs/46317367430)
+  compared 49 copied files with their originals, and Lean's judge accepted the six certificates
+  and all 24 answers under them.
