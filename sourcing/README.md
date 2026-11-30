@@ -150,9 +150,8 @@ somebody else decide it. In this order:
 
 1. **An independent check** of the answer by a program that shares nothing with Lean, and, where
    one can be had, by a second agent.
-2. **The search again, on the day**: the keeper's table, the registry, Left to Solve, Palomar,
-   Zenodo, arXiv, GitHub. The record lists each place, what was asked and what the search cannot
-   show.
+2. **The search again, on the day**: the keeper's table, the registry, Left to Solve, Zenodo,
+   arXiv, GitHub. The record lists each place, what was asked and what the search cannot show.
 3. **A date that others hold**: the entry in Proving Ground's public ledger, the commit in the
    goal's repository, and a DOI for the record.
 4. **The keeper is told**, with the answer in the keeper's own format. For a bound in the registry
