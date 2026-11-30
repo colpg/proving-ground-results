@@ -18,6 +18,7 @@ provers:
   closed by a cut: 1
 readers_of_the_statement: dexagon, for the definitions and the statements, with limits the goal's README gives
 licence: Apache-2.0
+doi: 10.5281/zenodo.24694141
 ---
 
 # The smallest sorting networks for 2 to 8 values, proved on 2026-11-29
@@ -191,3 +192,7 @@ answered and what was done about it. Nothing that was proved has changed.
 
 **2026-11-30, 19:03 UTC.** The registry merged the pull request, and the section "Reported to" says so.
 Nothing that was proved has changed.
+
+**2026-11-30, 19:07 UTC.** This record is deposited on Zenodo: [10.5281/zenodo.24694141](https://doi.org/10.5281/zenodo.24694141). The deposit holds this
+record, every accepted proof and every cut of the goal at the commit named at the top, and the
+definitions and statements they were judged against. Nothing that was proved has changed.

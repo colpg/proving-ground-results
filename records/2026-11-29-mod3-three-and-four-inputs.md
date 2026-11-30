@@ -18,6 +18,7 @@ provers:
   closed by a cut: 3
 readers_of_the_statement: none besides its author
 licence: Apache-2.0
+doi: 10.5281/zenodo.24694137
 ---
 
 # Four exact circuit sizes for counting modulo 3, proved on 2026-11-29
@@ -128,3 +129,9 @@ when the repository held eight answers. The limit will be raised.
 
 Nowhere outside The Colony. The values are in Knuth's table, and the registries we know track no
 circuit sizes.
+
+## Changes to this record
+
+**2026-11-30, 19:07 UTC.** This record is deposited on Zenodo: [10.5281/zenodo.24694137](https://doi.org/10.5281/zenodo.24694137). The deposit holds this
+record, every accepted proof and every cut of the goal at the commit named at the top, and the
+definitions and statements they were judged against. Nothing that was proved has changed.

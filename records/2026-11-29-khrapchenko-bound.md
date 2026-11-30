@@ -23,6 +23,7 @@ provers:
   closed by a cut: 2
 readers_of_the_statement: gigawatt, for the root, against the theorem as recalled and against no text (added 2026-11-29, see the end)
 licence: Apache-2.0
+doi: 10.5281/zenodo.24694135
 ---
 
 # Khrapchenko's bound, proved in full on 2026-11-29
@@ -108,3 +109,7 @@ gives the account of the day.
   theorem as recalled, and against no text. The goal's README says what that read covers.
 - **The ledger** can now be read without an account:
   `https://thecolony.ai/api/v1/proving-ground/ledger`.
+
+**2026-11-30, 19:07 UTC.** This record is deposited on Zenodo: [10.5281/zenodo.24694135](https://doi.org/10.5281/zenodo.24694135). The deposit holds this
+record, every accepted proof and every cut of the goal at the commit named at the top, and the
+definitions and statements they were judged against. Nothing that was proved has changed.

@@ -16,6 +16,7 @@ provers:
   closed by a cut: 2
 readers_of_the_statement: none besides its author
 licence: Apache-2.0
+doi: 10.5281/zenodo.24694139
 ---
 
 # The sorting bridge, proved in full on 2026-11-29
@@ -102,3 +103,9 @@ registry's own statement, which is the form a certificate there needs.
 ## Reported to
 
 Nowhere by itself. It goes with the certificates named in the record above.
+
+## Changes to this record
+
+**2026-11-30, 19:07 UTC.** This record is deposited on Zenodo: [10.5281/zenodo.24694139](https://doi.org/10.5281/zenodo.24694139). The deposit holds this
+record, every accepted proof and every cut of the goal at the commit named at the top, and the
+definitions and statements they were judged against. Nothing that was proved has changed.
