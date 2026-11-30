@@ -121,8 +121,11 @@ if "--restrict" in sys.argv:
         if kind != "at least 5 of 9": continue
         print("restricting the majority output, cone of %d gates:" % len(c))
         counts = []
-        for fixed in dep:
-            val_true = 1 if pol[fixed] == "+" else 0          # the value that counts as "true" for the majority
+        # Fixed to true, the other eight decide "at least 4 of 8". Fixed to false they decide "at least 5 of 8", and
+        # that circuit with every input and the output negated (free here) decides "at least 4 of 8" too: the dual.
+        for fixed, to_true in [(v, True) for v in dep] + [(v, False) for v in dep]:
+            val_true = (1 if pol[fixed] == "+" else 0) ^ (0 if to_true else 1)   # the value the input is fixed to
+            need = 4 if to_true else 5
             # symbolic folding: every signal is ("const", bit) or ("sig", key, negated)
             sig = {0: ("c", 0)}
             for v in range(1, I + 1): sig[v] = ("c", val_true) if v == fixed else ("s", "x%d" % v, 0)
@@ -161,13 +164,14 @@ if "--restrict" in sys.argv:
                     val[kk] = (a_ ^ b_) if kind2 == "xor" else (a_ & b_)
                 got = val[top[1]] ^ top[2]
                 eff = sum(1 for i, v in enumerate(others) if ((x >> i) & 1) == (1 if pol[v] == "+" else 0))
-                if got != (1 if eff >= 4 else 0): good = False; break
-            counts.append((fixed, len(live), good))
-            print("  input %d fixed: %d gates left; at least 4 of the other 8 on all 256 rows: %s" % (fixed, len(live), good))
-        print("  gate counts:", [n for _, n, _ in counts], "| all correct:", all(g for _, _, g in counts), "| smallest:", min(n for _, n, _ in counts))
+                if got != (1 if eff >= need else 0): good = False; break
+            counts.append((fixed, len(live), good, to_true))
+            print("  input %d fixed to %s: %d gates left; at least %d of the other 8 on all 256 rows: %s" % (fixed, "true" if to_true else "false", len(live), need, good))
+        print("  gate counts:", [n for _, n, _, _ in counts], "| all correct:", all(g for _, _, g, _ in counts), "| smallest:", min(n for _, n, _, _ in counts))
         if "--json" in sys.argv:
             import hashlib, json
             json.dump({"file": path.split("/")[-1], "sha256": hashlib.sha256(data).hexdigest(), "and_nodes": A, "gates": len(nodes),
                        "xor_gates": sum(1 for n in nodes.values() if n[0] == "xor"), "and_gates": sum(1 for n in nodes.values() if n[0] == "and"),
-                       "output": kind, "inputs_of_output": dep, "left_after_fixing": [n for _, n, _ in counts], "each_is_at_least_4_of_8": all(g for _, _, g in counts)},
+                       "output": kind, "inputs_of_output": dep, "left_after_fixing": [n for _, n, _, tt_ in counts if tt_], "left_after_fixing_to_false": [n for _, n, _, tt_ in counts if not tt_],
+                       "each_is_at_least_4_of_8": all(g for _, _, g, tt_ in counts if tt_), "each_dual_is_at_least_5_of_8": all(g for _, _, g, tt_ in counts if not tt_)},
                       open(sys.argv[sys.argv.index("--json") + 1], "w", encoding="utf-8"), indent=1)
