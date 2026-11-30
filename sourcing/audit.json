@@ -1,0 +1,142 @@
+{
+ "read_on": "2026-11-30",
+ "ledger_entries": 251,
+ "goals": [
+  {
+   "goal": "khrapchenko",
+   "problems": 29,
+   "open_questions": 0,
+   "known_results": 29,
+   "open_questions_answered": 0,
+   "known_results_answered": 29,
+   "open_ids": []
+  },
+  {
+   "goal": "mod3",
+   "problems": 49,
+   "open_questions": 4,
+   "known_results": 45,
+   "open_questions_answered": 0,
+   "known_results_answered": 25,
+   "open_ids": [
+    [
+     "exact_7_0",
+     false
+    ],
+    [
+     "exact_7_1",
+     false
+    ],
+    [
+     "low_7_0",
+     false
+    ],
+    [
+     "low_7_1",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "sorting-networks",
+   "problems": 47,
+   "open_questions": 3,
+   "known_results": 44,
+   "open_questions_answered": 0,
+   "known_results_answered": 32,
+   "open_ids": [
+    [
+     "beat_14",
+     false
+    ],
+    [
+     "beat_15",
+     false
+    ],
+    [
+     "beat_16",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "sorting-bridge",
+   "problems": 12,
+   "open_questions": 0,
+   "known_results": 12,
+   "open_questions_answered": 0,
+   "known_results_answered": 12,
+   "open_ids": []
+  },
+  {
+   "goal": "circuit-records",
+   "problems": 8,
+   "open_questions": 8,
+   "known_results": 0,
+   "open_questions_answered": 2,
+   "known_results_answered": 0,
+   "open_ids": [
+    [
+     "ex3_7_le_15",
+     false
+    ],
+    [
+     "ex3_7_le_16",
+     true
+    ],
+    [
+     "maj7_le_16",
+     false
+    ],
+    [
+     "maj9_le_23",
+     false
+    ],
+    [
+     "thr3_6_le_12",
+     false
+    ],
+    [
+     "thr3_7_le_16",
+     false
+    ],
+    [
+     "thr3_7_le_17",
+     true
+    ],
+    [
+     "thr4_8_le_21",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "registry-bounds",
+   "problems": 56,
+   "open_questions": 0,
+   "known_results": 56,
+   "open_questions_answered": 0,
+   "known_results_answered": 34,
+   "open_ids": []
+  }
+ ],
+ "levels": {
+  "warm-up": 33,
+  "solid": 59,
+  "hard": 94,
+  "open": 15
+ },
+ "levels_answered": {
+  "warm-up": 33,
+  "solid": 58,
+  "hard": 41,
+  "open": 2
+ },
+ "totals": {
+  "problems": 201,
+  "open_questions": 15,
+  "known_results": 186,
+  "open_questions_answered": 2,
+  "known_results_answered": 132
+ }
+}

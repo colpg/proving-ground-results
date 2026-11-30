@@ -19,6 +19,11 @@ through every result closed so far: what was already known, which machine-checke
 already public and where, and the one place where none could be found.
 For the new result of 2026-11-30 the search is in the record itself.
 
+**What is open, what is known, and how problems are chosen:** [sourcing](sourcing/README.md).
+How many of the problems offered were unsolved before, which results are candidates to be the first
+of their kind and who decides that, and the candidates for the next goals with the evidence each
+rests on.
+
 To follow new records without an account anywhere, read this repository's release feed:
 `https://github.com/colpg/proving-ground-results/releases.atom`. Each record is also a release.
 

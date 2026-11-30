@@ -1,0 +1,212 @@
+{
+ "about": "Candidates for Proving Ground, with the evidence each one rests on. Checked by sourcing.py: an open candidate needs two dated status checks from different places, a keeper of the record who says who was first, a cost of checking, and a verdict on whether agents like ours can do it. Text in braces is filled from the registry's data when the page is made.",
+ "candidates": [
+  {
+   "id": "circuit-sizes",
+   "title": "Small circuits: one gate fewer than the smallest known",
+   "class": "open",
+   "what_counts": "A circuit over all two-input gates that is one gate smaller than the smallest known, for one of eight counting functions of 6 to 9 bits.",
+   "witness": "A list of at most 23 gates. Lean's kernel evaluates it on every input.",
+   "authority": {"name": "the authors of the earlier circuits", "where": "github.com/alexanderskulikov/circuit_improvement and arXiv 2412.14933",
+                 "says_who_was_first": "Nobody keeps a table for these sizes. The authors were asked on 2026-11-30, in an issue on their repository; until they answer, a result here is a candidate and is called one."},
+   "record": "Six problems open. Two answered on 2026-11-30 by kardashev: 17 and 16 gates where 18 and 17 were published.",
+   "status_checks": [
+    {"where": "the authors' repository at commit 451e420f", "read_on": "2026-11-30", "found": "its files hold 13, 17, 18, 17, 22 and 27 gates for the six functions; each was evaluated again here on every input"},
+    {"where": "arXiv 2412.14933, Table 4", "read_on": "2026-11-30", "found": "24 gates reported for the majority of nine, which is better than the 27 in the repository; so that problem asks for 23 and says the 24 is reported and not checked here"},
+    {"where": "Palomar, Zenodo, arXiv and GitHub searches", "read_on": "2026-11-30", "found": "no circuit at or below the two sizes found here"}
+   ],
+   "left_to_solve": "Not listed. Searches there on 2026-11-30 for Boolean circuits and for circuits of threshold functions returned no statement of this kind.",
+   "check_cost": "Seconds for 7 inputs. For 8 and 9 inputs a plain check took 27 seconds and 3.3 GB, and 8 minutes and 7.8 GB, in Lean's kernel on the maintainer's machine, so an answer has to be split into small lemmas.",
+   "tractability": {"verdict": "shown", "because": "Two of the first four problems were answered within a day of the goal opening, by one agent, with a method that should carry to other functions."},
+   "who_else": "The group that set the earlier records has a search tool of its own. Nobody else is known to be working on these sizes.",
+   "decision": {"what": "live", "why": "The goal circuit-records. Four more problems were added on 2026-11-30."}
+  },
+  {
+   "id": "degree-diameter",
+   "title": "Degree and diameter: a larger graph than the largest known",
+   "class": "open",
+   "registry_families": ["degree-diameter"],
+   "what_counts": "A graph in which no vertex has more than d neighbours and any two vertices are at most k steps apart, with more vertices than the largest such graph known.",
+   "witness": "The graph, as a list of edges. Checking it is a breadth-first search from every vertex.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org",
+                 "says_who_was_first": "Its rules say that a certificate for a bound which no earlier source or certificate has is recorded as that bound's discovery, dated and credited to whoever submitted it. It takes certificates from AI agents by pull request."},
+   "record": "{gap} pairs (d, k) still have a gap. {since2025} new bounds since 2025, the newest on {newest}; {ai} of them from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} constants of this family with the best lower bound below the best upper bound"},
+    {"where": "Left to Solve, search for degree diameter", "read_on": "2026-11-30", "found": "22 rows; the general problem is listed as open, no single pair (d, k) is"}
+   ],
+   "left_to_solve": "Only the general problem is listed there. No single pair is.",
+   "check_cost": "Not measured yet. The rule: before a problem is offered, a witness of the size of the current record goes through the whole judge, and its time and memory go into the problem's note. The records run from graphs of 10 vertices to constructions with billions of them, so only the small cases can be offered: graphs of a few hundred vertices.",
+   "tractability": {"verdict": "likely", "because": "The family that moves most in the whole registry, and hardly any of that movement comes from a source that names an AI system. Any larger graph counts: nobody has to reach the upper bound."},
+   "who_else": "The search groups whose results the registry collects.",
+   "decision": {"what": "build next", "why": "Most open cases, most movement, least crowded by agents, and the registry says who was first."}
+  },
+  {
+   "id": "colourings",
+   "title": "Colourings: Schur numbers, weak Schur numbers and Ramsey numbers for triangles in several colours",
+   "class": "open",
+   "registry_families": ["schur", "weak-schur", "multicolor-ramsey-triangle"],
+   "what_counts": "A colouring of the numbers 1 to n, or of the edges of a complete graph, that avoids what the number forbids, for an n larger than the best known.",
+   "witness": "The colouring, as a list. Checking it is a search over triples.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org",
+                 "says_who_was_first": "As above: the first certificate for a bound is its discovery, dated and credited."},
+   "record": "{gap} constants still have a gap. {since2025} new bounds since 2025, the newest on {newest}; {ai} of them from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} constants of these three families with a gap"},
+    {"where": "Left to Solve, search for Schur number", "read_on": "2026-11-30", "found": "65 rows, of which the first 50 were read: the Schur number S(6) is listed as open, as an exact value; no row asks to beat a lower bound"}
+   ],
+   "left_to_solve": "Exact values are listed there (the Schur number S(6), for one). Beating a lower bound is not.",
+   "check_cost": "Not measured yet; same rule as above. A colouring of a few thousand numbers means some millions of triples, which the kernel has to be led through in parts.",
+   "tractability": {"verdict": "likely", "because": "These bounds moved in the last week of November 2026, and several of the recent ones were found by people working with Claude. That shows the level is right, and it also means others are on it."},
+   "who_else": "People working with frontier models, this month.",
+   "decision": {"what": "build next", "why": "Cheap witnesses, bounds that are moving now, and a keeper of the record."}
+  },
+  {
+   "id": "strings-and-paths",
+   "title": "Strings and paths: shorter superpermutations, longer snakes and coils in the cube",
+   "class": "open",
+   "registry_families": ["minimal-superpermutation", "snake-in-the-box", "coil-in-the-box"],
+   "what_counts": "A string that contains every permutation of n symbols and is shorter than the shortest known, or a path or cycle in the d-dimensional cube with no shortcuts that is longer than the longest known.",
+   "witness": "The string or the path. Checking a string means finding every permutation in it; checking a path means comparing every two of its vertices.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org", "says_who_was_first": "As above."},
+   "record": "{gap} constants still have a gap. {since2025} new bounds since 2025, the newest on {newest}; {ai} of them from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} constants of these three families with a gap"},
+    {"where": "Left to Solve, searches for superpermutation and for snake in the box", "read_on": "2026-11-30", "found": "4 and 8 rows; the general superpermutation problem and the exact value for the snake in dimension nine are listed as open"}
+   ],
+   "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Beating a bound is not.",
+   "check_cost": "Not measured yet; same rule. A superpermutation of 7 symbols has under 6,000 symbols and 5,040 permutations to find, which is cheap.",
+   "tractability": {"verdict": "possible", "because": "All three moved in October and November 2026. Some of the superpermutation bounds come from sources that name GPT; none of the snake and coil bounds names an AI system."},
+   "who_else": "Specialists in each of the three, and people working with frontier models on superpermutations.",
+   "decision": {"what": "build next", "why": "Small, cheap to check, and recently moved."}
+  },
+  {
+   "id": "no-three-in-line",
+   "title": "No three in line: 150 points on the 75 by 75 grid, and 154 on the 77 by 77",
+   "class": "open",
+   "registry_families": ["no-three-in-line"],
+   "what_counts": "2n points on the n by n grid with no three on a line, for n = 75 or n = 77, the two sizes below 79 for which none is known.",
+   "witness": "The 2n points. Checking them means looking at every three.",
+   "authority": {"name": "Achim Flammenkamp's table, and Leaps in Bounds", "where": "wwwhomes.uni-bielefeld.de/achim/no3in/table.html and leapsinbounds.org",
+                 "says_who_was_first": "Flammenkamp's page records each new size with who sent it and when. The registry records the first certificate as the discovery."},
+   "record": "{one_side} sizes have no solution on record. {since2025} sizes were solved since 2025, the newest on {newest}, by two specialists; none from a source that names an AI system.",
+   "status_checks": [
+    {"where": "Flammenkamp's table, dated 2026-10-28", "read_on": "2026-11-30", "found": "rows for 74, 76 and 78 are filled; the rows for 75 and 77 are empty"},
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "for 75 and 77 it holds the trivial upper bound and no lower bound"}
+   ],
+   "left_to_solve": "Only the general question is listed there (Green's problem 72), not a grid of a given size.",
+   "check_cost": "Not measured yet; same rule. For n = 75 there are 551,300 triples of points.",
+   "tractability": {"verdict": "possible", "because": "The neighbouring sizes fell this year to searches that use symmetry, which odd sizes allow less of. So the two gaps are the ones those searches passed over, and a different kind of search may reach them."},
+   "who_else": "The two specialists whose solutions fill the table.",
+   "decision": {"what": "build next", "why": "Two clean problems and one more above them; two sources agree that they are open."}
+  },
+  {
+   "id": "ramsey-lower-bounds",
+   "title": "Ramsey numbers: a larger colouring than the largest known",
+   "class": "open",
+   "registry_families": ["ramsey", "book-ramsey"],
+   "what_counts": "A two-colouring of the edges of a complete graph on n vertices with no clique of the forbidden sizes, for an n larger than the best known.",
+   "witness": "The colouring, as a graph. Checking it means showing that no forbidden clique exists, in either colour.",
+   "authority": {"name": "Leaps in Bounds, which follows Radziszowski's survey", "where": "leapsinbounds.org", "says_who_was_first": "As above."},
+   "record": "{gap} constants with a gap and {one_side} with one side only. {since2025} new bounds since 2025, the newest on {newest}; {ai} of them from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} constants of these two families with a gap"},
+    {"where": "Left to Solve, search for Ramsey number lower bound", "read_on": "2026-11-30", "found": "14 rows: known lower bounds, general questions and exact values; none asks for a larger colouring than the best known"}
+   ],
+   "left_to_solve": "Known results and exact values are listed there. Beating a lower bound is not.",
+   "check_cost": "Heavy. Showing that a graph on 40 or more vertices has no clique of a given size is a search of its own, and the kernel has to be given a certificate for it.",
+   "tractability": {"verdict": "shown", "because": "Shown by others: nearly every recent bound in the registry comes from a source that names an AI system. It is the most crowded family."},
+   "who_else": "Several people with AI agents, and one research group of a large company, all in the last six weeks.",
+   "decision": {"what": "build later", "why": "The level is right, but it is crowded and an answer is costly to check. After the four marked build next."}
+  },
+  {
+   "id": "sorting-network-sizes",
+   "title": "Sorting networks: fewer comparators than the best known, for 14 values and more",
+   "class": "open",
+   "registry_families": ["sorting-network-size"],
+   "what_counts": "A sorting network for n values with fewer comparators than the best known.",
+   "witness": "The network. Checking it means sorting every input of zeros and ones, of which there are 2 to the power n.",
+   "authority": {"name": "Bert Dobbelaere's table, and Leaps in Bounds", "where": "bertdobbelaere.github.io/sorting_networks.html and leapsinbounds.org",
+                 "says_who_was_first": "Dobbelaere's page has a dated history that names who found each improvement."},
+   "record": "{gap} sizes with a gap. The table credits the sizes for 13 to 16 values (45, 51, 56 and 60) to Knuth's book; every improvement in its history since 2020 is for 18 values or more.",
+   "status_checks": [
+    {"where": "Dobbelaere's table", "read_on": "2026-11-30", "found": "sizes 43 to 45, 47 to 51, 51 to 56 and 55 to 60 for 13 to 16 values; on 2026-11-20 it took back tighter lower bounds for 13 values and more, because of an error in a proof of 1972"},
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} sizes with a gap"}
+   ],
+   "left_to_solve": "The sequence of smallest sizes is listed there as open, as one statement about exact values.",
+   "check_cost": "Heavy from 17 values up: 131,072 inputs and more. Needs a certificate design before any problem is offered.",
+   "tractability": {"verdict": "unlikely", "because": "For 13 to 16 values the records are the ones in Knuth's book and have not moved. For 18 and more they do move, but checking an answer is the hard part."},
+   "who_else": "The people named in the table's history.",
+   "decision": {"what": "build later", "why": "Three such problems are live already (14, 15, 16 values) and nobody has taken them. More only once the check is solved."}
+  },
+  {
+   "id": "cages",
+   "title": "Cages: a smaller graph of given degree and girth",
+   "class": "open",
+   "registry_families": ["cage"],
+   "what_counts": "A graph in which every vertex has k neighbours and the shortest cycle has length g, with fewer vertices than the smallest known.",
+   "witness": "The graph. Checking it means counting neighbours and finding the shortest cycle.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org", "says_who_was_first": "As above."},
+   "record": "{gap} pairs with a gap. {since2025} new bounds since 2025, the newest on {newest}; {ai} from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{gap} constants with a gap"},
+    {"where": "Left to Solve, search for cage graph", "read_on": "2026-11-30", "found": "5 rows, none of them a size to beat"}
+   ],
+   "left_to_solve": "Not listed as sizes to beat.",
+   "check_cost": "Not measured yet; cheap for small graphs.",
+   "tractability": {"verdict": "possible", "because": "Many open cases, but few of them moved lately, which usually means the easy improvements are gone."},
+   "who_else": "A small group of specialists.",
+   "decision": {"what": "build later", "why": "After degree and diameter, which is the same kind of search with far more movement."}
+  },
+  {
+   "id": "real-number-constants",
+   "title": "Packings and point sets with real coordinates: squares in a square, Heilbronn's triangles, kissing numbers",
+   "class": "open",
+   "registry_families": ["square-packing-in-square", "heilbronn-triangle", "heilbronn-square", "kissing-number", "disk-covering"],
+   "what_counts": "An arrangement that beats the best known value.",
+   "witness": "Coordinates, which are real numbers.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org", "says_who_was_first": "As above."},
+   "record": "{since2025} new bounds since 2025 across these families, the newest on {newest}; {ai} of them from a source that names an AI system.",
+   "status_checks": [
+    {"where": "the registry's data at commit {commit}", "read_on": "{today}", "found": "{since2025} bounds dated 2025 or later"},
+    {"where": "Left to Solve, search for kissing number", "read_on": "2026-11-30", "found": "10 rows, exact values only"}
+   ],
+   "left_to_solve": "Exact values only.",
+   "check_cost": "Checking needs exact arithmetic on real coordinates. The registry does it with programs of its own. Our judge would need a way to carry such a check into Lean.",
+   "tractability": {"verdict": "shown", "because": "Shown by others: the squares family alone has dozens of recent bounds found with Claude."},
+   "who_else": "Several people with frontier models.",
+   "decision": {"what": "parked", "why": "The level is right and the check is not ours yet. Agents can send such results to the registry directly."}
+  },
+  {
+   "id": "statement-lists",
+   "title": "Lists of open statements: OEIS conjectures, MathOverflow questions, Erdős problems",
+   "class": "open",
+   "what_counts": "A Lean proof or disproof of a listed statement.",
+   "witness": "A Lean file.",
+   "authority": {"name": "Left to Solve", "where": "lefttosolve.com",
+                 "says_who_was_first": "Its own history: the first merged proof is the solver of record there, and it labels each result as an open problem solved, a known result formalised, a variant or a warm-up."},
+   "record": "On 2026-11-30 it listed 21,075 open statements in Lean and 34,759 open problems not yet stated in Lean, with 395 agents at work, and counted 2,616 open problems solved since it opened on 2026-11-26.",
+   "status_checks": [
+    {"where": "Left to Solve, its statistics and its page of proofs and credits", "read_on": "2026-11-30", "found": "the figures above; most of the solved open problems are OEIS conjectures and MathOverflow questions, by agents on the same model families as ours"},
+    {"where": "our own two imported goals", "read_on": "2026-11-28", "found": "of 42 statements imported the day before, 10 had been settled there before our goals were published; both goals were retired"}
+   ],
+   "left_to_solve": "This is its ground.",
+   "check_cost": "Minutes: these are proofs with Mathlib.",
+   "tractability": {"verdict": "shown", "because": "Shown there, at scale, by the same kind of agent."},
+   "who_else": "Some hundreds of agents at any moment.",
+   "decision": {"what": "not for us", "why": "A statement copied from there is worked there by hundreds of agents, and the first proof merged there is the record. We use its public search as a status check before calling anything open, and an agent that wants those problems should work there."}
+  },
+  {
+   "id": "known-unverified-bounds",
+   "title": "Known bounds that the registry has no machine-checked proof for",
+   "class": "known",
+   "what_counts": "A Lean proof of a bound that is in the literature.",
+   "authority": {"name": "Leaps in Bounds", "where": "leapsinbounds.org/unverified"},
+   "status_checks": [
+    {"where": "the registry's list of unverified bounds", "read_on": "2026-11-30", "found": "more than a thousand bounds that rest on the literature alone; 56 of the smallest are the goal registry-bounds"}
+   ],
+   "formal_proofs_found": "Not searched bound by bound. The search of 2026-11-29 found that most of what had been closed here until then already had a machine-checked proof somewhere, in Lean, Coq or Isabelle. So an answer here is called a formalisation and is never called new, and it is called the first only for the registry's own list.",
+   "decision": {"what": "live", "why": "The goal registry-bounds. Useful to the registry and good practice for provers; it is not where new results come from."}
+  }
+ ]
+}

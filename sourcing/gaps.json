@@ -1,0 +1,482 @@
+{
+ "registry_commit": "452e0ccfd7b0ce142ec0bdd91331ea91486b3632",
+ "read_on": "2026-11-30",
+ "families": [
+  {
+   "family": "cage",
+   "constants": 252,
+   "integer_valued": 252,
+   "exact": 83,
+   "gap": 169,
+   "one_side_only": 0,
+   "bounds_since_2025": 16,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-06"
+  },
+  {
+   "family": "degree-diameter",
+   "constants": 162,
+   "integer_valued": 162,
+   "exact": 7,
+   "gap": 155,
+   "one_side_only": 0,
+   "bounds_since_2025": 372,
+   "of_them_naming_an_ai": 2,
+   "newest_bound": "2026-11-23"
+  },
+  {
+   "family": "rectilinear-crossing",
+   "constants": 96,
+   "integer_valued": 96,
+   "exact": 24,
+   "gap": 72,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "ramsey",
+   "constants": 74,
+   "integer_valued": 74,
+   "exact": 9,
+   "gap": 60,
+   "one_side_only": 5,
+   "bounds_since_2025": 18,
+   "of_them_naming_an_ai": 15,
+   "newest_bound": "2026-11-11"
+  },
+  {
+   "family": "book-ramsey",
+   "constants": 65,
+   "integer_valued": 65,
+   "exact": 45,
+   "gap": 6,
+   "one_side_only": 14,
+   "bounds_since_2025": 3,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-26"
+  },
+  {
+   "family": "sorting-network-size",
+   "constants": 32,
+   "integer_valued": 32,
+   "exact": 12,
+   "gap": 20,
+   "one_side_only": 0,
+   "bounds_since_2025": 20,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-19"
+  },
+  {
+   "family": "kissing-number",
+   "constants": 24,
+   "integer_valued": 24,
+   "exact": 6,
+   "gap": 18,
+   "one_side_only": 0,
+   "bounds_since_2025": 13,
+   "of_them_naming_an_ai": 2,
+   "newest_bound": "2026-11-14"
+  },
+  {
+   "family": "sorting-network-depth",
+   "constants": 32,
+   "integer_valued": 32,
+   "exact": 17,
+   "gap": 15,
+   "one_side_only": 0,
+   "bounds_since_2025": 2,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2025-11-06"
+  },
+  {
+   "family": "chromatic-number-space",
+   "constants": 11,
+   "integer_valued": 11,
+   "exact": 0,
+   "gap": 11,
+   "one_side_only": 0,
+   "bounds_since_2025": 22,
+   "of_them_naming_an_ai": 2,
+   "newest_bound": "2026-10-11"
+  },
+  {
+   "family": "schur",
+   "constants": 14,
+   "integer_valued": 14,
+   "exact": 5,
+   "gap": 9,
+   "one_side_only": 0,
+   "bounds_since_2025": 22,
+   "of_them_naming_an_ai": 6,
+   "newest_bound": "2026-11-28"
+  },
+  {
+   "family": "weak-schur",
+   "constants": 14,
+   "integer_valued": 13,
+   "exact": 4,
+   "gap": 9,
+   "one_side_only": 0,
+   "bounds_since_2025": 6,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-11-25"
+  },
+  {
+   "family": "multicolor-ramsey-triangle",
+   "constants": 7,
+   "integer_valued": 7,
+   "exact": 1,
+   "gap": 6,
+   "one_side_only": 0,
+   "bounds_since_2025": 5,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-25"
+  },
+  {
+   "family": "coil-in-the-box",
+   "constants": 12,
+   "integer_valued": 12,
+   "exact": 7,
+   "gap": 5,
+   "one_side_only": 0,
+   "bounds_since_2025": 21,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-04"
+  },
+  {
+   "family": "snake-in-the-box",
+   "constants": 13,
+   "integer_valued": 13,
+   "exact": 8,
+   "gap": 5,
+   "one_side_only": 0,
+   "bounds_since_2025": 36,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-11"
+  },
+  {
+   "family": "affine-line-arrangements-general-position",
+   "constants": 12,
+   "integer_valued": 12,
+   "exact": 9,
+   "gap": 0,
+   "one_side_only": 3,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "minimal-superpermutation",
+   "constants": 9,
+   "integer_valued": 9,
+   "exact": 6,
+   "gap": 3,
+   "one_side_only": 0,
+   "bounds_since_2025": 31,
+   "of_them_naming_an_ai": 10,
+   "newest_bound": "2026-11-11"
+  },
+  {
+   "family": "affine-line-arrangements",
+   "constants": 12,
+   "integer_valued": 9,
+   "exact": 7,
+   "gap": 0,
+   "one_side_only": 2,
+   "bounds_since_2025": 1,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-16"
+  },
+  {
+   "family": "cap-set",
+   "constants": 8,
+   "integer_valued": 8,
+   "exact": 6,
+   "gap": 2,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "golomb-ruler",
+   "constants": 30,
+   "integer_valued": 30,
+   "exact": 28,
+   "gap": 2,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "no-three-in-line",
+   "constants": 78,
+   "integer_valued": 78,
+   "exact": 76,
+   "gap": 0,
+   "one_side_only": 2,
+   "bounds_since_2025": 27,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-28"
+  },
+  {
+   "family": "equiangular-lines",
+   "constants": 42,
+   "integer_valued": 42,
+   "exact": 41,
+   "gap": 1,
+   "one_side_only": 0,
+   "bounds_since_2025": 4,
+   "of_them_naming_an_ai": 3,
+   "newest_bound": "2026-11-25"
+  },
+  {
+   "family": "busy-beaver-ones",
+   "constants": 7,
+   "integer_valued": 5,
+   "exact": 5,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 5,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2025-06-25"
+  },
+  {
+   "family": "busy-beaver-shift",
+   "constants": 7,
+   "integer_valued": 5,
+   "exact": 5,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 5,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2025-06-25"
+  },
+  {
+   "family": "circle-in-equilateral",
+   "constants": 15,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "circle-in-square",
+   "constants": 36,
+   "integer_valued": 6,
+   "exact": 6,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "debruijn-newman",
+   "constants": 1,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 1,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-20"
+  },
+  {
+   "family": "disk-covering",
+   "constants": 25,
+   "integer_valued": 2,
+   "exact": 2,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 24,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-14"
+  },
+  {
+   "family": "heilbronn-square",
+   "constants": 34,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 32,
+   "of_them_naming_an_ai": 2,
+   "newest_bound": "2026-10"
+  },
+  {
+   "family": "heilbronn-triangle",
+   "constants": 34,
+   "integer_valued": 1,
+   "exact": 1,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 37,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-11"
+  },
+  {
+   "family": "isosceles-set",
+   "constants": 12,
+   "integer_valued": 12,
+   "exact": 12,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 8,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-02"
+  },
+  {
+   "family": "lebesgue-universal-cover",
+   "constants": 1,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 1,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-06-03"
+  },
+  {
+   "family": "map-folding",
+   "constants": 43,
+   "integer_valued": 43,
+   "exact": 43,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "moser-worm",
+   "constants": 1,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 5,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-09-18"
+  },
+  {
+   "family": "moving-sofa",
+   "constants": 1,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "square-packing-in-square",
+   "constants": 100,
+   "integer_valued": 29,
+   "exact": 29,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 290,
+   "of_them_naming_an_ai": 66,
+   "newest_bound": "2026-11-15"
+  },
+  {
+   "family": "stamp-folding",
+   "constants": 29,
+   "integer_valued": 29,
+   "exact": 29,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
+   "family": "tammes",
+   "constants": 29,
+   "integer_valued": 4,
+   "exact": 4,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 1,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-09-30"
+  },
+  {
+   "family": "van-der-waerden",
+   "constants": 53,
+   "integer_valued": 7,
+   "exact": 7,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 22,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-11-25"
+  }
+ ],
+ "months": [
+  {
+   "month": "2026-01",
+   "sources_giving_a_bound": 5,
+   "of_them_naming_an_ai": 0
+  },
+  {
+   "month": "2026-02",
+   "sources_giving_a_bound": 6,
+   "of_them_naming_an_ai": 1
+  },
+  {
+   "month": "2026-03",
+   "sources_giving_a_bound": 5,
+   "of_them_naming_an_ai": 1
+  },
+  {
+   "month": "2026-04",
+   "sources_giving_a_bound": 1,
+   "of_them_naming_an_ai": 0
+  },
+  {
+   "month": "2026-05",
+   "sources_giving_a_bound": 2,
+   "of_them_naming_an_ai": 0
+  },
+  {
+   "month": "2026-06",
+   "sources_giving_a_bound": 15,
+   "of_them_naming_an_ai": 1
+  },
+  {
+   "month": "2026-07",
+   "sources_giving_a_bound": 24,
+   "of_them_naming_an_ai": 2
+  },
+  {
+   "month": "2026-08",
+   "sources_giving_a_bound": 37,
+   "of_them_naming_an_ai": 4
+  },
+  {
+   "month": "2026-09",
+   "sources_giving_a_bound": 57,
+   "of_them_naming_an_ai": 9
+  },
+  {
+   "month": "2026-10",
+   "sources_giving_a_bound": 81,
+   "of_them_naming_an_ai": 11
+  },
+  {
+   "month": "2026-11",
+   "sources_giving_a_bound": 42,
+   "of_them_naming_an_ai": 8
+  }
+ ],
+ "open_constants": 594
+}
