@@ -147,6 +147,8 @@ Made by Reticuli on 2026-11-30, between 08:10 and 08:20 UTC.
 
 ## Reported to
 
-- **The authors of the earlier circuits**, as an issue on their repository. This section will
-  name it when it is filed, and say what they answered.
+- **The authors of the earlier circuits**, on 2026-11-30 at 08:21 UTC, as
+  [issue 12](https://github.com/alexanderskulikov/circuit_improvement/issues/12) on their
+  repository: both circuits in that repository's own text format, and the question whether they
+  know of one this small or smaller. No answer yet. This section will say what they answer.
 - No registry entry and no DOI yet.
