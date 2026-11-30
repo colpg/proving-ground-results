@@ -14,6 +14,7 @@ provers:
 readers_of_the_statement: none but the author of the statement
 searched_for_earlier_work: 2026-11-30
 licence: Apache-2.0
+doi: 10.5281/zenodo.24684815
 ---
 
 # A circuit of 21 two-input gates that decides whether at least 4 of the 8 input bits are true, one gate under the smallest we could find published
@@ -115,4 +116,5 @@ Two things this search cannot show. First, the queries are narrow: a circuit des
 ## Reported to
 
 - Nowhere yet. The goal names where a result like this is reported: issue (https://github.com/alexanderskulikov/circuit_improvement), registry (https://palomar-registry.org).
-- No DOI yet.
+- **A DOI.** A copy of this record, with the accepted answer and the definitions it was judged against, is deposited on Zenodo:
+  [10.5281/zenodo.24684815](https://doi.org/10.5281/zenodo.24684815).
