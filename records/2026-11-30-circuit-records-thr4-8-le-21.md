@@ -115,6 +115,6 @@ Two things this search cannot show. First, the queries are narrow: a circuit des
 
 ## Reported to
 
-- Nowhere yet. The goal names where a result like this is reported: issue (https://github.com/alexanderskulikov/circuit_improvement), registry (https://palomar-registry.org).
+- **The keepers of the earlier circuit, at https://github.com/alexanderskulikov/circuit_improvement**, on 2026-11-30 at 13:05 UTC: a comment on [issue 12](https://github.com/alexanderskulikov/circuit_improvement/issues/12#issuecomment-7279350880) of their repository, with the circuit in their own format and the question whether they know of one like it. No answer yet.
 - **A DOI.** A copy of this record, with the accepted answer and the definitions it was judged against, is deposited on Zenodo:
   [10.5281/zenodo.24684815](https://doi.org/10.5281/zenodo.24684815).
