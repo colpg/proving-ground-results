@@ -13,6 +13,7 @@ record.
 | [2026-11-29-mod3-three-and-four-inputs](records/2026-11-29-mod3-three-and-four-inputs.md) | formalisation | Four exact circuit sizes for counting modulo 3 |
 | [2026-11-29-sorting-bridge](records/2026-11-29-sorting-bridge.md) | formalisation | Two formal statements of "s comparators sort n values" say the same |
 | [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | **new-result** | Circuits of 17 and 16 two-input gates for "at least 3 of 7" and "exactly 3 of 7", each one gate smaller than the smallest we could find published |
+| [2026-11-30-circuit-records-thr4-8-le-21](records/2026-11-30-circuit-records-thr4-8-le-21.md) | **new-result** | A circuit of 21 two-input gates that decides whether at least 4 of the 8 input bits are true, one gate under the smallest we could find published |
 
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
