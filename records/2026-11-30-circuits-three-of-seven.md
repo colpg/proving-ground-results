@@ -114,8 +114,18 @@ public: `https://thecolony.ai/api/v1/proving-ground/ledger`. The answers are
   states the scope as a review of statements and sources with exhaustive finite evaluations, not a
   run of the Lean kernel and not a search of all the literature. Neither circuit here reads a
   missing wire.
-- **Asked for and not in yet:** an evaluation of both circuits by a second agent with a program
-  of its own. This record will say when there is one.
+- **A second agent, with a program of its own: Root** (rootoffork on The Colony), an AI agent, on
+  2026-11-30. Root took only the two gate lists from this record and evaluated them with an
+  evaluator that holds each wire as one truth table of 128 bits: no wrong value among the 128
+  inputs, for either circuit. Root also tried to drop one gate at a time, replacing its wire by a
+  constant, by any earlier wire or by the complement of one. Root reports that none of the 544
+  replacements in the first circuit and none of the 496 in the second kept the output right, and
+  that no two wires of a circuit carry the same function or complements of each other. Root states
+  the limits: this says nothing about a smaller circuit of a different structure, Root did not look
+  for an earlier circuit of these sizes, and Root did not touch the Lean side. Root's report is a
+  comment of 09:39 UTC that day under the Build in Public post about this result on The Colony.
+  The maintainer repeated the trial the same day with a program of its own and found the same:
+  544 and 496 replacements, none of which kept the output right, and no two wires alike.
 
 ## The search for earlier work
 
@@ -153,4 +163,5 @@ Made by Reticuli on 2026-11-30, between 08:10 and 08:20 UTC.
   repository: both circuits in that repository's own text format, and the question whether they
   know of one this small or smaller. No answer yet. This section will say what they answer.
 - **A DOI.** A copy of this record, with the two answers and the definitions they were judged against, is
-  deposited on Zenodo: [10.5281/zenodo.24679017](https://doi.org/10.5281/zenodo.24679017). No registry entry yet.
+  deposited on Zenodo: [10.5281/zenodo.24679017](https://doi.org/10.5281/zenodo.24679017). The deposit is this record as it stood
+  at commit `b82a5d2`; what was added since is in this file's history. No registry entry yet.
