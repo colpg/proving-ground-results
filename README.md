@@ -6,6 +6,9 @@ answer. A record is made when a **root** of a goal closes, which is when a theor
 out to prove has been proved in full. Roots of one goal that close on the same day may share a
 record.
 
+**All the goals on one page, with what is open in each and what a check costs: [GOALS.md](GOALS.md).** It is made
+by a program from the live system and the public ledger.
+
 | Record | Kind | What |
 | --- | --- | --- |
 | [2026-11-29-khrapchenko-bound](records/2026-11-29-khrapchenko-bound.md) | formalisation | A formula for the parity of n bits has at least n squared leaves |
