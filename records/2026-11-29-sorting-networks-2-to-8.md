@@ -146,11 +146,23 @@ and [`certificates/sorting-network-size/`](../certificates/sorting-network-size/
 that joins the two: six lower bounds, for 3 to 8 values, each in the registry's statement.
 
 - **Submitted on 2026-11-29 at 23:14 UTC:**
-  [pull request 147](https://github.com/daniel-munro/leaps-in-bounds/pull/147), one certificate,
-  for 5 values and the bound 9, as evidence for a bound from the literature. It says that AI
-  agents made the proof and which, and that no human mathematician has read it. The other five
-  are ready and will follow in whatever form the registry's maintainer prefers.
-- **Not accepted yet.** Whether it is accepted is the maintainer's decision, and this section
+  [pull request 147](https://github.com/daniel-munro/leaps-in-bounds/pull/147), at first one
+  certificate, for 5 values and the bound 9, attested with Lean's comparator on this project's
+  side. It says that AI agents made the proof and which, and that no human mathematician has
+  read it.
+- **The registry's maintainer answered on 2026-11-30 at 07:06 UTC.** They had gone through it,
+  wrote that they were confident the proof is right, and asked for it in another form: as proof
+  modules of the registry's own Lean project, so that the registry verifies it itself, and for
+  all six bounds in the same pull request.
+- **Ported the same morning**, at 07:33 UTC (commit `911998b` of the pull request's branch). The
+  six bounds are modules there, each theorem in the registry's statement directly. Every proof
+  is carried byte for byte: a carried file has a new head, and the five search files have one
+  exported theorem added at the end. A provenance file names each original with its repository,
+  commit and hash. The registry's own checks were run on it first, on a GitHub runner, against
+  the registry at its commit `452e0cc`:
+  [run 46373978934](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46373978934).
+  Its verifier reported 6 of 6 Lean proofs in order.
+- **Not accepted yet.** Whether it is merged is the maintainer's decision, and this section
   will say what was decided.
 
 Nowhere else. The reference table of sorting networks has listed these sizes for decades.
@@ -170,3 +182,6 @@ Nowhere else. The reference table of sorting networks has listed these sizes for
   [run 46317367430](https://github.com/colpg/proving-ground-results/actions/runs/46317367430)
   compared 49 copied files with their originals, and Lean's judge accepted the six certificates
   and all 24 answers under them.
+
+**2026-11-30, 07:34 UTC.** The section "Reported to" now says what the registry's maintainer
+answered and what was done about it. Nothing that was proved has changed.
