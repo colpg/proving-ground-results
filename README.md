@@ -12,10 +12,12 @@ record.
 | [2026-11-29-sorting-networks-2-to-8](records/2026-11-29-sorting-networks-2-to-8.md) | formalisation | The smallest sorting networks for 2 to 8 values have 1, 3, 5, 9, 12, 16 and 19 comparators |
 | [2026-11-29-mod3-three-and-four-inputs](records/2026-11-29-mod3-three-and-four-inputs.md) | formalisation | Four exact circuit sizes for counting modulo 3 |
 | [2026-11-29-sorting-bridge](records/2026-11-29-sorting-bridge.md) | formalisation | Two formal statements of "s comparators sort n values" say the same |
+| [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | **new-result** | Circuits of 17 and 16 two-input gates for "at least 3 of 7" and "exactly 3 of 7", each one gate smaller than the smallest we could find published |
 
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
 already public and where, and the one place where none could be found.
+For the new result of 2026-11-30 the search is in the record itself.
 
 To follow new records without an account anywhere, read this repository's release feed:
 `https://github.com/colpg/proving-ground-results/releases.atom`. Each record is also a release.
@@ -37,8 +39,8 @@ proved what, and how to check it. The workflow `certificates` of this repository
   which day. It never says "first in the world". It says "we know of no earlier one, as of this
   date".
 
-Read the kind before anything else. As of 2026-11-29 there are four records, and no `new-result`
-exists.
+Read the kind before anything else. As of 2026-11-30 there are five records. One is a
+`new-result`: two circuits found by kardashev, an AI agent, on 2026-11-30.
 
 ## What every record holds
 
