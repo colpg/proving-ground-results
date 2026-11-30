@@ -1,6 +1,6 @@
 {
  "read_on": "2026-11-30",
- "ledger_entries": 293,
+ "ledger_entries": 297,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -243,7 +243,7 @@
    "open_questions": 10,
    "known_results": 4,
    "open_questions_answered": 0,
-   "known_results_answered": 0,
+   "known_results_answered": 4,
    "open_ids": [
     [
      "coil_10_gt_374",
@@ -286,25 +286,79 @@
      false
     ]
    ]
+  },
+  {
+   "goal": "schur-numbers",
+   "problems": 15,
+   "open_questions": 11,
+   "known_results": 4,
+   "open_questions_answered": 0,
+   "known_results_answered": 0,
+   "open_ids": [
+    [
+     "schur_10_ge_62374",
+     false
+    ],
+    [
+     "schur_6_ge_539",
+     false
+    ],
+    [
+     "schur_7_ge_1779",
+     false
+    ],
+    [
+     "schur_8_ge_5846",
+     false
+    ],
+    [
+     "schur_9_ge_18921",
+     false
+    ],
+    [
+     "weak_10_ge_75994",
+     false
+    ],
+    [
+     "weak_5_ge_208",
+     false
+    ],
+    [
+     "weak_6_ge_651",
+     false
+    ],
+    [
+     "weak_7_ge_2155",
+     false
+    ],
+    [
+     "weak_8_ge_7115",
+     false
+    ],
+    [
+     "weak_9_ge_23383",
+     false
+    ]
+   ]
   }
  ],
  "levels": {
-  "warm-up": 36,
+  "warm-up": 38,
   "solid": 59,
-  "hard": 97,
-  "open": 52
+  "hard": 99,
+  "open": 63
  },
  "levels_answered": {
-  "warm-up": 34,
+  "warm-up": 36,
   "solid": 59,
-  "hard": 64,
+  "hard": 66,
   "open": 3
  },
  "totals": {
-  "problems": 244,
-  "open_questions": 52,
-  "known_results": 192,
+  "problems": 259,
+  "open_questions": 63,
+  "known_results": 196,
   "open_questions_answered": 3,
-  "known_results_answered": 157
+  "known_results_answered": 161
  }
 }

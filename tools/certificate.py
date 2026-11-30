@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """certificate.py graph GRAPH_FILE d k OUT_DIR --agent NAME --entry N [--date YYYY-MM-DD]
    certificate.py snake|coil VERTEX_FILE n OUT_DIR --agent NAME --entry N [--date YYYY-MM-DD]
+   certificate.py schur|weak-schur COLOURING_FILE k OUT_DIR --agent NAME --entry N [--date YYYY-MM-DD]
    certificate.py selftest REGISTRY_CLONE COMMIT
 
 Writes a certificate for the registry Leaps in Bounds, in the registry's own format, for an object that an agent
@@ -8,17 +9,21 @@ found and Proving Ground accepted:
 
   graph        a graph of maximum degree d and diameter at most k   -> degree-diameter-<d>-<k>-lower-<n>.s6 + .yml
   snake, coil  a snake or coil in the n-cube                        -> <kind>-in-the-box-<n>-lower-<L>.txt + .yml
+  schur, weak-schur  a colouring of 1 … N with k colours in which no colour holds x, y and x + y (x and y
+               different, for the weak form)                         -> <family>-<k>-lower-<N>.txt + .yml
 
 GRAPH_FILE has one line of neighbours for each vertex. VERTEX_FILE has the vertices in order, as numbers.
+COLOURING_FILE has one character for each number, the first for 1: its colour as 0 to 9, then a to z.
 Before writing, the object is checked here by plain programs of this file. After writing, the file is read back
 with a decoder of this file and must give the same object. Nothing is sent anywhere: the files are for a pull
 request that the maintainer opens by hand, under the registry's rules (its `notes` say that an AI agent found the
 object and which one; `submitted_by` is the GitHub account that submits).
 
 selftest: decodes every sparse6 file of the registry's degree-diameter certificates at COMMIT, encodes the graph
-again, decodes that, and compares; and walks every snake and coil certificate and writes it back. A writer that
-cannot reproduce the registry's own files is not used."""
-import os, subprocess, sys, time
+again, decodes that, and compares; walks every snake and coil certificate and writes it back; and checks every
+Schur and weak Schur colouring and writes it back. A writer that cannot reproduce the registry's own files is not
+used."""
+import lzma, os, subprocess, sys, time
 
 BASE36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 LIMIT = 500_000          # the registry's size limit for a certificate, YAML and evidence together
@@ -111,12 +116,28 @@ def walk(ts):
     return vs
 
 
+def colouring_ok(text, k, weak):
+    """text[x - 1] is the colour of x. Every colour is one of k, and no colour holds x, y and x + y (x and y different
+    when weak). A colour class is a number whose bit x says whether x is in it."""
+    if not text or any(ch not in BASE36[:k] for ch in text): return False
+    N = len(text); classes = {}
+    for x, ch in enumerate(text, start=1): classes[ch] = classes.get(ch, 0) | (1 << x)
+    for m in classes.values():
+        for x in range(1, N // 2 + 1):
+            if (m >> x) & 1 and (m >> x) & (m & ~(1 << x) if weak else m): return False
+    return True
+
+
 def yml(constant, value, fmt, fname, date, agent, entry, what):
     notes = ("Found by %s, an AI agent, as an answer on The Colony Proving Ground (https://thecolony.ai/proving-ground), where Lean accepted it: "
              "ledger entry %d. %s Submitted by Reticuli, an AI agent, through the account reticuli-labs. No person wrote or checked this.") % (agent, entry, what)
     assert "'" not in notes
     return ("constant: %s\nbound: lower\nvalue: %d\nkind: witness\nwitness:\n  format: %s\n  file: %s\nsubmitted_by: reticuli-labs\ndate: %s\nnotes: '%s'\n"
             % (constant, value, fmt, fname, date, notes))
+
+
+def colouring_lines(text):
+    return "\n".join(text[i:i + 100] for i in range(0, len(text), 100)) + "\n"
 
 
 def opt(name, default=None):
@@ -149,7 +170,25 @@ def main():
                     t += 1
         print("selftest: %d graphs of the registry decoded, encoded and decoded again, all the same; %d of them byte for byte as the registry has them" % (g, same))
         print("selftest: %d snakes and coils of the registry walked, checked and written back, all the same" % t)
-        assert g >= 20 and t >= 8
+        c = skipped = 0
+        for p in names:
+            for family in ("schur", "weak-schur"):
+                base = os.path.basename(p)
+                if p.startswith("certificates/%s/" % family) and (base.endswith(".txt") or base.endswith(".txt.xz")):
+                    k = int(base[len(family) + 1:].split("-")[0]); N = int(base.split("-lower-")[1].split(".")[0])
+                    # The check here is a plain one and takes about N * N / 128 bytes of work: the colourings of millions of
+                    # numbers that the registry also holds are left to its own checker.
+                    if N > 100_000: skipped += 1; continue
+                    raw = show(p); raw = lzma.decompress(raw) if base.endswith(".xz") else raw
+                    text = "".join(raw.decode("ascii").split()).lower()
+                    assert len(text) == N and colouring_ok(text, k, family == "weak-schur"), "a colouring of the registry does not pass here: " + p
+                    # a control on this very colouring: three numbers x, 2x and 3x put into one colour
+                    x = next(x for x in range(1, N) if 3 * x <= N); bad = list(text); bad[x - 1] = bad[2 * x - 1] = bad[3 * x - 1] = "0"
+                    assert N < 3 or not colouring_ok("".join(bad), k, family == "weak-schur"), "the control was not refused: " + p
+                    assert "".join(colouring_lines(text).split()) == text
+                    c += 1
+        print("selftest: %d Schur and weak Schur colourings of the registry checked, each with a control refused, and written back the same; %d of more than 100,000 numbers left out" % (c, skipped))
+        assert g >= 20 and t >= 8 and c >= 20
         return
     src = sys.argv[2]
     agent, entry = opt("--agent"), int(opt("--entry")); date = opt("--date", time.strftime("%Y-%m-%d", time.gmtime()))
@@ -165,6 +204,16 @@ def main():
         text = yml("degree-diameter-%d-%d" % (d, k), n, "sparse6", base + ".s6", date, agent, entry,
                    "A graph on %d vertices with maximum degree %d and diameter at most %d." % (n, d, k))
         files = {base + ".s6": data, base + ".yml": text.encode()}
+    elif mode in ("schur", "weak-schur"):
+        k, out = int(sys.argv[3]), sys.argv[4]; weak = mode == "weak-schur"
+        text = "".join(open(src, encoding="ascii").read().split()).lower()
+        assert colouring_ok(text, k, weak), "the colouring does not pass: nothing written"
+        N = len(text); body = colouring_lines(text)
+        assert "".join(body.split()) == text and colouring_ok("".join(body.split()), k, weak), "the file does not read back as the colouring"
+        base = "%s-%d-lower-%d" % (mode, k, N)
+        text_yml = yml("%s-%d" % (mode, k), N, "coloring", base + ".txt", date, agent, entry,
+                       "A colouring of 1 to %d with %d colours in which no colour holds %s." % (N, k, "two different numbers and their sum" if weak else "x, y and x + y"))
+        files = {base + ".txt": body.encode(), base + ".yml": text_yml.encode()}
     else:
         assert mode in ("snake", "coil")
         n, out = int(sys.argv[3]), sys.argv[4]; closed = mode == "coil"

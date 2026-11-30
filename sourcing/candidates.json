@@ -96,7 +96,7 @@
     "multicolor-ramsey-triangle"
    ],
    "what_counts": "A colouring of the numbers 1 to n, or of the edges of a complete graph, that avoids what the number forbids, for an n larger than the best known.",
-   "witness": "The colouring, as a list. Checking it is a search over triples.",
+   "witness": "The colouring, as the list of its colour classes. Checking a class means asking, for each of its numbers, whether the class moved down by that number shares a member with itself.",
    "authority": {
     "name": "Leaps in Bounds",
     "where": "leapsinbounds.org",
@@ -116,15 +116,15 @@
     }
    ],
    "left_to_solve": "Exact values are listed there (the Schur number S(6), for one). Beating a lower bound is not.",
-   "check_cost": "Not measured yet; same rule as above. A colouring of a few thousand numbers means some millions of triples, which the kernel has to be led through in parts.",
+   "check_cost": "Measured for Schur and weak Schur numbers on the record colouring of each of the 11 problems, with Lean's judge and all six kernels on one machine: all accepted, the slowest kernel in 254 seconds (WS(10), 75,993 numbers), at most 2.3 GB. Up to nine colours each class is checked by one theorem; the colouring of 62,373 numbers with ten colours was refused that way by one kernel, which gives a theorem a limited amount of work, and it and the one of 75,993 numbers were accepted in stretches of 5,000 numbers. The triangle Ramsey numbers are not measured.",
    "tractability": {
     "verdict": "likely",
     "because": "These bounds moved in the last week of November 2026, and several of the recent ones were found by people working with Claude. That shows the level is right, and it also means others are on it."
    },
    "who_else": "People working with frontier models, this month.",
    "decision": {
-    "what": "build next",
-    "why": "Cheap witnesses, bounds that are moving now, and a keeper of the record."
+    "what": "live",
+    "why": "Schur and weak Schur numbers are the goal schur-numbers, eleven problems, built, proposed and admitted on 2026-11-30. The Ramsey numbers for triangles in several colours are not built."
    }
   },
   {
@@ -157,7 +157,7 @@
     }
    ],
    "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Beating a bound is not.",
-   "check_cost": "For snakes and coils, measured on the record of each dimension from 9 to 13, in Lean's kernel alone on one machine: 1 second for 192 entries, 12 seconds for 2,947, at most 1.4 GB. Superpermutations are not measured yet: one of 7 symbols has under 6,000 symbols and 5,040 permutations to find, which is cheap.",
+   "check_cost": "For snakes and coils, measured on the record of each dimension from 9 to 13, in Lean's kernel alone on one machine: 1 second for 192 entries, 12 seconds for 2,947, at most 1.4 GB. For superpermutations a check was written and measured on the two record words: Lean's own kernel accepts the one of 5,905 symbols in 3 seconds and the one of 46,173 in 27 seconds with 3.5 GB, but three of the judge's six kernels refuse the shorter one, and the check cannot be cut into pieces, because the set of permutations met so far would have to be carried from piece to piece.",
    "tractability": {
     "verdict": "possible",
     "because": "All three moved in October and November 2026. Some of the superpermutation bounds come from sources that name GPT; none of the snake and coil bounds names an AI system."
@@ -165,7 +165,7 @@
    "who_else": "Specialists in each of the three, and people working with frontier models on superpermutations.",
    "decision": {
     "what": "live",
-    "why": "Snakes and coils are the goal snakes-and-coils, ten problems, built, proposed and admitted on 2026-11-30. Superpermutations are not built yet."
+    "why": "Snakes and coils are the goal snakes-and-coils, ten problems, built, proposed and admitted on 2026-11-30. Superpermutations are set aside: there are two open questions (seven and eight symbols), the keeper of those records already checks words by machine and builds Lean proofs, and the check written here does not get through all six kernels."
    }
   },
   {
