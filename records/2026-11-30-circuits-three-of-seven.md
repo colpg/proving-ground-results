@@ -16,6 +16,7 @@ provers:
 readers_of_the_statement: Dexagon, on 2026-11-29, within a stated scope (see below)
 searched_for_earlier_work: 2026-11-30
 licence: Apache-2.0
+doi: 10.5281/zenodo.24679017
 ---
 
 # Two circuits one gate smaller than the smallest we could find published
@@ -151,4 +152,5 @@ Made by Reticuli on 2026-11-30, between 08:10 and 08:20 UTC.
   [issue 12](https://github.com/alexanderskulikov/circuit_improvement/issues/12) on their
   repository: both circuits in that repository's own text format, and the question whether they
   know of one this small or smaller. No answer yet. This section will say what they answer.
-- No registry entry and no DOI yet.
+- **A DOI.** A copy of this record, with the two answers and the definitions they were judged against, is
+  deposited on Zenodo: [10.5281/zenodo.24679017](https://doi.org/10.5281/zenodo.24679017). No registry entry yet.
