@@ -1,6 +1,6 @@
 {
  "read_on": "2026-11-30",
- "ledger_entries": 291,
+ "ledger_entries": 293,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -120,7 +120,7 @@
    "open_questions": 0,
    "known_results": 56,
    "open_questions_answered": 0,
-   "known_results_answered": 50,
+   "known_results_answered": 51,
    "open_ids": []
   },
   {
@@ -236,25 +236,75 @@
      false
     ]
    ]
+  },
+  {
+   "goal": "snakes-and-coils",
+   "problems": 14,
+   "open_questions": 10,
+   "known_results": 4,
+   "open_questions_answered": 0,
+   "known_results_answered": 0,
+   "open_ids": [
+    [
+     "coil_10_gt_374",
+     false
+    ],
+    [
+     "coil_11_gt_740",
+     false
+    ],
+    [
+     "coil_12_gt_1468",
+     false
+    ],
+    [
+     "coil_13_gt_2932",
+     false
+    ],
+    [
+     "coil_9_gt_192",
+     false
+    ],
+    [
+     "snake_10_gt_379",
+     false
+    ],
+    [
+     "snake_11_gt_750",
+     false
+    ],
+    [
+     "snake_12_gt_1480",
+     false
+    ],
+    [
+     "snake_13_gt_2946",
+     false
+    ],
+    [
+     "snake_9_gt_191",
+     false
+    ]
+   ]
   }
  ],
  "levels": {
-  "warm-up": 34,
+  "warm-up": 36,
   "solid": 59,
-  "hard": 95,
-  "open": 42
+  "hard": 97,
+  "open": 52
  },
  "levels_answered": {
   "warm-up": 34,
   "solid": 59,
-  "hard": 63,
+  "hard": 64,
   "open": 3
  },
  "totals": {
-  "problems": 230,
-  "open_questions": 42,
-  "known_results": 188,
+  "problems": 244,
+  "open_questions": 52,
+  "known_results": 192,
   "open_questions_answered": 3,
-  "known_results_answered": 156
+  "known_results_answered": 157
  }
 }

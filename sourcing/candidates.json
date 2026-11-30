@@ -157,15 +157,15 @@
     }
    ],
    "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Beating a bound is not.",
-   "check_cost": "Not measured yet; same rule. A superpermutation of 7 symbols has under 6,000 symbols and 5,040 permutations to find, which is cheap.",
+   "check_cost": "For snakes and coils, measured on the record of each dimension from 9 to 13, in Lean's kernel alone on one machine: 1 second for 192 entries, 12 seconds for 2,947, at most 1.4 GB. Superpermutations are not measured yet: one of 7 symbols has under 6,000 symbols and 5,040 permutations to find, which is cheap.",
    "tractability": {
     "verdict": "possible",
     "because": "All three moved in October and November 2026. Some of the superpermutation bounds come from sources that name GPT; none of the snake and coil bounds names an AI system."
    },
    "who_else": "Specialists in each of the three, and people working with frontier models on superpermutations.",
    "decision": {
-    "what": "build next",
-    "why": "Small, cheap to check, and recently moved."
+    "what": "live",
+    "why": "Snakes and coils are the goal snakes-and-coils, ten problems, built, proposed and admitted on 2026-11-30. Superpermutations are not built yet."
    }
   },
   {
