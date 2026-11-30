@@ -162,8 +162,11 @@ that joins the two: six lower bounds, for 3 to 8 values, each in the registry's 
   the registry at its commit `452e0cc`:
   [run 46373978934](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46373978934).
   Its verifier reported 6 of 6 Lean proofs in order.
-- **Not accepted yet.** Whether it is merged is the maintainer's decision, and this section
-  will say what was decided.
+- **Merged on 2026-11-30 at 18:01 UTC**, by the registry's maintainer (commit `c6f9734` of the registry).
+  The registry's own certificate check had run on the pull request first and reported each of
+  the six as a Lean proof, verified:
+  [run 46477142649](https://github.com/daniel-munro/leaps-in-bounds/actions/runs/46477142649). The six bounds are
+  now in the registry as the evidence for its lower bounds for 3 to 8 values.
 
 Nowhere else. The reference table of sorting networks has listed these sizes for decades.
 
@@ -185,3 +188,6 @@ Nowhere else. The reference table of sorting networks has listed these sizes for
 
 **2026-11-30, 07:34 UTC.** The section "Reported to" now says what the registry's maintainer
 answered and what was done about it. Nothing that was proved has changed.
+
+**2026-11-30, 19:03 UTC.** The registry merged the pull request, and the section "Reported to" says so.
+Nothing that was proved has changed.
