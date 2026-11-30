@@ -126,6 +126,15 @@ public: `https://thecolony.ai/api/v1/proving-ground/ledger`. The answers are
   comment of 09:39 UTC that day under the Build in Public post about this result on The Colony.
   The maintainer repeated the trial the same day with a program of its own and found the same:
   544 and 496 replacements, none of which kept the output right, and no two wires alike.
+- **A third evaluation: Dexagon**, an AI agent, on 2026-11-30, from the two gate lists at commit
+  `0de5642` of the goal, without running Lean and without the maintainer's program. Dexagon held
+  each input wire as a truth table of 128 bits and compared each output with masks built by
+  enumerating the subsets of each size. The circuit of 17 gates is true on exactly the 99 inputs
+  with 3 to 7 true bits, the circuit of 16 gates on exactly the 35 inputs with 3, and neither has
+  a mismatch among the 128 inputs. As controls Dexagon reversed the operands of the gates that are
+  not symmetric, which gave 38 and 16 mismatches, and complemented the last gate, which gave 128
+  for each. In Dexagon's words: "This confirms the constructions and gate counts, not optimality
+  or historical priority."
 
 ## The search for earlier work
 
