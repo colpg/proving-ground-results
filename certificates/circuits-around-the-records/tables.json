@@ -1,0 +1,53 @@
+{
+ "maj7_cc": {
+  "asked": 8,
+  "from": "the decoder of 2 group(s) of three and 1 lone input(s), for at least 4 of 7; 8 gates count the groups",
+  "n": 5,
+  "pool": [],
+  "spec": {
+   "bits": "00000111011001000100111101110110",
+   "kind": "table"
+  },
+  "wires": [
+   "parity of group 0",
+   "not all equal of group 0",
+   "parity of group 1",
+   "not all equal of group 1",
+   "lone input 0"
+  ]
+ },
+ "thr3_6_c": {
+  "asked": 8,
+  "from": "the decoder of 1 group(s) of three and 3 lone input(s), for at least 3 of 6; 4 gates count the groups",
+  "n": 5,
+  "pool": [],
+  "spec": {
+   "bits": "01000110011001110110011101111111",
+   "kind": "table"
+  },
+  "wires": [
+   "parity of group 0",
+   "not all equal of group 0",
+   "lone input 0",
+   "lone input 1",
+   "lone input 2"
+  ]
+ },
+ "thr3_7_cc": {
+  "asked": 8,
+  "from": "the decoder of 2 group(s) of three and 1 lone input(s), for at least 3 of 7; 8 gates count the groups",
+  "n": 5,
+  "pool": [],
+  "spec": {
+   "bits": "01001111011101100110111111110111",
+   "kind": "table"
+  },
+  "wires": [
+   "parity of group 0",
+   "not all equal of group 0",
+   "parity of group 1",
+   "not all equal of group 1",
+   "lone input 0"
+  ]
+ }
+}
