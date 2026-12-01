@@ -1,0 +1,180 @@
+{
+ "solver": "CaDiCaL 2.1.2",
+ "decoders_sha256": "c5cec20f0136f09062777595f899af96ca8a30e4488edb39304ee57e7ae5f85b",
+ "runs": [
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 1,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 14,
+   "clauses": 132,
+   "formula_sha256": "e26b50243205e619fa5df4a95342e5dae1ff3ef4793a985769935a2268ebe8fb",
+   "solver_seconds": 0.0,
+   "solver_seconds_with_proof": 0.0,
+   "verdict": "none",
+   "proof_steps": 12,
+   "proof_bytes": 285,
+   "proof_sha256": "e8a9366fca03e60121e3f22787b7ec11470b45f1cea4f0e98dc17890aa0baa6b",
+   "check_seconds": 0.0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 2,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 64,
+   "clauses": 1190,
+   "formula_sha256": "ebe7f0b2812936b8d9b203bb1fc51417e38201792399a3f5c3ca93dcd8687b28",
+   "solver_seconds": 0.0,
+   "solver_seconds_with_proof": 0.0,
+   "verdict": "none",
+   "proof_steps": 90,
+   "proof_bytes": 3818,
+   "proof_sha256": "aaaf8633050a5549644d2de2b692ab55651649c74328b35f1fdd380a71032f62",
+   "check_seconds": 0.0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 3,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 120,
+   "clauses": 3148,
+   "formula_sha256": "fe31673ac70ad5a85abc5f9b58ade1f26d3acd0a69ba1b228aefb398c8db2a15",
+   "solver_seconds": 0.0,
+   "solver_seconds_with_proof": 0.0,
+   "verdict": "none",
+   "proof_steps": 244,
+   "proof_bytes": 18117,
+   "proof_sha256": "f73ef4dc15462732d92db5c7844b1faf40d3052a82fb028912056f36fd0e35f7",
+   "check_seconds": 0.0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 4,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 183,
+   "clauses": 6333,
+   "formula_sha256": "edbfdd0c0cea91f14d67090ac901e24e15905a95dddfb7e6facb98dd58020e3c",
+   "solver_seconds": 0.0,
+   "solver_seconds_with_proof": 0.0,
+   "verdict": "none",
+   "proof_steps": 1760,
+   "proof_bytes": 177322,
+   "proof_sha256": "5b8525c3f3926ccf23a05a86e0a4c07d13e3fb3496c5db24f1a04c27f2c88a0d",
+   "check_seconds": 0.0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 5,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 254,
+   "clauses": 11123,
+   "formula_sha256": "a6918542998557eec82ebe7eec8ea156698db2374836295d57be056fafa4d899",
+   "solver_seconds": 0.1,
+   "solver_seconds_with_proof": 0.2,
+   "verdict": "none",
+   "proof_steps": 20191,
+   "proof_bytes": 2296950,
+   "proof_sha256": "98e61eb7e24c7c74e5ac54a8d1aeda20dc96e8861114448e02ece72c12d82942",
+   "check_seconds": 0.4
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 6,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 334,
+   "clauses": 17938,
+   "formula_sha256": "e987e0227f9bd0e73c4193e1f927f65b7f8a1b9fdae2e4dbe0db580fa98176a2",
+   "solver_seconds": 2.3,
+   "solver_seconds_with_proof": 2.6,
+   "verdict": "none",
+   "proof_steps": 139638,
+   "proof_bytes": 25698728,
+   "proof_sha256": "607b8ef61f480ace8a1f0ce26270f41374b34142a878c7d81040d0813dde9194",
+   "check_seconds": 3.3
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 7,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 424,
+   "clauses": 27246,
+   "formula_sha256": "31c06c55d9e7810b81d57eecf41d6158bb632b1f52c98316e4e62c02f50b6249",
+   "solver_seconds": 41.4,
+   "solver_seconds_with_proof": 45.1,
+   "verdict": "none",
+   "proof_steps": 1127902,
+   "proof_bytes": 329504763,
+   "proof_sha256": "f692669485b025744e2f913979d34b3da0e39854f8cba331afc5dedc9838c452",
+   "check_seconds": 41.4
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "gates": 8,
+   "given_wires": 5,
+   "rows": 32,
+   "variables": 525,
+   "clauses": 39569,
+   "formula_sha256": "3da25036b3d484548a585e9a5ab78cd95692e0eaaa46fc638cfa214d7d1f1465",
+   "solver_seconds": 39.5,
+   "verdict": "found",
+   "circuit": [
+    [
+     14,
+     0,
+     2
+    ],
+    [
+     6,
+     1,
+     3
+    ],
+    [
+     8,
+     3,
+     5
+    ],
+    [
+     6,
+     4,
+     6
+    ],
+    [
+     4,
+     4,
+     7
+    ],
+    [
+     6,
+     2,
+     9
+    ],
+    [
+     6,
+     0,
+     10
+    ],
+    [
+     4,
+     8,
+     11
+    ]
+   ],
+   "first_new_wire": 5
+  }
+ ]
+}

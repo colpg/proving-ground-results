@@ -1,0 +1,29 @@
+{
+ "faults": [
+  {
+   "fault": "exclusive or is forbidden",
+   "refused": true,
+   "selftest_said": "AssertionError: ('every function of 3 bits that needs a gate', 'function 6', 'gates', 2, 'counting says', 'found', 'the formula says', 'none')"
+  },
+  {
+   "fault": "a gate must be read by the next gate",
+   "refused": true,
+   "selftest_said": "AssertionError: ('every function of 3 bits that needs a gate', 'function 17', 'gates', 4, 'counting says', 'found', 'the formula says', 'none')"
+  },
+  {
+   "fault": "the last gate is not tied to the function",
+   "refused": true,
+   "selftest_said": "AssertionError"
+  },
+  {
+   "fault": "a gate must be 0 on rows 0 and 1",
+   "refused": true,
+   "selftest_said": "AssertionError: ('every function of 3 bits that needs a gate', 'function 6', 'gates', 2, 'counting says', 'found', 'the formula says', 'none')"
+  },
+  {
+   "fault": "the order is strict",
+   "refused": true,
+   "selftest_said": "AssertionError: ('thr3_7_le_17', 'decoder', 'the known circuit breaks 1 clauses of the formula for 8 gates')"
+  }
+ ]
+}

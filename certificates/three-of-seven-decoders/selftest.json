@@ -1,0 +1,121 @@
+{
+ "against_counting": [
+  {
+   "case": "every function of 3 bits that needs a gate",
+   "functions": 248,
+   "questions": 594,
+   "most_gates": 4
+  },
+  {
+   "case": "functions of 4 bits within 4 gates, a sample",
+   "functions": 150,
+   "questions": 565,
+   "most_gates": 4
+  },
+  {
+   "case": "functions of 4 bits that need more than 4 gates, a sample",
+   "functions": 60,
+   "questions": 240,
+   "most_gates": 4
+  },
+  {
+   "case": "functions of 5 bits within 3 gates, a sample",
+   "functions": 100,
+   "questions": 291,
+   "most_gates": 3
+  },
+  {
+   "case": "4 bits with 2 gates given in advance, a sample (trial 0)",
+   "functions": 60,
+   "questions": 170,
+   "most_gates": 3
+  },
+  {
+   "case": "4 bits with 3 gates given in advance, a sample (trial 1)",
+   "functions": 60,
+   "questions": 171,
+   "most_gates": 3
+  },
+  {
+   "case": "4 bits with 2 gates given in advance, a sample (trial 2)",
+   "functions": 60,
+   "questions": 167,
+   "most_gates": 3
+  },
+  {
+   "case": "4 bits with 3 gates given in advance, a sample (trial 3)",
+   "functions": 60,
+   "questions": 172,
+   "most_gates": 3
+  }
+ ],
+ "known_answer": [
+  {
+   "name": "thr3_7_le_17",
+   "mode": "decoder",
+   "clauses": 39564,
+   "false_clauses": 0
+  },
+  {
+   "name": "thr3_7_le_17",
+   "mode": "completion",
+   "clauses": 684279,
+   "false_clauses": 0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "clauses": 39569,
+   "false_clauses": 0
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "completion",
+   "clauses": 602020,
+   "false_clauses": 0
+  }
+ ],
+ "flipped": [
+  {
+   "name": "thr3_7_le_17",
+   "mode": "decoder",
+   "false_clauses_with_one_row_flipped": 1
+  },
+  {
+   "name": "thr3_7_le_17",
+   "mode": "completion",
+   "false_clauses_with_one_row_flipped": 1
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "decoder",
+   "false_clauses_with_one_row_flipped": 1
+  },
+  {
+   "name": "ex3_7_le_16",
+   "mode": "completion",
+   "false_clauses_with_one_row_flipped": 1
+  }
+ ],
+ "with_and_without": [
+  {
+   "case": "random functions of 4 bits whose smallest size is 4 or 5",
+   "functions": 24,
+   "drawn": 45,
+   "smallest_sizes": {
+    "4": 8,
+    "5": 16
+   }
+  },
+  {
+   "case": "random functions of 4 bits with 3 random gates given in advance, smallest size 3, 4 or 5",
+   "functions": 24,
+   "drawn": 28,
+   "smallest_sizes": {
+    "3": 2,
+    "4": 6,
+    "5": 16
+   }
+  }
+ ]
+}

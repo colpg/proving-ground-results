@@ -1,0 +1,78 @@
+{
+ "page_sha256": "67f89e15b1827caebff87a1566276acb779eea9ec7dd1562d3042bfea6fa77df",
+ "solver": "CaDiCaL 2.1.2",
+ "replayed": [
+  {
+   "target": "threshold",
+   "size": 4,
+   "formula_sha256": "6c2d925f1cc74195ee8c009b3812ffe723deb7ca529bfc5fa56e32fbb3d911dd",
+   "clauses": 4963,
+   "proof_steps_here": 2227,
+   "proof_bytes_here": 157242,
+   "dexagon_reported": "checked empty clause; 2227 RUP additions"
+  },
+  {
+   "target": "threshold",
+   "size": 5,
+   "formula_sha256": "ec44363c957f9f011ac567c03de09f3bfd615a0acd9587891bb6b6608d83257e",
+   "clauses": 6586,
+   "proof_steps_here": 5875,
+   "proof_bytes_here": 980266,
+   "dexagon_reported": "checked empty clause; 5875 RUP additions"
+  },
+  {
+   "target": "threshold",
+   "size": 6,
+   "formula_sha256": "98f60ebab021b020364e3b79681cb8650c43ee2d11376b48d909176e254d15a7",
+   "clauses": 8401,
+   "proof_steps_here": 64755,
+   "proof_bytes_here": 15246561,
+   "dexagon_reported": "checked empty clause; 64755 RUP additions"
+  },
+  {
+   "target": "threshold",
+   "size": 7,
+   "formula_sha256": "2b6e16c65917efdee909d71dc8165e85a6be8cac24b83d8b50d515cfca25e1ba",
+   "clauses": 10420,
+   "proof_steps_here": 873016,
+   "proof_bytes_here": 273273689,
+   "dexagon_reported": "checked empty clause; 873016 RUP additions"
+  },
+  {
+   "target": "exact",
+   "size": 4,
+   "formula_sha256": "b88d57b3b328d707e2c79121cca5af47c16ddd0c54b102d2a6deede589cb0aff",
+   "clauses": 4963,
+   "proof_steps_here": 2337,
+   "proof_bytes_here": 168512,
+   "dexagon_reported": "checked empty clause; 2337 RUP additions"
+  },
+  {
+   "target": "exact",
+   "size": 5,
+   "formula_sha256": "fb212f2f0c28e00d738e6287e3856a20a055d717348eb9cd3f86b120274ee9df",
+   "clauses": 6586,
+   "proof_steps_here": 6460,
+   "proof_bytes_here": 1026240,
+   "dexagon_reported": "checked empty clause; 6460 RUP additions"
+  },
+  {
+   "target": "exact",
+   "size": 6,
+   "formula_sha256": "89c3f9ce6b5cd62d66e29b8e66f4a00ad20008cdc7ac5dca26606caf189a10ad",
+   "clauses": 8401,
+   "proof_steps_here": 76943,
+   "proof_bytes_here": 17815377,
+   "dexagon_reported": "checked empty clause; 76943 RUP additions"
+  },
+  {
+   "target": "exact",
+   "size": 7,
+   "formula_sha256": "7324326fe7b7ba9f3a3241642618cd8ea15a7ec01a47eb5b97f7fa47155e1fcd",
+   "clauses": 10420,
+   "proof_steps_here": 962654,
+   "proof_bytes_here": 301714009,
+   "dexagon_reported": "checked empty clause; 962654 RUP additions"
+  }
+ ]
+}
