@@ -113,11 +113,35 @@
    "variables": 1875,
    "clauses": 462773,
    "formula_sha256": "bf33f944c66f8d48c6a8e142ca324f5246788973a2e1dfaf15a4a6acfa5aa784",
+   "solver_seconds": 2022.9,
+   "solver_seconds_with_proof": 2178.6,
+   "verdict": "none",
+   "proof_steps": 12858602,
+   "proof_bytes": 12689784585,
+   "proof_sha256": "6d7f2cb855c2c717ec41f2e9e5b5747119e7f6fba8fa79af70c63a50151c4f89",
+   "check_seconds": 1577.8,
+   "where": "a machine hosted by GitHub",
+   "run": "https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46631190634",
+   "limit_seconds": 6000,
+   "limit_mib": 13000
+  }
+ ],
+ "earlier": [
+  {
+   "name": "ex3_7_le_16",
+   "mode": "completion",
+   "gates": 7,
+   "given_wires": 15,
+   "rows": 128,
+   "variables": 1875,
+   "clauses": 462773,
+   "formula_sha256": "bf33f944c66f8d48c6a8e142ca324f5246788973a2e1dfaf15a4a6acfa5aa784",
    "solver_seconds": 1200.0,
    "verdict": "no verdict",
    "solver_exit": 0,
    "limit_seconds": 1200,
-   "limit_mib": 8000
+   "limit_mib": 8000,
+   "where": "the maintainer's machine"
   }
  ]
 }

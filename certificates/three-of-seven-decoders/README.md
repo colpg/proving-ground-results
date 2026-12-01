@@ -76,11 +76,11 @@ So each decoder needs eight gates, which is what it has.
 
 The question above lets the decoder read five wires. A circuit could do better by reading more: an inner wire of a
 counter, or an input directly. So the same search was run with the two counters fixed as the answer has them and the
-added gates free to read any of their wires and any of the seven inputs, on all 128 rows. The lines below say that showing
-the decoder the counters' inner wires does not save two gates. Whether it saves one is not decided here.
+added gates free to read any of their wires and any of the seven inputs, on all 128 rows. The lines below say that it does
+not help: with these counters, each circuit needs all eight of its last gates, wherever they read from.
 
-- **At least 3 of 7** (9 counter gates, 16 wires to read from). No circuit adds 1 to 6 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 806,929 steps). At 7 added gates the solver reached its limit of 1,200 seconds with no answer, so that case is **open**: nothing was found and nothing was ruled out. A circuit there would have 16 gates, which is what the open problem `thr3_7_le_16` asks for.
-- **Exactly 3 of 7** (8 counter gates, 15 wires to read from). No circuit adds 1 to 6 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 753,012 steps). At 7 added gates the solver reached its limit of 1,200 seconds with no answer, so that case is **open**: nothing was found and nothing was ruled out. A circuit there would have 15 gates, which is what the open problem `ex3_7_le_15` asks for.
+- **At least 3 of 7** (9 counter gates, 16 wires to read from). No circuit adds 1 to 7 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 13,652,278 steps). The case of 7 added gates was run on a machine hosted by GitHub ([the run](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46631190634)), with the programs and the table of this directory: the solver took 1,804 seconds, its proof has 13,652,278 steps and 14.8 GB, and replaying the proof took 1,191 seconds. On the maintainer's machine the same formula had reached a limit of 1,200 seconds with no answer. So a circuit that keeps these 9 counter gates has at least 17 gates, which is what the answer has. The open problem `thr3_7_le_16` asks for 16: a circuit of that size, if there is one, does not contain these counters.
+- **Exactly 3 of 7** (8 counter gates, 15 wires to read from). No circuit adds 1 to 7 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 12,858,602 steps). The case of 7 added gates was run on a machine hosted by GitHub ([the run](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46631190634)), with the programs and the table of this directory: the solver took 2,023 seconds, its proof has 12,858,602 steps and 12.7 GB, and replaying the proof took 1,578 seconds. On the maintainer's machine the same formula had reached a limit of 1,200 seconds with no answer. So a circuit that keeps these 8 counter gates has at least 16 gates, which is what the answer has. The open problem `ex3_7_le_15` asks for 15: a circuit of that size, if there is one, does not contain these counters.
 
 ## Why a "none" here can be believed
 
@@ -124,8 +124,8 @@ python3 selftest.py decoders.json selftest.json                # the formula aga
 python3 mutants.py decoders.json mutants.json                  # five planted faults, each refused
 python3 search.py decoders.json thr3_7_le_17 decoder 1 8 work thr_decoder.json --seconds 900
 python3 search.py decoders.json ex3_7_le_16 decoder 1 8 work ex_decoder.json --seconds 900
-python3 search.py decoders.json thr3_7_le_17 completion 1 7 work thr_completion.json --seconds 1200     # the wider question
-python3 search.py decoders.json ex3_7_le_16 completion 1 7 work ex_completion.json --seconds 1200     # the wider question
+python3 search.py decoders.json thr3_7_le_17 completion 1 7 work thr_completion.json --seconds 6000 --memory-mib 13000     # the wider question
+python3 search.py decoders.json ex3_7_le_16 completion 1 7 work ex_completion.json --seconds 6000 --memory-mib 13000     # the wider question
 ```
 
 The formulas are the same bytes on every run: the two for seven gates are here as `thr3_7_le_17_decoder_7.cnf` (SHA-256
