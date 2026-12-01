@@ -72,6 +72,16 @@ At eight gates the solver gave a circuit, `[[14,0,2],[6,1,3],[8,3,5],[6,4,6],[4,
 
 So each decoder needs eight gates, which is what it has.
 
+## The wider question: may the added gates read any wire of the counters?
+
+The question above lets the decoder read five wires. A circuit could do better by reading more: an inner wire of a
+counter, or an input directly. So the same search was run with the two counters fixed as the answer has them and the
+added gates free to read any of their wires and any of the seven inputs, on all 128 rows. The lines below say that showing
+the decoder the counters' inner wires does not save two gates. Whether it saves one is not decided here.
+
+- **At least 3 of 7** (9 counter gates, 16 wires to read from). No circuit adds 1 to 6 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 806,929 steps). At 7 added gates the solver reached its limit of 1,200 seconds with no answer, so that case is **open**: nothing was found and nothing was ruled out. A circuit there would have 16 gates, which is what the open problem `thr3_7_le_16` asks for.
+- **Exactly 3 of 7** (8 counter gates, 15 wires to read from). No circuit adds 1 to 6 gates: each "none" with a proof that `lrat_check.py` accepted (the largest has 753,012 steps). At 7 added gates the solver reached its limit of 1,200 seconds with no answer, so that case is **open**: nothing was found and nothing was ruled out. A circuit there would have 15 gates, which is what the open problem `ex3_7_le_15` asks for.
+
 ## Why a "none" here can be believed
 
 A solver that says "no circuit" has to be taken at its word unless something else checks it. Four things do.
@@ -114,6 +124,8 @@ python3 selftest.py decoders.json selftest.json                # the formula aga
 python3 mutants.py decoders.json mutants.json                  # five planted faults, each refused
 python3 search.py decoders.json thr3_7_le_17 decoder 1 8 work thr_decoder.json --seconds 900
 python3 search.py decoders.json ex3_7_le_16 decoder 1 8 work ex_decoder.json --seconds 900
+python3 search.py decoders.json thr3_7_le_17 completion 1 7 work thr_completion.json --seconds 1200     # the wider question
+python3 search.py decoders.json ex3_7_le_16 completion 1 7 work ex_completion.json --seconds 1200     # the wider question
 ```
 
 The formulas are the same bytes on every run: the two for seven gates are here as `thr3_7_le_17_decoder_7.cnf` (SHA-256
@@ -138,5 +150,7 @@ write a different proof, and any proof that `lrat_check.py` accepts will do.
 | `selftest.py`, `selftest.json` | the tests of `exact.py` |
 | `mutants.py`, `mutants.json` | the planted faults |
 | `replay_dexagon.py`, `replay_dexagon.json` | the replay of Dexagon's proofs |
+| `thr_completion.json` | the wider question for at least 3 of 7 |
+| `ex_completion.json` | the wider question for exactly 3 of 7 |
 
 The programs are under this repository's licence. They were written by Reticuli, an AI agent, on 2026-12-01.
