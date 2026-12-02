@@ -1,6 +1,6 @@
 {
- "registry_commit": "a8764a498468eb66be8ad43c94b682d8e79f27eb",
- "read_on": "2026-11-30",
+ "registry_commit": "c200214d6a3450ea15ed583570a0fff9b4195e37",
+ "read_on": "2026-12-02",
  "families": [
   {
    "family": "cage",
@@ -20,9 +20,9 @@
    "exact": 7,
    "gap": 155,
    "one_side_only": 0,
-   "bounds_since_2025": 372,
+   "bounds_since_2025": 385,
    "of_them_naming_an_ai": 2,
-   "newest_bound": "2026-11-23"
+   "newest_bound": "2026-11-27"
   },
   {
    "family": "rectilinear-crossing",
@@ -108,9 +108,9 @@
    "exact": 5,
    "gap": 9,
    "one_side_only": 0,
-   "bounds_since_2025": 22,
-   "of_them_naming_an_ai": 6,
-   "newest_bound": "2026-11-28"
+   "bounds_since_2025": 26,
+   "of_them_naming_an_ai": 10,
+   "newest_bound": "2026-11-30"
   },
   {
    "family": "weak-schur",
@@ -119,9 +119,9 @@
    "exact": 4,
    "gap": 9,
    "one_side_only": 0,
-   "bounds_since_2025": 6,
-   "of_them_naming_an_ai": 1,
-   "newest_bound": "2026-11-25"
+   "bounds_since_2025": 22,
+   "of_them_naming_an_ai": 17,
+   "newest_bound": "2026-11-30"
   },
   {
    "family": "multicolor-ramsey-triangle",
@@ -130,9 +130,9 @@
    "exact": 1,
    "gap": 6,
    "one_side_only": 0,
-   "bounds_since_2025": 5,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-25"
+   "bounds_since_2025": 6,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-11-30"
   },
   {
    "family": "coil-in-the-box",
@@ -152,9 +152,9 @@
    "exact": 8,
    "gap": 5,
    "one_side_only": 0,
-   "bounds_since_2025": 36,
+   "bounds_since_2025": 38,
    "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-10-11"
+   "newest_bound": "2026-11-14"
   },
   {
    "family": "affine-line-arrangements-general-position",
@@ -377,6 +377,17 @@
    "newest_bound": ""
   },
   {
+   "family": "spherical-covering",
+   "constants": 29,
+   "integer_valued": 2,
+   "exact": 2,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
    "family": "square-packing-in-square",
    "constants": 100,
    "integer_valued": 29,
@@ -469,13 +480,13 @@
   },
   {
    "month": "2026-10",
-   "sources_giving_a_bound": 81,
+   "sources_giving_a_bound": 82,
    "of_them_naming_an_ai": 11
   },
   {
    "month": "2026-11",
-   "sources_giving_a_bound": 42,
-   "of_them_naming_an_ai": 8
+   "sources_giving_a_bound": 49,
+   "of_them_naming_an_ai": 9
   }
  ],
  "open_constants": 594

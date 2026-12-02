@@ -1,6 +1,6 @@
 {
- "read_on": "2026-11-30",
- "ledger_entries": 297,
+ "read_on": "2026-12-02",
+ "ledger_entries": 623,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -39,11 +39,11 @@
   },
   {
    "goal": "sorting-networks",
-   "problems": 47,
+   "problems": 101,
    "open_questions": 3,
-   "known_results": 44,
+   "known_results": 98,
    "open_questions_answered": 0,
-   "known_results_answered": 32,
+   "known_results_answered": 89,
    "open_ids": [
     [
      "beat_14",
@@ -116,17 +116,17 @@
   },
   {
    "goal": "registry-bounds",
-   "problems": 56,
+   "problems": 117,
    "open_questions": 0,
-   "known_results": 56,
+   "known_results": 117,
    "open_questions_answered": 0,
-   "known_results_answered": 51,
+   "known_results_answered": 101,
    "open_ids": []
   },
   {
    "goal": "degree-diameter",
-   "problems": 28,
-   "open_questions": 26,
+   "problems": 29,
+   "open_questions": 27,
    "known_results": 2,
    "open_questions_answered": 0,
    "known_results_answered": 2,
@@ -137,6 +137,10 @@
     ],
     [
      "dd_11_2_gt_106",
+     false
+    ],
+    [
+     "dd_11_2_gt_108",
      false
     ],
     [
@@ -239,11 +243,11 @@
   },
   {
    "goal": "snakes-and-coils",
-   "problems": 14,
-   "open_questions": 10,
-   "known_results": 4,
+   "problems": 16,
+   "open_questions": 11,
+   "known_results": 5,
    "open_questions_answered": 0,
-   "known_results_answered": 4,
+   "known_results_answered": 5,
    "open_ids": [
     [
      "coil_10_gt_374",
@@ -282,6 +286,10 @@
      false
     ],
     [
+     "snake_13_gt_2950",
+     false
+    ],
+    [
      "snake_9_gt_191",
      false
     ]
@@ -293,7 +301,7 @@
    "open_questions": 11,
    "known_results": 4,
    "open_questions_answered": 0,
-   "known_results_answered": 0,
+   "known_results_answered": 4,
    "open_ids": [
     [
      "schur_10_ge_62374",
@@ -340,25 +348,147 @@
      false
     ]
    ]
+  },
+  {
+   "goal": "symmetric-circuits",
+   "problems": 126,
+   "open_questions": 21,
+   "known_results": 105,
+   "open_questions_answered": 0,
+   "known_results_answered": 91,
+   "open_ids": [
+    [
+     "within_6_0011000_12",
+     false
+    ],
+    [
+     "within_6_0101000_12",
+     false
+    ],
+    [
+     "within_6_0101100_13",
+     false
+    ],
+    [
+     "within_6_0101100_14",
+     false
+    ],
+    [
+     "within_6_0110010_12",
+     false
+    ],
+    [
+     "within_6_0110100_13",
+     false
+    ],
+    [
+     "within_6_0110100_14",
+     false
+    ],
+    [
+     "within_6_0111000_12",
+     false
+    ],
+    [
+     "within_6_0111000_13",
+     false
+    ],
+    [
+     "within_6_0111010_12",
+     false
+    ],
+    [
+     "within_6_1000110_12",
+     false
+    ],
+    [
+     "within_6_1000110_13",
+     false
+    ],
+    [
+     "within_6_1001010_13",
+     false
+    ],
+    [
+     "within_6_1010010_13",
+     false
+    ],
+    [
+     "within_6_1011000_12",
+     false
+    ],
+    [
+     "within_6_1011000_13",
+     false
+    ],
+    [
+     "within_6_1011100_12",
+     false
+    ],
+    [
+     "within_6_1011100_13",
+     false
+    ],
+    [
+     "within_6_1100100_13",
+     false
+    ],
+    [
+     "within_6_1101000_12",
+     false
+    ],
+    [
+     "within_6_1101000_14",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "three-of-six",
+   "problems": 88,
+   "open_questions": 1,
+   "known_results": 87,
+   "open_questions_answered": 0,
+   "known_results_answered": 28,
+   "open_ids": [
+    [
+     "three_of_six_proved",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "target-sums",
+   "problems": 9,
+   "open_questions": 1,
+   "known_results": 8,
+   "open_questions_answered": 0,
+   "known_results_answered": 5,
+   "open_ids": [
+    [
+     "after47",
+     false
+    ]
+   ]
   }
  ],
  "levels": {
-  "warm-up": 38,
-  "solid": 59,
-  "hard": 99,
-  "open": 63
+  "warm-up": 62,
+  "solid": 196,
+  "hard": 254,
+  "open": 88
  },
  "levels_answered": {
-  "warm-up": 36,
-  "solid": 59,
-  "hard": 66,
+  "warm-up": 58,
+  "solid": 133,
+  "hard": 206,
   "open": 3
  },
  "totals": {
-  "problems": 259,
-  "open_questions": 63,
-  "known_results": 196,
+  "problems": 600,
+  "open_questions": 88,
+  "known_results": 512,
   "open_questions_answered": 3,
-  "known_results_answered": 161
+  "known_results_answered": 397
  }
 }

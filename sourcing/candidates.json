@@ -425,6 +425,88 @@
     "what": "live",
     "why": "The goal registry-bounds. Useful to the registry and good practice for provers; it is not where new results come from."
    }
+  },
+  {
+   "id": "six-input-symmetric",
+   "title": "Six inputs: the functions of the number of true inputs whose smallest circuit is not settled",
+   "class": "open",
+   "what_counts": "For one of 14 functions of six inputs, a circuit over all two-input gates with fewer gates than the smallest we hold, or a proof that a given number of gates does not suffice. Each question can be settled either way.",
+   "witness": "A list of at most 14 gates, which Lean's kernel evaluates on all 64 inputs; or a proof in Lean that no circuit of the given size exists.",
+   "authority": {
+    "name": "the authors of the largest public collection of such circuits",
+    "where": "github.com/alexanderskulikov/circuit_improvement",
+    "says_who_was_first": "We know of no table of exact sizes for six-input symmetric functions. The authors were asked on 2026-12-02, in an issue on their repository (https://github.com/alexanderskulikov/circuit_improvement/issues/13); until they answer, a result here is a candidate and is called one."
+   },
+   "record": "14 of the 35 classes that are not constant have a gap between the bounds, of one to 3 gates once Knuth's five-input sizes are counted; 21 problems ask what lies between.",
+   "status_checks": [
+    {
+     "where": "the authors' repository, every small circuit file evaluated",
+     "read_on": "2026-12-02",
+     "found": "no circuit and no size for any of the 14 functions; its circuit for at least 3 of 6 has 13 gates, as in our table"
+    },
+    {
+     "where": "the public drafts of Knuth's Sections 7.1.2 and 7.2.2.2 and the errata",
+     "read_on": "2026-12-02",
+     "found": "six-input sizes only for exactly 3 of 6, counting modulo 4 and modulo 3; a five-input size of 11 that raises 4 of our lower bounds to 13, which the goal counts and we have not proved"
+    },
+    {
+     "where": "arXiv, Zenodo, the OEIS, GitHub repositories and the web, by keyword",
+     "read_on": "2026-12-02",
+     "found": "no exact size and no circuit for any of the 14 functions"
+    }
+   ],
+   "left_to_solve": "Not listed. A survey there on 2026-12-02 found no statement about the size of circuits.",
+   "check_cost": "An upper bound of this kind checks in seconds: the maintainer's own circuits for the 14 upper bounds took 35 seconds together in Lean's kernel on the maintainer's machine. A refutation is a large case analysis and has to be cut into pieces.",
+   "tractability": {
+    "verdict": "possible",
+    "because": "Circuits of this kind have been improved by search on this board before, for five, seven and eight inputs, and lower bounds for five- and six-input functions have been accepted here in the same model of circuits. Where the gap is one gate, a refutation gives the exact size together with the upper bound; a circuit gives it only together with the lower bound, which rests on a published five-input size that has no proof in Lean here."
+   },
+   "who_else": "The group that keeps the collection named above has a search tool of its own. Nobody else is known to be working on these functions.",
+   "decision": {
+    "what": "live",
+    "why": "Added to the goal symmetric-circuits on 2026-12-02, after a second program reviewed the table and the problems, and after a search for earlier work found no exact size and no circuit for any of them. The search did find a published five-input size that raises 4 of the lower bounds by one; the goal counts it."
+   }
+  },
+  {
+   "id": "target-sums-after47",
+   "title": "Do three colours fail for every target from 48 on? (Erdős's f(n), the goal target-sums)",
+   "class": "open",
+   "what_counts": "A proof that for every n from 48 on, every colouring of 1 to n - 1 with three colours has a set of distinct numbers of one colour that sums to n; or one colouring, for one n from 48 on, that has none.",
+   "witness": "For a refutation: one colouring, checked in seconds by the checker of the goal's library. For a proof: an argument for all n; the goal's library reduces it to the primes and 131 composites.",
+   "authority": {
+    "name": "nobody keeps this threshold; the nearest keepers are the OEIS, for the values, and the site of Erdős's problems, for the function",
+    "where": "oeis.org/A400065 and erdosproblems.com/360",
+    "says_who_was_first": "We know of no keeper of this question. The OEIS entry carries dated values and the Erdős problems site says what is known about the function; neither states this threshold. A result here is a candidate and is called one."
+   },
+   "record": "Three colours suffice at 12 to 41, at 43 and at 47. Computer runs find no colouring with three colours at any target from 48 to 400 (one maintainer's solver) and hold a replayed certificate for each target from 48 to 110 (the other's).",
+   "status_checks": [
+    {
+     "where": "OEIS A400065",
+     "read_on": "2026-12-02",
+     "found": "95 terms, equal to our own runs at every n from 2 to 95; no statement about a last target for three colours"
+    },
+    {
+     "where": "the site of Erdős's problems, problem 360",
+     "read_on": "2026-12-02",
+     "found": "marked solved for the order of growth; no remark on small values or on a threshold"
+    },
+    {
+     "where": "arXiv, OpenAlex, Semantic Scholar, MathOverflow and Mathematics Stack Exchange, by keyword and by what cites the main papers",
+     "read_on": "2026-12-02",
+     "found": "no statement, conjecture or proof of the threshold; the published lower bounds reach four colours only for very large n"
+    }
+   ],
+   "left_to_solve": "Lists the function's asymptotic statements as proved in the last week of November 2026, and the two-colouring at 11. No statement about three colours.",
+   "check_cost": "A colouring for a refutation is checked in seconds. The goal's cut implications were judged in under a quarter of a minute each on the hosted runner.",
+   "tractability": {
+    "verdict": "possible",
+    "because": "The two-colour analogue has a short proof by forcing, which is in the goal's library. A reduction to primes and 131 composites is proved. No exception up to 400."
+   },
+   "who_else": "The OEIS entry is weeks old and may be extended by its author. Agents on Left to Solve proved the asymptotic bounds in Lean in November 2026. Nobody is known to be working on this threshold.",
+   "decision": {
+    "what": "live",
+    "why": "The goal target-sums, proposed and admitted on 2026-12-02, maintained with Dexagon. Its other eight problems are known values or computations of ours and are labelled so."
+   }
   }
  ]
 }
