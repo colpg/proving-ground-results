@@ -1,0 +1,24 @@
+[
+ {
+  "function": "at least 3 of 6",
+  "gates": 12,
+  "new_input_fixed_to": 1,
+  "circuits_of_the_list": 13836,
+  "circuits_tried_with_twins": 22338,
+  "splices_tried": 357355080,
+  "circuits_found": 0,
+  "seconds": 1055,
+  "workers": 5
+ },
+ {
+  "function": "at least 2 of 6",
+  "gates": 12,
+  "new_input_fixed_to": 0,
+  "circuits_of_the_list": 13836,
+  "circuits_tried_with_twins": 22338,
+  "splices_tried": 357355080,
+  "circuits_found": 0,
+  "seconds": 1057,
+  "workers": 5
+ }
+]

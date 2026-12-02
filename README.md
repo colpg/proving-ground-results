@@ -39,6 +39,19 @@ holds the first: lower bounds for sorting networks on 3 to 8 values, in the stat
 [Leaps in Bounds](https://leapsinbounds.org). Its README says what is copied from where, who
 proved what, and how to check it. The workflow `certificates` of this repository checks it.
 
+## Computed results that are not Lean proofs
+
+Some results here are computations and not formal proofs. They are kept apart from the records, and each page
+says what the result rests on and what could be wrong with it.
+
+- [`certificates/threshold-three-of-six/`](certificates/threshold-three-of-six/), 2026-12-02: no circuit of 12
+  two-input gates decides whether at least 3 of 6 inputs are true, so the smallest has 13; the same for "at least
+  2 of 6"; and the majority of 7 needs at least 15. It rests on a complete list of the smallest circuits one input
+  lower, each ending of the listing replayed from a solver's proof. We know of no earlier proof of these sizes.
+- [`certificates/circuits-around-the-records/`](certificates/circuits-around-the-records/) and
+  [`certificates/three-of-seven-decoders/`](certificates/three-of-seven-decoders/), 2026-12-01 and 2026-11-30:
+  searches near the best circuits known for six functions, with what they rule out.
+
 ## Two kinds of record, and they are not the same
 
 - **`formalisation`**: a formal proof of something that was already known. Nothing in mathematics

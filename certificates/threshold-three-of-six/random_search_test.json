@@ -1,0 +1,11 @@
+{
+ "seeds": 8000,
+ "found": 7966,
+ "list_circuits": 13836,
+ "twins_beside_the_list": 8502,
+ "circuits_spliced": 22338,
+ "found_that_are_twins_only": 2776,
+ "distinct_circuits_hit": 5653,
+ "misses": [],
+ "seconds": 2283
+}
