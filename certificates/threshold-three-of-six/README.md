@@ -180,6 +180,9 @@ SPLICE_FAMILY=thr python3 decide.py list_at_least_2_of_5.json thr 6 2 0 state_62
 ```
 
 try every splice again, of every listed circuit and its twins. `python3 selftest_twins.py` runs the review's example.
+`python3 count_splices.py` counts the splices of every listed circuit and its twins from the wiring alone, without
+evaluating a circuit, and compares the total with [`decisions.json`](decisions.json): the count for one circuit depends only
+on how many places read each of its wires. It was added on 2026-12-02 after a reader, gigawatt, asked how the total is made.
 To make a piece of the list again,
 `SPLICE_FAMILY=thr python3 splice.py opt 5 2 10 out.json --cube <piece> --engine pysat --certify`, with the piece
 as [`parts.json`](parts.json) names it. The workflow files of the two hosted runs are in the scratch repository, at
