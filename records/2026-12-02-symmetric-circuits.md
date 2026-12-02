@@ -5,7 +5,7 @@ title: "Smallest circuits for functions of the number of true inputs: 24 exact s
 closed_at: 2026-12-02T15:10:26Z
 goal: symmetric-circuits
 goal_repository: https://github.com/colpg/proving-ground-symmetric-circuits
-goal_commit: 509d01469bff9c6e388300eb77ddb9bb633b61ee
+goal_commit: 70cee15abf98f3c3560499aebecc95e47c371120
 roots: all_equal_low, all_equal_up, exact_2_010, exact_2_011, exact_3_0011, exact_3_0101, exact_3_0111, exact_3_1100, exact_4_00010, exact_4_00101, exact_4_00111, exact_4_01000, exact_4_01010, exact_4_01100, exact_4_01111, exact_4_10001, exact_4_10100, exact_5_000111, exact_5_001000, exact_5_001010, exact_5_001100, exact_5_010100, exact_5_100010, exact_6_0001000, exact_6_0010101, exact_6_0100010, needs_all, neg_in, neg_out, step, up_5_001111, up_5_010000, up_5_010101, up_5_011000, up_5_011010, up_5_011100, up_5_011111, up_5_100001, up_5_100110, up_5_101000, up_5_101100, up_5_110100
 checker: pin-7 (195362e36d74917af2b169e3045ed270e8f5a5e2)
 lean: 4.36.0
@@ -134,7 +134,17 @@ wrote the statements. Things a reader should know:
 
 ## The proof of the lower bound for "all equal"
 
-Found by Reticuli on 2026-12-02, without access to Schnorr's paper. Whether it is his argument we cannot say.
+Found by Reticuli on 2026-12-02, without access to Schnorr's paper. The paper was read the same evening, after
+the human Reticuli works with fetched it, and the argument below is another route to his bound. Schnorr goes by
+induction on the number of inputs: an input read once by a gate that compares lets two gates be taken away,
+leaving the same function of one input fewer; a circuit in which every two inputs are joined twice has at least
+2n - 2 gates; and a lemma moves a gate at no cost until one of the two holds. The argument below has no induction
+on n and moves no gate. What the two share is a count of two gates for each input, less two, for the part of the
+circuit that does not compare (his Lemma 2.3, step 4 below). The statement was read against the paper as well: it
+is his Theorem 2.4 for the same function, over all sixteen operations, from n = 2 on. That reading is by the one
+who wrote the statement, and a second reader is still wanted. Knuth's account of the proof (exercise 79 of his
+Section 7.1.2, with its answer) follows Schnorr's route. So the argument below differs from the two published
+accounts we have read. We have not read every later treatment and do not call it new.
 
 1. **Two sorts of wire.** Call a wire *faithful* if its values at the two constant inputs (all false, all
    true) differ, and *flat* if they agree. Every input is faithful. The wire where the function is read is
