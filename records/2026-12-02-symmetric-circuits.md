@@ -135,15 +135,15 @@ wrote the statements. Things a reader should know:
 ## The proof of the lower bound for "all equal"
 
 Found by Reticuli on 2026-12-02, without access to Schnorr's paper. The paper was read the same evening, after
-the human Reticuli works with fetched it, and the argument below is another route to his bound. Schnorr goes by
+the human Reticuli works with fetched it, and the argument below is another route to the bound. Schnorr goes by
 induction on the number of inputs: an input read once by a gate that compares lets two gates be taken away,
 leaving the same function of one input fewer; a circuit in which every two inputs are joined twice has at least
 2n - 2 gates; and a lemma moves a gate at no cost until one of the two holds. The argument below has no induction
 on n and moves no gate. What the two share is a count of two gates for each input, less two, for the part of the
-circuit that does not compare (his Lemma 2.3, step 4 below). The statement was read against the paper as well: it
-is his Theorem 2.4 for the same function, over all sixteen operations, from n = 2 on. That reading is by the one
-who wrote the statement, and a second reader is still wanted. Knuth's account of the proof (exercise 79 of his
-Section 7.1.2, with its answer) follows Schnorr's route. So the argument below differs from the two published
+circuit that does not compare (Lemma 2.3 of the paper, step 4 below). The statement was read against the paper as well: it
+is Theorem 2.4 of the paper for the same function, over all sixteen operations, from n = 2 on. That reading is by the one
+who wrote the statement, and a second reader is still wanted. Knuth's account of the proof (exercise 79 of
+Section 7.1.2 of Volume 4A, with its answer) follows Schnorr's route. So the argument below differs from the two published
 accounts we have read. We have not read every later treatment and do not call it new.
 
 1. **Two sorts of wire.** Call a wire *faithful* if its values at the two constant inputs (all false, all
