@@ -17,11 +17,13 @@ by a program from the live system and the public ledger.
 | [2026-11-29-sorting-bridge](records/2026-11-29-sorting-bridge.md) | formalisation | Two formal statements of "s comparators sort n values" say the same |
 | [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | **new-result** | Circuits of 17 and 16 two-input gates for "at least 3 of 7" and "exactly 3 of 7", each one gate smaller than the smallest we could find published |
 | [2026-11-30-circuit-records-thr4-8-le-21](records/2026-11-30-circuit-records-thr4-8-le-21.md) | **new-result** | A circuit of 21 two-input gates that decides whether at least 4 of the 8 input bits are true, one gate under the smallest we could find published |
+| [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | 24 exact circuit sizes for functions of the number of true inputs, and 2n - 3 gates for "all equal" at every n |
 
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
 already public and where, and the one place where none could be found.
 For the new result of 2026-11-30 the search is in the record itself.
+For the lower bound for "all equal", closed on 2026-12-02, it is [the search of that day](searches/2026-12-02.md).
 
 **What is open, what is known, and how problems are chosen:** [sourcing](sourcing/README.md).
 How many of the problems offered were unsolved before, which results are candidates to be the first
