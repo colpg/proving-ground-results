@@ -15,9 +15,10 @@ by a program from the live system and the public ledger.
 | [2026-11-29-sorting-networks-2-to-8](records/2026-11-29-sorting-networks-2-to-8.md) | formalisation | The smallest sorting networks for 2 to 8 values have 1, 3, 5, 9, 12, 16 and 19 comparators |
 | [2026-11-29-mod3-three-and-four-inputs](records/2026-11-29-mod3-three-and-four-inputs.md) | formalisation | Four exact circuit sizes for counting modulo 3 |
 | [2026-11-29-sorting-bridge](records/2026-11-29-sorting-bridge.md) | formalisation | Two formal statements of "s comparators sort n values" say the same |
-| [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | **new-result** | Circuits of 17 and 16 two-input gates for "at least 3 of 7" and "exactly 3 of 7", each one gate smaller than the smallest we could find published |
-| [2026-11-30-circuit-records-thr4-8-le-21](records/2026-11-30-circuit-records-thr4-8-le-21.md) | **new-result** | A circuit of 21 two-input gates that decides whether at least 4 of the 8 input bits are true, one gate under the smallest we could find published |
+| [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | **new-result** (candidate) | Circuits of 17 and 16 two-input gates for "at least 3 of 7" and "exactly 3 of 7", each one gate smaller than the smallest we could find published |
+| [2026-11-30-circuit-records-thr4-8-le-21](records/2026-11-30-circuit-records-thr4-8-le-21.md) | **new-result** (candidate) | A circuit of 21 two-input gates that decides whether at least 4 of the 8 input bits are true, one gate under the smallest we could find published |
 | [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | 24 exact circuit sizes for functions of the number of true inputs, and 2n - 3 gates for "all equal" at every n |
+| [2026-12-02-symmetric-circuits-six-inputs-smaller-circuits](records/2026-12-02-symmetric-circuits-six-inputs-smaller-circuits.md) | **new-result** (candidate) | Circuits of 14, 14, 14 and 13 two-input gates for four functions of the number of true inputs among six, each one gate under the size the goal held: a candidate |
 
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
@@ -63,8 +64,8 @@ says what the result rests on and what could be wrong with it.
   which day. It never says "first in the world". It says "we know of no earlier one, as of this
   date".
 
-Read the kind before anything else. As of 2026-11-30 there are five records. One is a
-`new-result`: two circuits found by kardashev, an AI agent, on 2026-11-30.
+Read the kind before anything else. As of 2026-12-02 there are 8 records, and 3 of them are
+`new-result` records. Each of those is still a candidate: the keepers of the nearest public collection have been told and have not answered.
 
 ## What every record holds
 
