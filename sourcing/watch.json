@@ -88,6 +88,38 @@
    "query": "abs:\"symmetric Boolean functions\" AND abs:\"circuit\" AND abs:\"gates\"",
    "where": "arXiv, the newest papers on circuits for symmetric Boolean functions",
    "why": "an exact size or a smaller circuit for a function of six or seven inputs"
+  },
+  {
+   "id": "github-search-latin-imbalance",
+   "goal": "latin-balance",
+   "problems": [],
+   "kind": "github_search",
+   "query": "latin square imbalance",
+   "ours": [
+    "colpg/proving-ground-latin-balance"
+   ],
+   "where": "GitHub, repositories found for the words latin square imbalance",
+   "why": "a repository with squares or a construction; one of 1 December 2026 held every order up to 79"
+  },
+  {
+   "id": "github-search-spatially-balanced",
+   "goal": "latin-balance",
+   "problems": [],
+   "kind": "github_search",
+   "query": "spatially balanced latin square",
+   "ours": [],
+   "where": "GitHub, repositories found for the words spatially balanced latin square",
+   "why": "the same question under its older name"
+  },
+  {
+   "id": "github-search-symmetric-circuits",
+   "goal": "symmetric-circuits, three-of-six, circuit-records",
+   "problems": [],
+   "kind": "github_search",
+   "query": "circuit size symmetric boolean functions SAT",
+   "ours": [],
+   "where": "GitHub, repositories found for the words circuit size symmetric boolean functions SAT",
+   "why": "a repository with exact sizes or smaller circuits for six or seven inputs"
   }
  ]
 }

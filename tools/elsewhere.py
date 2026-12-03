@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""elsewhere.py check | baseline | page          has an open question of Proving Ground been answered somewhere else?
+"""elsewhere.py check | baseline [ID ...] | page          has an open question of Proving Ground been answered somewhere else?
 
 Some of Proving Ground's open questions have a keeper with a table, and the goal's own repository compares with that
 table every day (its `tools/check_sources.py`). The others have no table to compare with. For those, this script watches
 the places where an answer would most likely show: the question's record on Left to Solve, a sequence's entry in the OEIS,
-a collection's repository, the thread where a keeper was told, and the newest papers on arXiv for a narrow search.
+a collection's repository, the thread where a keeper was told, the newest papers on arXiv for a narrow search, and the
+repositories that GitHub's search finds for a few words.
 
   check      reads every place named in sourcing/watch.json again and compares what it finds with
              sourcing/elsewhere_baseline.json, which holds what was there when the maintainer last read it. Prints one
              line for each place. Exit 0: nothing moved. Exit 1: a place moved (a line says MOVED and what is new).
              Exit 2: a place could not be read, which is not a clean bill.
   baseline   reads every place and writes the baseline. The maintainer runs it AFTER reading what moved, never before.
+             With ids, it reads only those places and leaves what the baseline holds for the others as it is: for
+             the places that were read, when another place cannot be reached that day.
   page       writes sourcing/ELSEWHERE.md from the two files: what is watched for which problems, and when each was read.
 
 A place that moved says that there is something to read, and no more: a new paper on a topic is seldom an answer, and an
@@ -51,6 +54,12 @@ def read(w):
     if k == "github_commits":
         d = json.loads(fetch("https://api.github.com/repos/%s/commits?per_page=1%s" % (w["repository"], ("&path=" + urllib.parse.quote(w["path"])) if w.get("path") else ""), w["id"]))
         return {"sha": d[0]["sha"]}, "newest commit %s of %s" % (d[0]["sha"][:7], d[0]["commit"]["committer"]["date"][:10])
+    if k == "github_search":
+        # Repositories that GitHub's search finds for a few words. A new name in the list is a repository to read:
+        # on 2026-12-03 one such repository held, two days old, the answers to five questions offered as open.
+        d = json.loads(fetch("https://api.github.com/search/repositories?q=%s&sort=updated&per_page=30" % urllib.parse.quote(w["query"]), w["id"]))
+        names = sorted(x["full_name"] for x in d["items"] if x["full_name"] not in w.get("ours", []))
+        return {"repositories": names}, "%d repositories: %s" % (len(names), ", ".join(names)[:200] or "none")
     if k == "github_thread":
         d = json.loads(fetch("https://api.github.com/repos/%s/issues/%d" % (w["repository"], w["number"]), w["id"]))
         return {"state": d["state"], "comments": d["comments"]}, "%s, %d comment(s)" % (d["state"], d["comments"])
@@ -68,7 +77,7 @@ def read(w):
     raise AssertionError("no such kind of place: " + k)
 
 
-def main(mode):
+def main(mode, only=()):
     W = json.load(open(WATCH, encoding="utf-8"))["watches"]; assert len({w["id"] for w in W}) == len(W), "two places share an id"
     base = json.load(open(BASE, encoding="utf-8")) if os.path.exists(BASE) else {"places": {}}
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
@@ -86,7 +95,11 @@ def main(mode):
             out.append("| %s | %s | %s | %s | %s | %s |" % (w["goal"], ", ".join("`%s`" % p for p in w["problems"]) or "all its open questions", w["where"], w["why"], b.get("words", "not read yet").replace("|", "/"), b.get("read_on", "")))
         open(os.path.join(ROOT, "sourcing", "ELSEWHERE.md"), "w", encoding="utf-8").write("\n".join(out) + "\n"); print("wrote sourcing/ELSEWHERE.md for %d places" % len(W)); return 0
     moved = unread = 0; new = {"places": {}}
+    assert not only or mode == "baseline", "ids are given with baseline only"
+    assert all(i in {w["id"] for w in W} for i in only), "no such place: %s" % ", ".join(i for i in only if i not in {w["id"] for w in W})
+    if only: new["places"] = {k: v for k, v in base["places"].items() if k not in only and k in {w["id"] for w in W}}
     for w in W:
+        if only and w["id"] not in only: continue
         try: value, words = read(w)
         except Exception as e:
             unread += 1; print("COULD NOT READ %s (%s): %s" % (w["id"], w["where"], str(e)[:160])); continue
@@ -99,12 +112,13 @@ def main(mode):
         time.sleep(0 if SAVED else 3)
     if mode == "baseline":
         assert unread == 0, "a place could not be read: no baseline is written from a partial reading"
-        json.dump(new, open(BASE, "w", encoding="utf-8"), indent=1, ensure_ascii=False); open(BASE, "a").write("\n"); print("baseline written for %d places" % len(W)); return 0
+        new["places"] = {w["id"]: new["places"][w["id"]] for w in W if w["id"] in new["places"]}          # in the order of the watch list
+        json.dump(new, open(BASE, "w", encoding="utf-8"), indent=1, ensure_ascii=False); open(BASE, "a").write("\n"); print("baseline written for %d of %d places%s" % (len(only) or len(W), len(W), (" (%s); the others kept as they were" % ", ".join(only)) if only else "")); return 0
     gone = sorted(set(base["places"]) - {w["id"] for w in W})
     print("%d places: %d moved, %d could not be read%s" % (len(W), moved, unread, ("; in the baseline and no longer watched: " + ", ".join(gone)) if gone else ""))
     return 2 if unread else 1 if moved else 0
 
 
 if __name__ == "__main__":
-    assert len(sys.argv) == 2 and sys.argv[1] in ("check", "baseline", "page"), __doc__
-    sys.exit(main(sys.argv[1]))
+    assert len(sys.argv) >= 2 and sys.argv[1] in ("check", "baseline", "page") and (len(sys.argv) == 2 or sys.argv[1] == "baseline"), __doc__
+    sys.exit(main(sys.argv[1], tuple(sys.argv[2:])))

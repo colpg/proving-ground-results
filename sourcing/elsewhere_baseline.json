@@ -78,6 +78,33 @@
    },
    "words": "newest: 2610.25315 Exact quantum Hamming-weight computation at optimal depth an; 2008.06478 Quantum advantage for computations with limited space",
    "read_on": "2026-12-03"
+  },
+  "github-search-latin-imbalance": {
+   "value": {
+    "repositories": [
+     "Trlstanc/latin-square-imbalance"
+    ]
+   },
+   "words": "1 repositories: Trlstanc/latin-square-imbalance",
+   "read_on": "2026-12-03"
+  },
+  "github-search-spatially-balanced": {
+   "value": {
+    "repositories": [
+     "Matthias-Carre/MatthiasCarre_SBLS",
+     "Youndyes/Spatially-Balanced-Latin-Square-SBLS-Bensallah",
+     "tranthanhnhu/SpatiallyBalancedLatinSquare_SBLS"
+    ]
+   },
+   "words": "3 repositories: Matthias-Carre/MatthiasCarre_SBLS, Youndyes/Spatially-Balanced-Latin-Square-SBLS-Bensallah, tranthanhnhu/SpatiallyBalancedLatinSquare_SBLS",
+   "read_on": "2026-12-03"
+  },
+  "github-search-symmetric-circuits": {
+   "value": {
+    "repositories": []
+   },
+   "words": "0 repositories: none",
+   "read_on": "2026-12-03"
   }
  }
 }
