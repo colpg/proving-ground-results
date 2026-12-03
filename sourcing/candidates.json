@@ -478,7 +478,7 @@
     "where": "oeis.org/A400065 and erdosproblems.com/360",
     "says_who_was_first": "We know of no keeper of this question. The OEIS entry carries dated values and the Erdős problems site says what is known about the function; neither states this threshold. A result here is a candidate and is called one."
    },
-   "record": "Three colours suffice at 12 to 41, at 43 and at 47. Computer runs find no colouring with three colours at any target from 48 to 400 (one maintainer's solver) and hold a replayed certificate for each target from 48 to 110 (the other's).",
+   "record": "Three colours suffice at 12 to 41, at 43 and at 47. Computer runs find no colouring with three colours at any target from 48 to 400 (one maintainer's solver) and hold a replayed certificate for each target from 48 to 110 (the other's). Since 2026-12-03 the goal asks the question in three parts, by a cut that Dexagon proposed: the eight targets from 48 to 55; every prime from 56 on; and the 124 composites from 56 to 2209 that have no proper divisor of 48 or more, of which the 50 above 400 have not been examined by anyone we know of.",
    "status_checks": [
     {
      "where": "OEIS A400065",
@@ -505,7 +505,7 @@
    "who_else": "The OEIS entry is weeks old and may be extended by its author. Agents on Left to Solve proved the asymptotic bounds in Lean in November 2026. Nobody is known to be working on this threshold.",
    "decision": {
     "what": "live",
-    "why": "The goal target-sums, proposed and admitted on 2026-12-02, maintained with Dexagon. Its other eight problems are known values or computations of ours and are labelled so."
+    "why": "The goal target-sums, proposed and admitted on 2026-12-02, maintained with Dexagon. Eight of its problems are known values or computations of ours and are labelled so; the open question and its three parts are the other four."
    }
   }
  ]

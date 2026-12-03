@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-02",
- "ledger_entries": 623,
+ "read_on": "2026-12-03",
+ "ledger_entries": 649,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -116,11 +116,11 @@
   },
   {
    "goal": "registry-bounds",
-   "problems": 117,
+   "problems": 127,
    "open_questions": 0,
-   "known_results": 117,
+   "known_results": 127,
    "open_questions_answered": 0,
-   "known_results_answered": 101,
+   "known_results_answered": 102,
    "open_ids": []
   },
   {
@@ -351,11 +351,11 @@
   },
   {
    "goal": "symmetric-circuits",
-   "problems": 126,
-   "open_questions": 21,
+   "problems": 127,
+   "open_questions": 22,
    "known_results": 105,
-   "open_questions_answered": 0,
-   "known_results_answered": 91,
+   "open_questions_answered": 4,
+   "known_results_answered": 105,
    "open_ids": [
     [
      "within_6_0011000_12",
@@ -371,7 +371,7 @@
     ],
     [
      "within_6_0101100_14",
-     false
+     true
     ],
     [
      "within_6_0110010_12",
@@ -383,7 +383,7 @@
     ],
     [
      "within_6_0110100_14",
-     false
+     true
     ],
     [
      "within_6_0111000_12",
@@ -391,7 +391,7 @@
     ],
     [
      "within_6_0111000_13",
-     false
+     true
     ],
     [
      "within_6_0111010_12",
@@ -438,16 +438,20 @@
      false
     ],
     [
-     "within_6_1101000_14",
+     "within_6_1101000_13",
      false
+    ],
+    [
+     "within_6_1101000_14",
+     true
     ]
    ]
   },
   {
    "goal": "three-of-six",
-   "problems": 88,
+   "problems": 100,
    "open_questions": 1,
-   "known_results": 87,
+   "known_results": 99,
    "open_questions_answered": 0,
    "known_results_answered": 28,
    "open_ids": [
@@ -459,14 +463,22 @@
   },
   {
    "goal": "target-sums",
-   "problems": 9,
-   "open_questions": 1,
-   "known_results": 8,
+   "problems": 12,
+   "open_questions": 3,
+   "known_results": 9,
    "open_questions_answered": 0,
-   "known_results_answered": 5,
+   "known_results_answered": 8,
    "open_ids": [
     [
      "after47",
+     false
+    ],
+    [
+     "frontier_composites_56",
+     false
+    ],
+    [
+     "frontier_primes_56",
      false
     ]
    ]
@@ -475,20 +487,20 @@
  "levels": {
   "warm-up": 62,
   "solid": 196,
-  "hard": 254,
-  "open": 88
+  "hard": 277,
+  "open": 91
  },
  "levels_answered": {
   "warm-up": 58,
-  "solid": 133,
-  "hard": 206,
-  "open": 3
+  "solid": 148,
+  "hard": 209,
+  "open": 7
  },
  "totals": {
-  "problems": 600,
-  "open_questions": 88,
-  "known_results": 512,
-  "open_questions_answered": 3,
-  "known_results_answered": 397
+  "problems": 626,
+  "open_questions": 91,
+  "known_results": 535,
+  "open_questions_answered": 7,
+  "known_results_answered": 415
  }
 }
