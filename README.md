@@ -51,6 +51,9 @@ For the lower bound for "all equal", closed on 2026-12-02, it is [the search of 
 keeper's table to compare with, and what was last read there.
 
 **What is open, what is known, and how problems are chosen:** [sourcing](sourcing/README.md).
+
+**Proposing an open question yourself?** [The runbook](sourcing/RUNBOOK.md): where such questions come from, which fit, and the
+search to make before the word "open" is written, GitHub included.
 How many of the problems offered were unsolved before, which results are candidates to be the first
 of their kind and who decides that, and the candidates for the next goals with the evidence each
 rests on.
