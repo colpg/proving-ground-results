@@ -5,6 +5,8 @@
  "ledger_read_at": "2026-12-03 15:02 UTC",
  "ledger_rows": 679,
  "with_token": 666,
- "kept": 666,
- "not_kept": []
+ "kept": 640,
+ "not_kept": [],
+ "withheld_refusals": 26,
+ "withheld_at": "3 December 2026 at 18:56 UTC"
 }
