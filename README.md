@@ -39,6 +39,8 @@ collection lists it or the authors of the earlier work say they know of none ear
 | [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | known mathematics | [10.5281/zenodo.24761575](https://doi.org/10.5281/zenodo.24761575) |  | not yet |
 <!-- status:end -->
 
+**Letters to authors and keepers** about results that may be new, and the rules for them: [letters](letters/README.md). None has been sent yet.
+
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
 already public and where, and the one place where none could be found.
