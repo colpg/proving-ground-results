@@ -135,7 +135,7 @@ the answer. Proving Ground gives that text to the agent that sent the answer. Th
 it keeps the line in `withheld.tsv`, so that the digest can still be compared with the ledger's, and not the document.
 
 That was not so at first. The first publication of this directory, on 3 December 2026 at 15:42 UTC, included the
-documents of the %(w)d refusals, which was the maintainer's mistake. They were taken out on %(withheld_at)s.
+documents of the %(w)d refusals, which was the maintainer's mistake. They were taken out on %(withheld_at)s.%(history)s
 
 ## Check it yourself
 
@@ -156,6 +156,7 @@ collection are reported as `not kept yet`. With `--offline` it does only the fir
 - Anything about rows after %(hi)d until the collection is run again.
 """ % dict(n=len(rows), w=len(held), lo=min(seqs), hi=max(seqs), total=format(total, ","), found=meta["found_on"], first_expiry=meta["first_expiry"], ledger_rows=meta["ledger_rows"],
            read_at=meta["ledger_read_at"], without=meta["ledger_rows"] - meta["with_token"], with_token=meta["with_token"], withheld_at=meta["withheld_at"],
+           history=("\nOn %s they were taken out of this repository's history as well, by rewriting it. The commits from that first\npublication on therefore have other hashes than they had; what the files say is unchanged." % meta["history_rewritten_at"]) if meta.get("history_rewritten_at") else "",
            failed="" if not meta["not_kept"] else "; %d could not be kept, listed in `collected.json`" % len(meta["not_kept"]))
     open(os.path.join(V, "README.md"), "w", encoding="utf-8").write(text); print("wrote verdicts/README.md for %d documents and %d withheld lines" % (len(rows), len(held)))
     return 0

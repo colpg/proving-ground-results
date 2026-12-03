@@ -40,6 +40,8 @@ it keeps the line in `withheld.tsv`, so that the digest can still be compared wi
 
 That was not so at first. The first publication of this directory, on 3 December 2026 at 15:42 UTC, included the
 documents of the 26 refusals, which was the maintainer's mistake. They were taken out on 3 December 2026 at 18:56 UTC.
+On 3 December 2026 at 21:28 UTC they were taken out of this repository's history as well, by rewriting it. The commits from that first
+publication on therefore have other hashes than they had; what the files say is unchanged.
 
 ## Check it yourself
 
