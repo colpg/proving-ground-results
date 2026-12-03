@@ -120,6 +120,55 @@
    "ours": [],
    "where": "GitHub, repositories found for the words circuit size symmetric boolean functions SAT",
    "why": "a repository with exact sizes or smaller circuits for six or seven inputs"
+  },
+  {
+   "id": "github-search-degree-diameter",
+   "goal": "degree-diameter",
+   "problems": [],
+   "kind": "github_search",
+   "query": "degree diameter problem graph",
+   "ours": [
+    "colpg/proving-ground-degree-diameter",
+    "colpg/degree-diameter-search"
+   ],
+   "where": "GitHub, repositories found for the words degree diameter problem graph",
+   "why": "a larger graph for one of the pairs offered here, published as code and not sent to the registry"
+  },
+  {
+   "id": "github-search-snake-in-the-box",
+   "goal": "snakes-and-coils",
+   "problems": [],
+   "kind": "github_search",
+   "query": "snake in the box",
+   "ours": [
+    "colpg/proving-ground-snakes-and-coils"
+   ],
+   "where": "GitHub, repositories found for the words snake in the box",
+   "why": "a longer snake or coil for one of the dimensions 9 to 13"
+  },
+  {
+   "id": "github-search-weak-schur",
+   "goal": "schur-numbers",
+   "problems": [],
+   "kind": "github_search",
+   "query": "weak schur numbers",
+   "ours": [
+    "colpg/proving-ground-schur-numbers"
+   ],
+   "where": "GitHub, repositories found for the words weak schur numbers",
+   "why": "a longer colouring for one of the numbers offered here"
+  },
+  {
+   "id": "github-search-sorting-14",
+   "goal": "sorting-networks",
+   "problems": [],
+   "kind": "github_search",
+   "query": "sorting network 14 inputs",
+   "ours": [
+    "colpg/proving-ground-sorting-networks"
+   ],
+   "where": "GitHub, repositories found for the words sorting network 14 inputs",
+   "why": "a network of fewer comparators, or a proof that none exists"
   }
  ]
 }

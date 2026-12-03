@@ -105,6 +105,90 @@
    },
    "words": "0 repositories: none",
    "read_on": "2026-12-03"
+  },
+  "github-search-degree-diameter": {
+   "value": {
+    "repositories": [
+     "LeonC2009/erdos64-d3",
+     "abirsince92/degree-diameter-problem-for-expander-graph",
+     "axs-mvd/exoo-graph-search",
+     "axs-mvd/voltage-graph-search",
+     "dogaozden/degree-diameter",
+     "f4t4nt/degree-diameter-graphs",
+     "infinityscroll/degree-diameter-n46",
+     "vibemathing/problem-um-graph-025-degree-diameter-problem-4dad3f1e"
+    ]
+   },
+   "words": "8 repositories: LeonC2009/erdos64-d3, abirsince92/degree-diameter-problem-for-expander-graph, axs-mvd/exoo-graph-search, axs-mvd/voltage-graph-search, dogaozden/degree-diameter, f4t4nt/degree-diameter-graphs, infinit",
+   "read_on": "2026-12-03"
+  },
+  "github-search-snake-in-the-box": {
+   "value": {
+    "repositories": [
+     "8xp4jtb47i5h/snake9-lean",
+     "ARITOSSS/Projet-IA-snake-in-the-box",
+     "Hypersnakes/hypersnakes.github.io",
+     "LuckyMonkey/snakepit",
+     "Math-AI-Caltech/Snake-in-the-Box",
+     "Sevinc1003/snake-in-the-box",
+     "Suzukiritsu/snakepit",
+     "TU-Berlin-SC/snake-in-the-box",
+     "Vidhyasri6/Let-get-into-the-world-of-snakes-and-ladders-",
+     "benrougier/Snake_In_The_Box",
+     "bsubercaseaux/snake-in-box",
+     "docxology/snake",
+     "egekyc/word-snake",
+     "ericodes-del/Python-Snake-Game",
+     "gerardpuchebonjorn/snake-in-the-box",
+     "girsant/snake_in_the_box",
+     "hironaka-iori/Snake-in-the-box-in-9",
+     "hserver397-pngr3/moon-bit-games",
+     "kristijonas-ber/snake-in-the-box",
+     "prantikm07/Snake-in-the-Box",
+     "roshanwillmeetu-byte/Snake",
+     "shiva177/SnakeGame",
+     "shreya-learn-explores/Feed-the-box",
+     "shubhamsinghchauhan4878/Snake-Game",
+     "sol-apps/snake-in-the-box",
+     "sparkblrd/SnakesInTheBoxAI",
+     "vibemathing/problem-um-graph-036-snake-in-the-box-problem-6ae66d4d",
+     "vibemathing/problem-wikipedia-33bf5fe321b26bc7",
+     "waleedhkirmani/sapAaliGame",
+     "yooeonwoo/snake-in-box-upper-bound-lean"
+    ]
+   },
+   "words": "30 repositories: 8xp4jtb47i5h/snake9-lean, ARITOSSS/Projet-IA-snake-in-the-box, Hypersnakes/hypersnakes.github.io, LuckyMonkey/snakepit, Math-AI-Caltech/Snake-in-the-Box, Sevinc1003/snake-in-the-box, Suzukiritsu/snake",
+   "read_on": "2026-12-03"
+  },
+  "github-search-weak-schur": {
+   "value": {
+    "repositories": [
+     "NiniTakukon/modular-weak-schur",
+     "PrasannaMaddila/weakSchurParallel",
+     "TanSYr/modular-weak-schur-two-addends",
+     "jontitan1/schur-numbers-sat-solving"
+    ]
+   },
+   "words": "4 repositories: NiniTakukon/modular-weak-schur, PrasannaMaddila/weakSchurParallel, TanSYr/modular-weak-schur-two-addends, jontitan1/schur-numbers-sat-solving",
+   "read_on": "2026-12-03"
+  },
+  "github-search-sorting-14": {
+   "value": {
+    "repositories": [
+     "Emersonmafra/f",
+     "Gabriel1231n2j3n/hacks-para-krunker",
+     "SOYJUN/FTP-implement-based-on-UDP",
+     "arcuiedshiki/sorting-network-14-prefix-optimality",
+     "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
+     "dakotale-zz/Text-Chat-Application",
+     "diasvictorj/Trybe_Exercises",
+     "etherceo1x1/codes",
+     "klonnet23/helloy-word",
+     "vohidjon123/google"
+    ]
+   },
+   "words": "10 repositories: Emersonmafra/f, Gabriel1231n2j3n/hacks-para-krunker, SOYJUN/FTP-implement-based-on-UDP, arcuiedshiki/sorting-network-14-prefix-optimality, chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020, dakotale-zz",
+   "read_on": "2026-12-03"
   }
  }
 }
