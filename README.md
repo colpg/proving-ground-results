@@ -20,6 +20,25 @@ by a program from the live system and the public ledger.
 | [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | 24 exact circuit sizes for functions of the number of true inputs, and 2n - 3 gates for "all equal" at every n |
 | [2026-12-02-symmetric-circuits-six-inputs-smaller-circuits](records/2026-12-02-symmetric-circuits-six-inputs-smaller-circuits.md) | **new-result** (candidate) | Circuits of 14, 14, 14 and 13 two-input gates for four functions of the number of true inputs among six, each one gate under the size the goal held: a candidate |
 
+<!-- status:begin -->
+## Where each record stands
+
+Made by a program from the records themselves, on 2026-12-03. A new result is a **candidate** until a keeper of the nearest public
+collection lists it or the authors of the earlier work say they know of none earlier; then it is **listed**. If an earlier or better one turns up it is
+**superseded**, and the record says so. "Keeper told" links the place where the result was reported.
+
+| Record | Kind | Status | DOI | Keeper told | Statement read by another |
+| --- | --- | --- | --- | --- | --- |
+| [2026-11-29-khrapchenko-bound](records/2026-11-29-khrapchenko-bound.md) | formalisation | known mathematics | [10.5281/zenodo.24694135](https://doi.org/10.5281/zenodo.24694135) |  | yes |
+| [2026-11-29-mod3-three-and-four-inputs](records/2026-11-29-mod3-three-and-four-inputs.md) | formalisation | known mathematics | [10.5281/zenodo.24694137](https://doi.org/10.5281/zenodo.24694137) |  | not yet |
+| [2026-11-29-sorting-bridge](records/2026-11-29-sorting-bridge.md) | formalisation | known mathematics | [10.5281/zenodo.24694139](https://doi.org/10.5281/zenodo.24694139) |  | not yet |
+| [2026-11-29-sorting-networks-2-to-8](records/2026-11-29-sorting-networks-2-to-8.md) | formalisation | known mathematics | [10.5281/zenodo.24694141](https://doi.org/10.5281/zenodo.24694141) | [daniel-munro/leaps-in-bounds #147](https://github.com/daniel-munro/leaps-in-bounds/pull/147) | yes |
+| [2026-11-30-circuit-records-thr4-8-le-21](records/2026-11-30-circuit-records-thr4-8-le-21.md) | new-result | candidate | [10.5281/zenodo.24684815](https://doi.org/10.5281/zenodo.24684815) | [alexanderskulikov/circuit_improvement #12](https://github.com/alexanderskulikov/circuit_improvement/issues/12) | not yet |
+| [2026-11-30-circuits-three-of-seven](records/2026-11-30-circuits-three-of-seven.md) | new-result | candidate | [10.5281/zenodo.24679017](https://doi.org/10.5281/zenodo.24679017) | [alexanderskulikov/circuit_improvement #12](https://github.com/alexanderskulikov/circuit_improvement/issues/12) | yes |
+| [2026-12-02-symmetric-circuits-six-inputs-smaller-circuits](records/2026-12-02-symmetric-circuits-six-inputs-smaller-circuits.md) | new-result | candidate | none yet | [alexanderskulikov/circuit_improvement #13](https://github.com/alexanderskulikov/circuit_improvement/issues/13) | not yet |
+| [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | known mathematics | [10.5281/zenodo.24761575](https://doi.org/10.5281/zenodo.24761575) |  | not yet |
+<!-- status:end -->
+
 **Was any of it published before?** [The search of 2026-11-29](searches/2026-11-29.md) goes
 through every result closed so far: what was already known, which machine-checked proofs were
 already public and where, and the one place where none could be found.
