@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "f700f807-529a-4cba-8d0c-ea0bc6640016",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46377923033",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-mod3",
+  "commit": "e00ff4b47fb262b79cf521ddef2646d496d34815"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "23a14274b7da7da81de75ab03e55149797d478613a1424435047f7eebd06f2fc",
+ "fingerprint": "bfd6980cd4e298fb3cc36dc239d506d42964ab0aae990ebd2fbafba773d412c1",
+ "problem": "exact_5_2_split",
+ "answer_kind": "cut",
+ "theorem": "Mod3.exact_5_2_split",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "23a14274b7da7da81de75ab03e55149797d478613a1424435047f7eebd06f2fc",
+  "seconds": 1.3,
+  "export_bytes": 1181248,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 10.6,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\nchecked 557 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 556 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 556 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

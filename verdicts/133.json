@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "c464336c-5b51-4c23-9646-b74edd46b92e",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46300023659",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-sorting-networks",
+  "commit": "bcbd503e69b92162a2837ae639bb618229493ed8"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "16ca9737c96b471b9aa3ed0bca7d421a783227ac25218679428503dc8b9a9064",
+ "fingerprint": "e0a76953e562ef0300568733875839344d757195f2f5f5fd0556d4abe9ad91d4",
+ "problem": "low_6",
+ "answer_kind": "proof",
+ "theorem": "Sorting.low_6",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "16ca9737c96b471b9aa3ed0bca7d421a783227ac25218679428503dc8b9a9064",
+  "seconds": 5.9,
+  "export_bytes": 11755515,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 51.5,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl Sorting.low_5._proof_1_3: lean4lean took 4394\nchecked 2493 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 2492 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 2492 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

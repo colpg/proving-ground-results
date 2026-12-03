@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "6d276c9e-8651-4ff2-ae69-7dd048dc7f92",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46283675641",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-sorting-networks",
+  "commit": "650818ea8ba1a68cd58ef5bf630d216a34f75014"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "e15ce41637d1c25960161ce7fe9134cba742825697ba56485750d36f223b0a36",
+ "fingerprint": "e7b4e0654a597add1784acd2992edc9d72351e6a1d25ae8528dd59795646b548",
+ "problem": "exact_6",
+ "answer_kind": "proof",
+ "theorem": "Sorting.exact_6",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "e15ce41637d1c25960161ce7fe9134cba742825697ba56485750d36f223b0a36",
+  "seconds": 7.8,
+  "export_bytes": 14140770,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 44.9,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.exact_6.0.SixLocal.gate_coverage._proof_1_1: lean4lean took 1870\n[anonymous]:thmDecl _private.Proofs.exact_6.0.SixLocal.pull_swap._proof_1_2: lean4lean took 2176\nchecked 3310 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 3309 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 3309 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

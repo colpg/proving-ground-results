@@ -55,6 +55,12 @@ says what the result rests on and what could be wrong with it.
   [`certificates/three-of-seven-decoders/`](certificates/three-of-seven-decoders/), 2026-12-01 and 2026-11-30:
   searches near the best circuits known for six functions, with what they rule out.
 
+## Verdict documents
+
+[`verdicts/`](verdicts/) keeps the full verdict document of each judging the ledger records, so that the digest
+in a ledger token can be recomputed with no account anywhere. [Its README](verdicts/README.md) says why that is
+needed and what the copy does not show. To check it: `python3 tools/verdicts.py check`.
+
 ## Two kinds of record, and they are not the same
 
 - **`formalisation`**: a formal proof of something that was already known. Nothing in mathematics

@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "895f18a8-e33c-44b8-a606-2b5513ca6f51",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "195362e36d74917af2b169e3045ed270e8f5a5e2",
+  "run_id": "46849816405",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-7",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-sorting-networks",
+  "commit": "888c1f1f8529d1a9d0790a90a76227b52c14c4d6"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 101.1
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 84.1
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 21.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 51.1
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 49.0
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 58.1
+   }
+  ]
+ },
+ "answer_sha256": "4161659ad6f645d2b41c68d26c0884cfa3940bf6f8a6645f1076a1addb239abb",
+ "fingerprint": "b7bcb8dd8657e4a7a0f2f361a07c6c0b3b05d3431ebbf606e2e20e2cc9954a12",
+ "problem": "nine_w11747_12000",
+ "answer_kind": "proof",
+ "theorem": "Sorting.nine_w11747_12000",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "4161659ad6f645d2b41c68d26c0884cfa3940bf6f8a6645f1076a1addb239abb",
+  "seconds": 68.5,
+  "export_bytes": 11510860,
+  "memory_peak_bytes": 1573724160,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 365.4,
+ "memory_peak_bytes": 2072760320,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11836._proof_1_1: lean4lean took 1023\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11992._proof_1_1: lean4lean took 1265\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11991._proof_1_1: lean4lean took 1139\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11900._proof_1_1: lean4lean took 1016\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11861._proof_1_1: lean4lean took 1292\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11860._proof_1_1: lean4lean took 1270\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11806._proof_1_1: lean4lean took 1538\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11803._proof_1_1: lean4lean took 1253\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11804._proof_1_1: lean4lean took 1380\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11805._proof_1_1: lean4lean took 1248\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11789._proof_1_1: lean4lean took 1117\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11986._proof_1_1: lean4lean took 1216\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11912._proof_1_1: lean4lean took 1101\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11908._proof_1_1: lean4lean took 1496\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11909._proof_1_1: lean4lean took 1482\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11934._proof_1_1: lean4lean took 1414\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11933._proof_1_1: lean4lean took 1146\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11882._proof_1_1: lean4lean took 1064\n[anonymous]:thmDecl _private.Proofs.nine_w11747_12000.0.Sorting.Nine.CompactAnswer.w11901._proof_1_1: lean4lean took 1005\nchecked 2787 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 2786 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 2786 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

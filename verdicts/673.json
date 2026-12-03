@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "f4989213-9fad-4c8c-91f1-8da6738d9782",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "9740ad9fbd1bc8f03fd9a71844e16a2d08b086fe",
+  "run_id": "47129424197",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-9",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-three-of-six",
+  "commit": "3c2189d40ed5828a610d0865717b76d35e67816f"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 37.0
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 37.1
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 13.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 28.0
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 42.1
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 25.0
+   }
+  ]
+ },
+ "answer_sha256": "3a8690edd241dfc75d934d4f81d9858b00a0a929e9ea09738723e3918cbd492c",
+ "fingerprint": "cbdc6e6222d4ba64df91985baedc174ace61cc958f02cdb298f809c614fb71df",
+ "problem": "four_t_num_006",
+ "answer_kind": "proof",
+ "theorem": "Tap.four_t_num_006",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "3a8690edd241dfc75d934d4f81d9858b00a0a929e9ea09738723e3918cbd492c",
+  "seconds": 47.9,
+  "export_bytes": 10123766,
+  "memory_peak_bytes": 1004052480,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 184.2,
+ "memory_peak_bytes": 1574096896,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.four_t_num_006.0.FourThresholdNum6.p624._proof_1_1: lean4lean took 1016\n[anonymous]:thmDecl _private.Proofs.four_t_num_006.0.FourThresholdNum6.p660._proof_1_1: lean4lean took 1110\n[anonymous]:thmDecl _private.Proofs.four_t_num_006.0.FourThresholdNum6.p588._proof_1_1: lean4lean took 1144\n[anonymous]:thmDecl FourThresholdNum6.range6._proof_1_2: lean4lean took 2856\nchecked 2153 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 2152 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 2152 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "775a5ef2-01ea-4772-ae55-bebd19ce0e99",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46401445572",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "2c0af413cf817865247f50c95114305dba9fdd8d"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "dd8d33be33b4710d8e14dec7d30b7bc17829f21a0991794811e63d25718dabdb",
+ "fingerprint": "b7adf2d449a67b4aef2830cc7186ab4a7b55c8636c4681a042aed4cce28708c5",
+ "problem": "bb_shift_3",
+ "answer_kind": "proof",
+ "theorem": "Bounds.bb_shift_3",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "dd8d33be33b4710d8e14dec7d30b7bc17829f21a0991794811e63d25718dabdb",
+  "seconds": 62.9,
+  "export_bytes": 18977819,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 443.1,
+ "log_tail": "of_1: lean4lean took 1547\n[anonymous]:thmDecl BeaverBound.bound6_9_10._proof_1: lean4lean took 1007\n[anonymous]:thmDecl BeaverBound.bound6_7_10._proof_1: lean4lean took 1773\n[anonymous]:thmDecl BeaverBound.bound4_10_7._proof_1: lean4lean took 1762\n[anonymous]:thmDecl BeaverBound.bound6_11_3._proof_1: lean4lean took 2088\n[anonymous]:thmDecl BeaverBound.bound6_11_9._proof_1: lean4lean took 1223\n[anonymous]:thmDecl BeaverBound.bound6_3_8._proof_1: lean4lean took 2023\n[anonymous]:thmDecl BeaverBound.bound6_5_10._proof_1: lean4lean took 1122\n[anonymous]:thmDecl BeaverBound.bound4_10_3._proof_1: lean4lean took 2599\n[anonymous]:thmDecl BeaverBound.bound6_3_11._proof_1: lean4lean took 2068\n[anonymous]:thmDecl BeaverBound.bound6_10_7._proof_1: lean4lean took 2021\n[anonymous]:thmDecl BeaverBound.bound6_11_10._proof_1: lean4lean took 1052\n[anonymous]:thmDecl BeaverBound.bound4_9._proof_1: lean4lean took 2435\n[anonymous]:thmDecl BeaverBound.bound4_8._proof_1: lean4lean took 1817\n[anonymous]:thmDecl BeaverBound.bound6_1_10._proof_1: lean4lean took 1261\n[anonymous]:thmDecl BeaverBound.bound6_10_9._proof_1: lean4lean took 1058\n[anonymous]:thmDecl BeaverBound.bound6_9_7._proof_1: lean4lean took 1226\n[anonymous]:thmDecl BeaverBound.bound6_9_11._proof_1: lean4lean took 1220\n[anonymous]:thmDecl BeaverBound.bound6_9_3._proof_1: lean4lean took 2488\n[anonymous]:thmDecl BeaverBound.bound6_11_2._proof_1: lean4lean took 1216\n[anonymous]:thmDecl BeaverBound.bound4_10_9._proof_1: lean4lean took 1190\n[anonymous]:thmDecl BeaverBound.bound6_5_11._proof_1: lean4lean took 1679\n[anonymous]:thmDecl BeaverBound.bound6_8_11._proof_1: lean4lean took 1159\n[anonymous]:thmDecl BeaverBound.bound6_3_10._proof_1: lean4lean took 2292\n[anonymous]:thmDecl BeaverBound.bound6_3_9._proof_1: lean4lean took 1978\n[anonymous]:thmDecl BeaverBound.bound6_11_6._proof_1: lean4lean took 1158\n[anonymous]:thmDecl BeaverBound.bound6_11_0._proof_1: lean4lean took 2193\n[anonymous]:thmDecl BeaverBound.bound6_11_4._proof_1: lean4lean took 1657\n[anonymous]:thmDecl BeaverBound.bound6_11_7._proof_1: lean4lean took 1553\n[anonymous]:thmDecl BeaverBound.bound6_11_5._proof_1: lean4lean took 1599\n[anonymous]:thmDecl BeaverBound.bound6_10_11._proof_1: lean4lean took 2061\n[anonymous]:thmDecl BeaverBound.bound6_10_1._proof_1: lean4lean took 1249\n[anonymous]:thmDecl BeaverBound.bound6_10_3._proof_1: lean4lean took 1892\n[anonymous]:thmDecl BeaverBound.bound6_1_11._proof_1: lean4lean took 1701\n[anonymous]:thmDecl BeaverBound.bound6_1_3._proof_1: lean4lean took 1287\n[anonymous]:thmDecl BeaverBound.bound6_7_8._proof_1: lean4lean took 1350\n[anonymous]:thmDecl BeaverBound.bound6_7_2._proof_1: lean4lean took 1222\n[anonymous]:thmDecl BeaverBound.bound6_7_9._proof_1: lean4lean took 1378\n[anonymous]:thmDecl BeaverBound.bound6_7_0._proof_1: lean4lean took 1724\n[anonymous]:thmDecl BeaverBound.bound4_3_11._proof_1: lean4lean took 1387\n[anonymous]:thmDecl BeaverBound.bound4_3_10._proof_1: lean4lean took 1744\n[anonymous]:thmDecl BeaverBound.bound4_3_6._proof_1: lean4lean took 1050\n[anonymous]:thmDecl BeaverBound.bound4_10_1._proof_1: lean4lean took 1248\n[anonymous]:thmDecl BeaverBound.bound4_10_11._proof_1: lean4lean took 1900\nchecked 4269 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 4268 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 4268 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

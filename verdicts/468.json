@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "21a33fce-2317-4cae-8868-03fec6bf2454",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "195362e36d74917af2b169e3045ed270e8f5a5e2",
+  "run_id": "46851535186",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-7",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "f237ee2eb6aa4dea38b1ceacd2ea83c38ffb05eb"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 74.1
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 63.1
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 16.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 42.0
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 41.1
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 49.0
+   }
+  ]
+ },
+ "answer_sha256": "570d196725915c460aa9abc51a3a2e878821cf36b6f80a957ffa072de1ec8f1d",
+ "fingerprint": "03e238a53f5f7baf1b3901f27dbf1f67e1759a26d1f43d6a2612c9bdb7188a27",
+ "problem": "map_2_5",
+ "answer_kind": "proof",
+ "theorem": "Bounds.map_2_5",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "570d196725915c460aa9abc51a3a2e878821cf36b6f80a957ffa072de1ec8f1d",
+  "seconds": 63.3,
+  "export_bytes": 46417241,
+  "memory_peak_bytes": 1382825984,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 287.3,
+ "memory_peak_bytes": 2976759808,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p33._proof_1: lean4lean took 1297\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p12._proof_1: lean4lean took 1359\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p37._proof_1: lean4lean took 2295\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p9._proof_1: lean4lean took 1728\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p53._proof_1: lean4lean took 1705\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p27._proof_1: lean4lean took 1738\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p29._proof_1: lean4lean took 1393\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p25._proof_1: lean4lean took 2282\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p19._proof_1: lean4lean took 1379\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p23._proof_1: lean4lean took 2597\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p22._proof_1: lean4lean took 1069\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p21._proof_1: lean4lean took 1185\n[anonymous]:thmDecl DxFold.cross_congr._proof_1: lean4lean took 1439\n[anonymous]:thmDecl DxFold.cross_congr._proof_2: lean4lean took 1426\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p35._proof_1: lean4lean took 1757\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p15._proof_1: lean4lean took 1008\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p14._proof_1: lean4lean took 1298\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p16._proof_1: lean4lean took 2447\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p5._proof_1: lean4lean took 2866\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p50._proof_1: lean4lean took 1340\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p48._proof_1: lean4lean took 1322\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p46._proof_1: lean4lean took 2488\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p47._proof_1: lean4lean took 1045\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p57._proof_1: lean4lean took 2914\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p41._proof_1: lean4lean took 1232\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p40._proof_1: lean4lean took 1050\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p39._proof_1: lean4lean took 2667\n[anonymous]:thmDecl _private.Proofs.map_2_5.0.DxFold.p43._proof_1: lean4lean took 1355\nchecked 5716 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 5715 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 5715 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

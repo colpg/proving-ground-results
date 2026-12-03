@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "4bd5502a-8697-495f-b1a2-38d1a244c893",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "195362e36d74917af2b169e3045ed270e8f5a5e2",
+  "run_id": "46896258338",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-7",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-sorting-networks",
+  "commit": "f7cde96d4a806e79b6422ff1001d0ce8629efacb"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 289.3
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 289.4
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 88.1
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 173.2
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 209.2
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 210.4
+   }
+  ]
+ },
+ "answer_sha256": "a78d33970993401c09c19d5ebbf32e0f9698936c57a17cd5bca5404c9b52c568",
+ "fingerprint": "0179c3b7d5a9a95413a5b148a1d3498497cdbb339ee2ec55f45fcac63e58bf84",
+ "problem": "low_9",
+ "answer_kind": "proof",
+ "theorem": "Sorting.low_9",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "a78d33970993401c09c19d5ebbf32e0f9698936c57a17cd5bca5404c9b52c568",
+  "seconds": 254.8,
+  "export_bytes": 23883263,
+  "memory_peak_bytes": 2350907392,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 1262.6,
+ "memory_peak_bytes": 10123399168,
+ "log_tail": "took 3532\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_7._proof_1_1: lean4lean took 2202\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_0._proof_1_1: lean4lean took 7252\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_8._proof_1_1: lean4lean took 1414\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_2._proof_1_1: lean4lean took 5842\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_1._proof_1_1: lean4lean took 6604\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceRefs.s11_3._proof_1_1: lean4lean took 5197\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_5._proof_1_1: lean4lean took 4988\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_4._proof_1_1: lean4lean took 6045\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_0._proof_1_1: lean4lean took 10420\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_7._proof_1_1: lean4lean took 3035\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_6._proof_1_1: lean4lean took 4212\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_2._proof_1_1: lean4lean took 8465\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_3._proof_1_1: lean4lean took 7046\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_1._proof_1_1: lean4lean took 9523\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p11_8._proof_1_1: lean4lean took 2029\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_1._proof_1_1: lean4lean took 4155\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_3._proof_1_1: lean4lean took 2923\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_7._proof_1_1: lean4lean took 1019\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_4._proof_1_1: lean4lean took 2629\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_2._proof_1_1: lean4lean took 3432\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_0._proof_1_1: lean4lean took 4567\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p10_6._proof_1_1: lean4lean took 1352\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p9_3._proof_1_1: lean4lean took 1110\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p9_1._proof_1_1: lean4lean took 1604\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p9_2._proof_1_1: lean4lean took 1326\n[anonymous]:thmDecl _private.Proofs.low9_trace_sound.0.CompleteTraceSuccessor.p9_0._proof_1_1: lean4lean took 1875\nchecked 4571 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 4570 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 4570 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

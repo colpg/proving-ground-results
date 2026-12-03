@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "c95100cd-91c2-4cd4-8cad-1e7e9dbd2011",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "9740ad9fbd1bc8f03fd9a71844e16a2d08b086fe",
+  "run_id": "47130867815",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-9",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-three-of-six",
+  "commit": "395b278a647dd7843995ff768a8c0b694dc1a4fb"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 38.0
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 38.1
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 29.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 52.1
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 69.1
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 27.9
+   }
+  ]
+ },
+ "answer_sha256": "c4bdae341286f1e724cd56ff46618c935f4bf814f782b94969e8ee9ce2c85509",
+ "fingerprint": "86312773b49c70634bf2021e130f0efc5717d5afa56cef4ed0ed52666611a15a",
+ "problem": "four_t_num_010",
+ "answer_kind": "proof",
+ "theorem": "Tap.four_t_num_010",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "c4bdae341286f1e724cd56ff46618c935f4bf814f782b94969e8ee9ce2c85509",
+  "seconds": 47.7,
+  "export_bytes": 10542516,
+  "memory_peak_bytes": 3275558912,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 256.2,
+ "memory_peak_bytes": 5626638336,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl FourThresholdNum10.range10._proof_1_2: lean4lean took 19907\nchecked 2414 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 2413 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 2413 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

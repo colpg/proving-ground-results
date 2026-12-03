@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "2cdaa142-4ff3-4284-87de-582910ae9f06",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "195362e36d74917af2b169e3045ed270e8f5a5e2",
+  "run_id": "46861432532",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-7",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-sorting-networks",
+  "commit": "ee0a699a61804caec3e8ee1c12537d690d47f1a1"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 116.1
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 103.2
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 25.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 65.1
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 76.0
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 71.7
+   }
+  ]
+ },
+ "answer_sha256": "1d6e94a38c42fd401034deed14d7bf2cc1ccbeaf2446732690c1ab5bf1911353",
+ "fingerprint": "bbc9dc923c3b09539472c202d21c0c432e7c777ce3135e46fd624d6372961e28",
+ "problem": "nine_w8334_8803",
+ "answer_kind": "proof",
+ "theorem": "Sorting.nine_w8334_8803",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "1d6e94a38c42fd401034deed14d7bf2cc1ccbeaf2446732690c1ab5bf1911353",
+  "seconds": 87.0,
+  "export_bytes": 12324471,
+  "memory_peak_bytes": 2381111296,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 458.1,
+ "memory_peak_bytes": 1772675072,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.nine_w8334_8803.0.Sorting.Nine.CompactAnswer.w8737._proof_1_1: lean4lean took 1302\n[anonymous]:thmDecl _private.Proofs.nine_w8334_8803.0.Sorting.Nine.CompactAnswer.w8739._proof_1_1: lean4lean took 1289\n[anonymous]:thmDecl _private.Proofs.nine_w8334_8803.0.Sorting.Nine.CompactAnswer.w8738._proof_1_1: lean4lean took 1326\n[anonymous]:thmDecl _private.Proofs.nine_w8334_8803.0.Sorting.Nine.CompactAnswer.w8633._proof_1_1: lean4lean took 1012\nchecked 3651 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 3650 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 3650 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

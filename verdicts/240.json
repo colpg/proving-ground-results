@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "9e670f60-8150-45f8-9f78-542f2341869c",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46391955503",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "38c0761359f123b5a428f3f9e6ff936195148fcb"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "27daa4aa3d30f17422ffd7bc1c26f8949084c10342c95786e5e73f57eec04089",
+ "fingerprint": "bb6ad56b23d28d26cce1aa3283bb324c623f2db1b1aee41d9204f30e75c7a90d",
+ "problem": "vdw_2_4",
+ "answer_kind": "proof",
+ "theorem": "Bounds.vdw_2_4",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "27daa4aa3d30f17422ffd7bc1c26f8949084c10342c95786e5e73f57eec04089",
+  "seconds": 59.6,
+  "export_bytes": 9907901,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 276.0,
+ "log_tail": "Running Lean paranoid kernel on solution\nLean paranoid kernel accepts the solution\nRunning lean4lean kernel on solution\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf110100._proof_1: lean4lean took 1962\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf010110._proof_1: lean4lean took 1571\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf010010._proof_1: lean4lean took 1630\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf010001._proof_1: lean4lean took 1048\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf011101._proof_1: lean4lean took 1441\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf011100._proof_1: lean4lean took 1257\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf011011._proof_1: lean4lean took 1141\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf011010._proof_1: lean4lean took 1597\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf101101._proof_1: lean4lean took 1589\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf000101._proof_1: lean4lean took 1301\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf101110._proof_1: lean4lean took 1056\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf101011._proof_1: lean4lean took 1011\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf100011._proof_1: lean4lean took 1286\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf100010._proof_1: lean4lean took 1472\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf111010._proof_1: lean4lean took 1313\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf001101._proof_1: lean4lean took 1378\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf001110._proof_1: lean4lean took 1533\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf001011._proof_1: lean4lean took 1990\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf001010._proof_1: lean4lean took 1176\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf001001._proof_1: lean4lean took 1352\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf000111._proof_1: lean4lean took 1395\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf111000._proof_1: lean4lean took 1399\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf110001._proof_1: lean4lean took 1546\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf110010._proof_1: lean4lean took 1357\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf110110._proof_1: lean4lean took 1362\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf110101._proof_1: lean4lean took 1169\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf101001._proof_1: lean4lean took 1583\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf100101._proof_1: lean4lean took 1639\n[anonymous]:thmDecl _private.Proofs.vdw_2_4.0.noLeaf100100._proof_1: lean4lean took 1164\nchecked 2747 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 2746 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 2746 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

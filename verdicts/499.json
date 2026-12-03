@@ -1,0 +1,100 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "84105353-c0bc-4f57-bc6d-980b63208676",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "195362e36d74917af2b169e3045ed270e8f5a5e2",
+  "run_id": "46858128204",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-7",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-symmetric-circuits",
+  "commit": "827cb22dce9fdc5013b67a63d47f54969ec669a5"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile",
+  "kernels": [
+   {
+    "name": "Lean paranoid",
+    "outcome": "accepted",
+    "seconds": 184.2
+   },
+   {
+    "name": "lean4lean",
+    "outcome": "accepted",
+    "seconds": 171.2
+   },
+   {
+    "name": "nanoda",
+    "outcome": "accepted",
+    "seconds": 43.0
+   },
+   {
+    "name": "con-leche",
+    "outcome": "accepted",
+    "seconds": 114.2
+   },
+   {
+    "name": "con-ron",
+    "outcome": "accepted",
+    "seconds": 134.1
+   },
+   {
+    "name": "Lean default",
+    "outcome": "accepted",
+    "seconds": 142.8
+   }
+  ]
+ },
+ "answer_sha256": "43b4e847b6389a130eaae287a6db1efdc3ae8d315c9d79dfb577dbb2f148eadb",
+ "fingerprint": "27d77496be97a4bf58c1edfd4b7b7ffd8e2a5e7fc7252b8aced6fa3656f2f0e9",
+ "problem": "low_4_01000",
+ "answer_kind": "proof",
+ "theorem": "Sym.low_4_01000",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "43b4e847b6389a130eaae287a6db1efdc3ae8d315c9d79dfb577dbb2f148eadb",
+  "seconds": 198.4,
+  "export_bytes": 13470970,
+  "memory_peak_bytes": 5818617856,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 790.5,
+ "memory_peak_bytes": 6551502848,
+ "log_tail": "ass3_73._proof_1_1: lean4lean took 1146\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_239._proof_1_1: lean4lean took 1239\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_241._proof_1_1: lean4lean took 1153\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_123._proof_1_1: lean4lean took 1120\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_269._proof_1_1: lean4lean took 1194\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_294._proof_1_1: lean4lean took 1075\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_296._proof_1_1: lean4lean took 1155\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_214._proof_1_1: lean4lean took 1211\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_197._proof_1_1: lean4lean took 1145\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_200._proof_1_1: lean4lean took 1215\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_207._proof_1_1: lean4lean took 1207\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_106._proof_1_1: lean4lean took 1170\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_109._proof_1_1: lean4lean took 1240\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_127._proof_1_1: lean4lean took 1169\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_129._proof_1_1: lean4lean took 1232\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_155._proof_1_1: lean4lean took 1277\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_162._proof_1_1: lean4lean took 1267\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_309._proof_1_1: lean4lean took 1246\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_263._proof_1_1: lean4lean took 1231\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_253._proof_1_1: lean4lean took 1185\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_270._proof_1_1: lean4lean took 1104\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_273._proof_1_1: lean4lean took 1167\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_62._proof_1_1: lean4lean took 1239\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_59._proof_1_1: lean4lean took 1197\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_46._proof_1_1: lean4lean took 1329\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_48._proof_1_1: lean4lean took 1217\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_79._proof_1_1: lean4lean took 1358\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_80._proof_1_1: lean4lean took 1221\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.pass3_83._proof_1_1: lean4lean took 1310\n[anonymous]:thmDecl _private.Proofs.low_4_01000.0.FourCircuit.small5._proof_1_1: lean4lean took 10850\n[anonymous]:thmDecl FourCircuit.reassigned._proof_1_1: lean4lean took 1824\n[anonymous]:thmDecl FourCircuit.rowFacts._proof_1_1: lean4lean took 2496\nchecked 4356 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 4355 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 4355 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

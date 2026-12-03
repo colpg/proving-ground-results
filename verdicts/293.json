@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "5c125a5a-2795-46df-94ec-7b237cfbecc0",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46428231826",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "aef670b1d6460f54770e18ef645ac0dbbff3478f"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "3accff12fae46853087a4f887d80914644a4a6b181d358f774fe6f7027c01d0d",
+ "fingerprint": "11f0b11fb275b6d9396e0c2fe532eed0a770266f326cc9aad5de423cdc7612ec",
+ "problem": "schur_4",
+ "answer_kind": "proof",
+ "theorem": "Bounds.schur_4",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "3accff12fae46853087a4f887d80914644a4a6b181d358f774fe6f7027c01d0d",
+  "seconds": 136.3,
+  "export_bytes": 16310288,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 696.7,
+ "log_tail": "us]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k10._proof_1: lean4lean took 1853\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k12._proof_1: lean4lean took 1724\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k7._proof_1: lean4lean took 1455\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k32._proof_1: lean4lean took 1235\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k178._proof_1: lean4lean took 1051\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k97._proof_1: lean4lean took 1934\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k98._proof_1: lean4lean took 1330\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k127._proof_1: lean4lean took 1262\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k119._proof_1: lean4lean took 1215\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k194._proof_1: lean4lean took 2222\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k195._proof_1: lean4lean took 1388\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k181._proof_1: lean4lean took 1078\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k168._proof_1: lean4lean took 1293\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k3._proof_1: lean4lean took 1952\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k5._proof_1: lean4lean took 1430\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k4._proof_1: lean4lean took 1555\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k215._proof_1: lean4lean took 2164\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k214._proof_1: lean4lean took 2015\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k76._proof_1: lean4lean took 1237\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k134._proof_1: lean4lean took 1187\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k228._proof_1: lean4lean took 1298\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k187._proof_1: lean4lean took 1148\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k191._proof_1: lean4lean took 1198\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k176._proof_1: lean4lean took 1545\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k177._proof_1: lean4lean took 1370\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k153._proof_1: lean4lean took 1551\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k145._proof_1: lean4lean took 2191\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k142._proof_1: lean4lean took 1280\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k144._proof_1: lean4lean took 2266\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k123._proof_1: lean4lean took 1463\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k81._proof_1: lean4lean took 1410\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k78._proof_1: lean4lean took 2221\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k29._proof_1: lean4lean took 1498\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.canon._proof_1: lean4lean took 1069\n[anonymous]:thmDecl _private.Proofs.schur_4.0.SchurMasks.k30._proof_1: lean4lean took 1097\nchecked 3460 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 3459 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 3459 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

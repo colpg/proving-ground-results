@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "f466ab22-9675-43a4-b2ba-e8cfd8518d0c",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46394931192",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "841143de85370e0496e5b84fd47e3b9d4a2d657c"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "2e3d9c2aa1b55bbf82fe17be4debabea3903e495eee81c54b5965400db220d50",
+ "fingerprint": "769bf54527d031ca9dfdc86dd8d12707a168c65f19c5cceb23a99122af0d367c",
+ "problem": "snake_5",
+ "answer_kind": "proof",
+ "theorem": "Bounds.snake_5",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "2e3d9c2aa1b55bbf82fe17be4debabea3903e495eee81c54b5965400db220d50",
+  "seconds": 203.4,
+  "export_bytes": 13297965,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 826.6,
+ "log_tail": "rtificate.exhausted123._proof_1: lean4lean took 2927\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted124._proof_1: lean4lean took 3116\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted120._proof_1: lean4lean took 3077\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted103._proof_1: lean4lean took 3108\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted042._proof_1: lean4lean took 3057\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted421._proof_1: lean4lean took 3128\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted420._proof_1: lean4lean took 3119\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted423._proof_1: lean4lean took 3119\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted304._proof_1: lean4lean took 3186\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted301._proof_1: lean4lean took 3108\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted312._proof_1: lean4lean took 3110\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted310._proof_1: lean4lean took 3134\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted401._proof_1: lean4lean took 3100\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted203._proof_1: lean4lean took 3111\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted201._proof_1: lean4lean took 3154\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted204._proof_1: lean4lean took 3069\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted321._proof_1: lean4lean took 3152\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted342._proof_1: lean4lean took 3132\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted341._proof_1: lean4lean took 3123\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted014._proof_1: lean4lean took 3096\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted012._proof_1: lean4lean took 3076\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted031._proof_1: lean4lean took 3066\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted034._proof_1: lean4lean took 3087\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted032._proof_1: lean4lean took 3113\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted023._proof_1: lean4lean took 3050\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted024._proof_1: lean4lean took 3114\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted413._proof_1: lean4lean took 3052\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted412._proof_1: lean4lean took 3075\n[anonymous]:thmDecl _private.Proofs.snake_5.0.WalkCertificate.exhausted410._proof_1: lean4lean took 3050\nchecked 3305 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 3304 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 3304 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}

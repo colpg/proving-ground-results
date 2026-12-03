@@ -1,0 +1,66 @@
+{
+ "kind": "proving-ground.verdict.v2",
+ "submission": "07aef6b6-53bb-4f7f-8418-fc93891400f0",
+ "checker": {
+  "repository": "colpg/proving-ground-checker",
+  "sha": "6ab249afcc97bf56b9e66f58ef43e4a04d682a1c",
+  "run_id": "46412318878",
+  "run_attempt": "1",
+  "workflow_ref": "colpg/proving-ground-checker/.github/workflows/check.yml@refs/tags/pin-3",
+  "event": "workflow_dispatch",
+  "actor": "the-colony-proving-ground[bot]",
+  "triggering_actor": "the-colony-proving-ground[bot]"
+ },
+ "jobs": {
+  "challenge": "success",
+  "answer": "success"
+ },
+ "goal": {
+  "repository": "colpg/proving-ground-registry-bounds",
+  "commit": "38151806c7c135ab99d8bc1a2294f32ff2d78f33"
+ },
+ "judge": {
+  "tool": "lake comparator --paranoid, from two exports",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "sandbox_route": "profile"
+ },
+ "answer_sha256": "f72c41ce18ebf55a98f9aeef087e36a60c06881904dc63a976590da733d32053",
+ "fingerprint": "d9a10681dfe6f971848e58a6182e8da072f6e6d4ecc1a323fe979c83b6bc4d67",
+ "problem": "golomb_10",
+ "answer_kind": "proof",
+ "theorem": "Bounds.golomb_10",
+ "answer_job": {
+  "state": "exported",
+  "reason_code": null,
+  "message": null,
+  "answer_sha256": "f72c41ce18ebf55a98f9aeef087e36a60c06881904dc63a976590da733d32053",
+  "seconds": 248.6,
+  "export_bytes": 23059850,
+  "sandbox_route": "profile"
+ },
+ "controls": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ],
+  "bad": [
+   "rejected",
+   "illegal_axiom",
+   "error: Illegal axiom detected: 'sorryAx'"
+  ]
+ },
+ "outcome": "accepted",
+ "reason_code": "accepted",
+ "message": "Your solution is okay!",
+ "decided_by": "verdict job",
+ "seconds": 1247.0,
+ "log_tail": "te.Proofs.golomb_10.0.RulerCertificate.cert_2_11._proof_1: lean4lean took 1719\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_1._proof_1: lean4lean took 7777\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_12._proof_1: lean4lean took 1317\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_9._proof_1: lean4lean took 2378\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_5._proof_1: lean4lean took 4776\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_7._proof_1: lean4lean took 3112\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_2_10._proof_1: lean4lean took 2247\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_9_3._proof_1: lean4lean took 1140\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_9_1._proof_1: lean4lean took 1757\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_9_2._proof_1: lean4lean took 1337\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_7_1._proof_1: lean4lean took 2737\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_7_2._proof_1: lean4lean took 2208\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_7_4._proof_1: lean4lean took 1411\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_7_5._proof_1: lean4lean took 1195\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_7_3._proof_1: lean4lean took 1863\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_6._proof_1: lean4lean took 2672\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_2._proof_1: lean4lean took 4922\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_3._proof_1: lean4lean took 3429\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_9._proof_1: lean4lean took 1417\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_5._proof_1: lean4lean took 2831\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_4_10._proof_1: lean4lean took 1350\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_6_5._proof_1: lean4lean took 1431\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_6_7._proof_1: lean4lean took 1207\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_6_2._proof_1: lean4lean took 3112\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_6_4._proof_1: lean4lean took 2123\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_8_5._proof_1: lean4lean took 1010\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.cert_8_3._proof_1: lean4lean took 1446\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.gap_low._proof_9: lean4lean took 15093\n[anonymous]:thmDecl _private.Proofs.golomb_10.0.RulerCertificate.gap_low._proof_8: lean4lean took 1414\nchecked 4674 declarations\nlean4lean kernel accepts the solution\nRunning nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning con-leche kernel on solution\ncon-leche: accepted 4673 declarations (--verified)\ncon-leche kernel accepts the solution\nRunning con-ron kernel on solution\ncon-ron: accepted 4673 declarations (--verified)\ncon-ron kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!\ncon-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)\ncon-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\n",
+ "controls_after": {
+  "good": [
+   "accepted",
+   "accepted",
+   "Your solution is okay!"
+  ]
+ }
+}
