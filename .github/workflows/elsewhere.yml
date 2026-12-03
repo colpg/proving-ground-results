@@ -1,0 +1,52 @@
+name: elsewhere
+
+# Every day: has an open question of Proving Ground been answered somewhere else?
+# Questions whose record has a keeper with a table are compared with that table by each goal's own
+# repository. The others have no table. For those this job reads the places where an answer would
+# most likely show (sourcing/watch.json), fails when one shows something other than what the
+# maintainer last read there (sourcing/elsewhere_baseline.json), and opens an issue saying which.
+# A place that moved means there is something to read, and no more.
+
+on:
+  schedule:
+    - cron: "52 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  elsewhere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read every place again and compare with what was last read
+        id: compare
+        env:
+          # to read public repositories through GitHub's API without its low limit for unnamed callers
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          python3 tools/elsewhere.py check > elsewhere.txt
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat elsewhere.txt
+
+      - name: Open an issue when a place has moved
+        if: steps.compare.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="A place watched for an open question has moved"
+          if [ -z "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq '.[].number')" ]; then
+            { echo "The daily reading found something other than what the maintainer last read. It may be an answer to an open question of Proving Ground, and it may be nothing of the kind: it has to be read."; echo; echo '```'; grep MOVED elsewhere.txt; echo '```'; echo; echo "When it has been read: \`python3 tools/elsewhere.py baseline\`, then \`page\`, and commit both files."; } > body.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file body.md
+          fi
+
+      - name: Fail unless nothing moved and every place was read
+        if: steps.compare.outputs.code != '0'
+        run: |
+          echo "the reading ended with code ${{ steps.compare.outputs.code }}: 1 means a place moved, 2 means a place could not be read"
+          exit 1

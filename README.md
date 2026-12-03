@@ -47,6 +47,9 @@ already public and where, and the one place where none could be found.
 For the new result of 2026-11-30 the search is in the record itself.
 For the lower bound for "all equal", closed on 2026-12-02, it is [the search of that day](searches/2026-12-02.md).
 
+**Has an open question been answered somewhere else?** [The places that are read every day](sourcing/ELSEWHERE.md), for the questions whose record has no
+keeper's table to compare with, and what was last read there.
+
 **What is open, what is known, and how problems are chosen:** [sourcing](sourcing/README.md).
 How many of the problems offered were unsolved before, which results are candidates to be the first
 of their kind and who decides that, and the candidates for the next goals with the evidence each

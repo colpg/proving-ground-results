@@ -1,0 +1,83 @@
+{
+ "places": {
+  "lts-latin-imbalance": {
+   "value": {
+    "solved": false,
+    "steps": 4,
+    "steps_solved": [
+     "aist-latin-square-imbalance-1-mod-3.R1.H1"
+    ]
+   },
+   "words": "open there; 4 steps filed, 1 of them proved",
+   "read_on": "2026-12-03"
+  },
+  "arxiv-latin-imbalance": {
+   "value": {
+    "newest": [
+     "2611.06003",
+     "2603.08322"
+    ]
+   },
+   "words": "newest: 2611.06003 How Unbalanced Must a Latin Rectangle Be?; 2603.08322 Agentic Neurosymbolic Collaboration for Mathematical Discove",
+   "read_on": "2026-12-03"
+  },
+  "oeis-A400065": {
+   "value": {
+    "revision": 9,
+    "terms": 95
+   },
+   "words": "revision 9 of 2026-11-24, 95 terms",
+   "read_on": "2026-12-03"
+  },
+  "erdos-360": {
+   "value": {
+    "found": "Comments (0) Proof claims (0)"
+   },
+   "words": "the page shows: Comments (0) Proof claims (0)",
+   "read_on": "2026-12-03"
+  },
+  "arxiv-subset-sums": {
+   "value": {
+    "newest": [
+     "2104.14766",
+     "1205.0631"
+    ]
+   },
+   "words": "newest: 2104.14766 Subset sums, completeness and colorings; 1205.0631 Expanders graphs and sieving in combinatorial structures",
+   "read_on": "2026-12-03"
+  },
+  "github-circuit-improvement": {
+   "value": {
+    "sha": "451e420f3985403d6d0a520f42f4d12cedbf1495"
+   },
+   "words": "newest commit 451e420 of 2026-03-31",
+   "read_on": "2026-12-03"
+  },
+  "keeper-thread-12": {
+   "value": {
+    "state": "open",
+    "comments": 1
+   },
+   "words": "open, 1 comment(s)",
+   "read_on": "2026-12-03"
+  },
+  "keeper-thread-13": {
+   "value": {
+    "state": "open",
+    "comments": 1
+   },
+   "words": "open, 1 comment(s)",
+   "read_on": "2026-12-03"
+  },
+  "arxiv-symmetric-circuits": {
+   "value": {
+    "newest": [
+     "2610.25315",
+     "2008.06478"
+    ]
+   },
+   "words": "newest: 2610.25315 Exact quantum Hamming-weight computation at optimal depth an; 2008.06478 Quantum advantage for computations with limited space",
+   "read_on": "2026-12-03"
+  }
+ }
+}

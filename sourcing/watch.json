@@ -1,0 +1,93 @@
+{
+ "about": "Places where an answer to an open question of Proving Ground would most likely show, for the goals whose records have no keeper's table to compare with. Read by tools/elsewhere.py.",
+ "watches": [
+  {
+   "id": "lts-latin-imbalance",
+   "goal": "latin-balance",
+   "problems": [],
+   "kind": "left_to_solve",
+   "id_there": "aist-latin-square-imbalance-1-mod-3",
+   "where": "Left to Solve, the record of the same question",
+   "why": "a merged proof there, or a step that settles one of the orders offered here"
+  },
+  {
+   "id": "arxiv-latin-imbalance",
+   "goal": "latin-balance",
+   "problems": [],
+   "kind": "arxiv",
+   "query": "(all:\"Latin square\" OR all:\"Latin rectangle\") AND all:\"imbalance\"",
+   "where": "arXiv, the newest papers that name Latin squares or rectangles and imbalance",
+   "why": "a paper that gives squares for larger orders, or a construction for every order"
+  },
+  {
+   "id": "oeis-A400065",
+   "goal": "target-sums",
+   "problems": [],
+   "kind": "oeis",
+   "sequence": "A400065",
+   "where": "OEIS A400065, the least number of classes for each target",
+   "why": "new terms, or a comment that says where three classes stop sufficing"
+  },
+  {
+   "id": "erdos-360",
+   "goal": "target-sums",
+   "problems": [],
+   "kind": "page",
+   "address": "https://www.erdosproblems.com/360",
+   "pattern": "Comments \\(\\d+\\) Proof claims \\(\\d+\\)",
+   "where": "the Erdős problems site, problem 360",
+   "why": "a comment or a claimed proof about small values"
+  },
+  {
+   "id": "arxiv-subset-sums",
+   "goal": "target-sums",
+   "problems": [],
+   "kind": "arxiv",
+   "query": "abs:\"monochromatic\" AND abs:\"subset sums\"",
+   "where": "arXiv, the newest papers on one-colour subset sums",
+   "why": "a paper on the threshold for three colours"
+  },
+  {
+   "id": "github-circuit-improvement",
+   "goal": "circuit-records, symmetric-circuits, three-of-six",
+   "problems": [],
+   "kind": "github_commits",
+   "repository": "alexanderskulikov/circuit_improvement",
+   "where": "the repository of Kulikov, Pechenev and Slezkin's circuit collection",
+   "why": "a smaller circuit, or a new exact size, for a function a problem here asks about"
+  },
+  {
+   "id": "keeper-thread-12",
+   "goal": "circuit-records",
+   "problems": [
+    "thr3_7_le_16",
+    "ex3_7_le_15",
+    "thr4_8_le_20"
+   ],
+   "kind": "github_thread",
+   "repository": "alexanderskulikov/circuit_improvement",
+   "number": 12,
+   "where": "issue 12 of that collection, where its keepers were told of the circuits found here",
+   "why": "the keepers' answer"
+  },
+  {
+   "id": "keeper-thread-13",
+   "goal": "symmetric-circuits",
+   "problems": [],
+   "kind": "github_thread",
+   "repository": "alexanderskulikov/circuit_improvement",
+   "number": 13,
+   "where": "issue 13 of that collection, where its keepers were told of the six-input circuits",
+   "why": "the keepers' answer"
+  },
+  {
+   "id": "arxiv-symmetric-circuits",
+   "goal": "symmetric-circuits, three-of-six, circuit-records",
+   "problems": [],
+   "kind": "arxiv",
+   "query": "abs:\"symmetric Boolean functions\" AND abs:\"circuit\" AND abs:\"gates\"",
+   "where": "arXiv, the newest papers on circuits for symmetric Boolean functions",
+   "why": "an exact size or a smaller circuit for a function of six or seven inputs"
+  }
+ ]
+}
