@@ -14,6 +14,9 @@
 #      answer taken out, the answer in the sandbox, the verdict on the two exports.
 #   5. The fingerprint must be the entry's, and the finding must be `accepted`.
 #
+# To see it fail: with REJUDGE_PRETEND_FINGERPRINT set to 64 hex digits, the script goes on as if the ledger had
+# named that fingerprint. It must then end with "NOT THE LEDGER'S FINDING" and a failure.
+#
 # FOR A MACHINE THAT IS THROWN AWAY AFTERWARDS: a fresh virtual machine, or a hosted runner (the workflow `rejudge`
 # of this repository runs it on one). An answer is code that runs while it is built, and step 3 uses sudo and
 # changes the system. Needs Linux, git, Python 3.11 or later, curl and sudo. Works in a new temporary directory.
@@ -31,6 +34,11 @@ repo="$(val goal_repository 'colpg/[A-Za-z0-9_.-]{1,100}')"; goal_commit="$(val 
 kind="$(val kind 'proof|refutation|cut')"; name="$(val name '[a-z][a-z0-9_]{0,62}')"
 answer_sha="$(val answer_sha256 '[0-9a-f]{64}')"; checker_commit="$(val checker_commit '[0-9a-f]{40}')"
 fingerprint="$(val fingerprint '[0-9a-f]{64}')"; hash="$(val hash '[0-9a-f]{64}')"
+if [ -n "${REJUDGE_PRETEND_FINGERPRINT:-}" ]; then
+  [[ "$REJUDGE_PRETEND_FINGERPRINT" =~ ^[0-9a-f]{64}$ ]] || { echo "REJUDGE_PRETEND_FINGERPRINT is not 64 hex digits"; exit 2; }
+  echo "A TEST: going on as if the ledger had named the fingerprint $REJUDGE_PRETEND_FINGERPRINT (it names $fingerprint)"
+  fingerprint="$REJUDGE_PRETEND_FINGERPRINT"
+fi
 
 echo; echo "== 2. the checker at $checker_commit, the goal $repo at $goal_commit, and the answer"
 git clone -q https://github.com/colpg/proving-ground-checker checker

@@ -11,6 +11,11 @@ on:
         description: The entry's number in the Proving Ground ledger (an accepted answer)
         required: true
         type: string
+      pretend_fingerprint:
+        description: A test only. 64 hex digits that the run takes for the ledger's fingerprint; the run must then fail
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: read
@@ -22,6 +27,7 @@ jobs:
     env:
       # The input travels as an environment variable and is never put into a command; the script holds it to digits.
       ENTRY: ${{ inputs.entry }}
+      REJUDGE_PRETEND_FINGERPRINT: ${{ inputs.pretend_fingerprint }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
