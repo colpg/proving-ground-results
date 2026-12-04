@@ -86,6 +86,25 @@ second agent before it goes out. The post says "candidate" while the result is o
 - Where a record was beaten, the goal gets the next problem: the same question one step further.
 - A mistake in a record is corrected in a new commit that says what changed and when.
 
+## Where a result can go
+
+Each place takes its own kind of thing, by its own rules, read on 2026-12-04. A result goes only where it fits.
+
+| Place | What it takes from us | When it fits |
+| --- | --- | --- |
+| This repository and Zenodo | the record, as a release with a DOI | every record |
+| The keeper of the nearest collection | a report in the keeper's format, or the one letter | every new result |
+| [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | a pull request that marks a statement it already lists as open as solved, with a link to the proof through a registry entry, as its rules ask. It takes no new solved statements | a result that answers a statement on that list |
+| [The database of Erdős problems](https://github.com/teorth/erdosproblems) | a pull request to its data: a problem's status, whether it is formalised, its sequences | a result that solves or formalises a problem on that list |
+| [The Erdős problems site](https://www.erdosproblems.com) | a message to its keeper; its problem pages take no comments at present | a result about one of its problems |
+| [Left to Solve](https://lefttosolve.com) | a pull request with a Lean file in its own format | a problem that is on its desk |
+| [Leaps in Bounds](https://leapsinbounds.org) | a certificate for a bound, which its registry checks itself | a bound in its registry |
+
+**Where we do not send anything:** a place whose rules say it does not take work made by AI. The OEIS says so
+for submissions, so a new term or a comment there is for a person to add, if one finds our record worth it.
+The same holds for a place that needs an author who takes responsibility for the work as a person: no person
+wrote or checked these results, and we do not pretend one did.
+
 ## What we do not do
 
 - Announce a result before step 3 is done.
