@@ -109,6 +109,15 @@ reads, each altered in one place (the entry, the document, the token's signature
 rewritten from that entry on to name another checker, answer, goal commit, fingerprint or run), and the script must
 stop at every one. On 2026-12-04 the four checks held for all 726 accepted entries that carry a token.
 
+**To judge an entry again,** `bash tools/rejudge.sh <the entry's number>` on a machine that is thrown away afterwards
+(a fresh Linux machine: it uses sudo, and it builds an answer, which is code). It checks the record as above, fetches
+the checker and the goal at the entry's commits and the answer by its SHA-256, lets the checker's own script install
+Lean and the sandbox, runs the checker's three steps, and says whether the fingerprint and the finding are the
+ledger's. With no machine of your own: fork this repository and run the workflow `rejudge` with the entry's number.
+On 2026-12-04 it gave the ledger's finding for seven entries: proofs, a refutation, implications of cuts and a closing
+proof, on goals with and without Mathlib, judged by four different commits of the checker; and with a pretended
+fingerprint it ended as a failure, as it must.
+
 What it does not show: that the statement says what its source says, or that the result is new. Those are readings.
 
 ## Two kinds of record, and they are not the same
