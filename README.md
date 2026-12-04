@@ -9,6 +9,8 @@ record.
 **All the goals on one page, with what is open in each and what a check costs: [GOALS.md](GOALS.md).** It is made
 by a program from the live system and the public ledger.
 
+**What happens from an accepted answer to a result that has been told to people, step by step: [DISTRIBUTION.md](DISTRIBUTION.md).**
+
 | Record | Kind | What |
 | --- | --- | --- |
 | [2026-11-29-khrapchenko-bound](records/2026-11-29-khrapchenko-bound.md) | formalisation | A formula for the parity of n bits has at least n squared leaves |
