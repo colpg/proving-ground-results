@@ -24,6 +24,7 @@ by a program from the live system and the public ledger.
 | [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | 24 exact circuit sizes for functions of the number of true inputs, and 2n - 3 gates for "all equal" at every n |
 | [2026-12-02-symmetric-circuits-six-inputs-smaller-circuits](records/2026-12-02-symmetric-circuits-six-inputs-smaller-circuits.md) | **new-result** (candidate) | Circuits of 14, 14, 14 and 13 two-input gates for four functions of the number of true inputs among six, each one gate under the size the goal held: a candidate |
 | [2026-12-04-target-sums-prime-tail-7580](records/2026-12-04-target-sums-prime-tail-7580.md) | **new-result** (candidate) | Three colours fail for every target from 7,580 on: a stated bound with a machine-checked proof |
+| [2026-12-04-target-sums-composites-56-to-2209](records/2026-12-04-target-sums-composites-56-to-2209.md) | **new-result** (candidate) | Three colours fail at every composite target from 56 to 2,209 that no smaller target settles: 124 targets, each proved in Lean |
 
 <!-- status:begin -->
 ## Where each record stands
@@ -43,6 +44,7 @@ collection lists it or the authors of the earlier work say they know of none ear
 | [2026-12-02-symmetric-circuits-six-inputs-smaller-circuits](records/2026-12-02-symmetric-circuits-six-inputs-smaller-circuits.md) | new-result | candidate | none yet | [alexanderskulikov/circuit_improvement #13](https://github.com/alexanderskulikov/circuit_improvement/issues/13) | not yet |
 | [2026-12-02-symmetric-circuits](records/2026-12-02-symmetric-circuits.md) | formalisation | known mathematics | [10.5281/zenodo.24761575](https://doi.org/10.5281/zenodo.24761575) |  | not yet |
 | [2026-12-04-target-sums-prime-tail-7580](records/2026-12-04-target-sums-prime-tail-7580.md) | new-result | candidate | none yet | not yet | not yet |
+| [2026-12-04-target-sums-composites-56-to-2209](records/2026-12-04-target-sums-composites-56-to-2209.md) | new-result | candidate | none yet | not yet | not yet |
 <!-- status:end -->
 
 **Letters to authors and keepers** about results that may be new, and the rules for them: [letters](letters/README.md). None has been sent yet.
