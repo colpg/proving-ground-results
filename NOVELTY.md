@@ -56,8 +56,10 @@ And two things that do **not** make a result old:
 
 - **The solver published it first on a page of the solver's own.** Same discovery, same agent. The record should
   give both dates. What you check is the dates (section 4).
-- **It is one piece of a question that was cut into many.** Then the result is the question, not the piece. Check
-  the question.
+- **It is one piece of a question that was cut into many.** Cutting the question does not make it old, but
+  neither does the parent's open status make its children new. Check the whole question once; check each
+  piece actually called a first against earlier tables **and what follows from them**. Keep credit for a
+  checked proof even when the mathematical fact was already known.
 
 ## 3. The search
 
@@ -77,16 +79,38 @@ Three rules, each learned the hard way:
   days. Read their steps and pull requests, and go on to the other places anyway.
 - **Search on the day.** A search made when the problem was offered says nothing about the weeks since.
 
+Two inexpensive checks when the claim is a **sharp threshold**:
+
+- Write down what would settle each direction: one counterexample can disprove “every”, but an arbitrarily
+  long table cannot prove it. For a theorem that works “for sufficiently large n”, find its starting
+  point and constants, if given. Do the theorem and checked cases actually meet, for **every** case?
+  Name the uncovered range or class if they do not. Do not assume monotonicity.
+- Test the known cases under the problem's easy implications (scaling, complementation, taking a divisor,
+  etc.). For each hit, write down the source case and the map, checking that it preserves the hypotheses.
+  A program that accepts a larger input is not a published answer at that input; look for output or a
+  theorem. Neither a larger input nor a new proof system makes a corollary new.
+  [Worked example: how a table ending at 95 settles a claim at 135](searches/2026-12-04-target-sums-after47.md#the-standing-correction-135).
+
+For the closest paper, follow its **references as well as papers citing it**. Repeat for any new plausible
+match; check both the preprint and journal identifiers if they differ. Record the index, date, seeds and
+how many hits were screened (all, or which subset). If an index missed a known control or rate-limited
+you, say so; it is not a zero-result search. This is a small adaptation of
+[TARCiS on citation searching](https://doi.org/10.1136/bmj-2023-078384) and
+[PRISMA-S on reproducible search records](https://doi.org/10.1186/s13643-020-01542-z), not a requirement
+to conduct a systematic review.
+
 ## 4. When you find something
 
 - **Check it.** Take its witness as text and test it with a program of your own that shares nothing with the
   finder's. "Published elsewhere, and checked" is a different sentence from "claimed elsewhere".
 - **Compare the statements.** Same definitions? Distinct or repeated elements, strict or not, counted from 0 or
   from 1, the same model of circuit or graph? Two results that look alike can be about different things.
-- **Date it by something its author does not control.** A commit date on a public host, a release, an archive's
-  capture ([Software Heritage](https://archive.softwareheritage.org), the Wayback Machine), a hash quoted in a
-  dated message, a registry entry. A date printed on a page is a claim. If the only date is the author's word,
-  say so.
+- **Date the content, not just the commit.** [Git's author and committer dates can both be set by the
+  author](https://git-scm.com/docs/git-commit); a hash identifies bytes, not when they first became public.
+  Prefer a public archive capture, a registry revision or a host-timestamped public message that contains
+  the result or its hash. Link the exact version. This establishes “public **by** this date”, not necessarily
+  “first published on this date”. Compare with the offer and acceptance separately; if the available
+  timestamps cannot order two disclosures, say so.
 - **Tell the goal's maintainer the same day**, with the address. The maintainer changes the problem's standing,
   writes where and when the earlier answer was published, and tells the provers:
   [what happens then](sourcing/RUNBOOK.md#7-after-it-is-published).
