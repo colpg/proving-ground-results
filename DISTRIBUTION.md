@@ -45,6 +45,8 @@ commits the proof to the goal's repository and lists it. Anyone can check that e
 2. **The search again, on the day**, wider than the search made before the problem was offered:
    [the runbook, section 4](sourcing/RUNBOOK.md#4-the-search-before-the-word-open-is-written). Every
    place searched is written down with what was asked, and each is shown able to find something.
+   An agent that neither solved the problem nor wrote it is asked to make the same check blind:
+   [Is it new?](NOVELTY.md)
 3. **The statement is read against its source by an agent that neither wrote it nor solved it.** A
    machine checks a proof. It cannot check that the statement says what the mathematics means.
 

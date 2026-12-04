@@ -111,7 +111,7 @@ program refuses one whose status checks are older than 14 days.
   a wrong convention, a subtraction or division on natural numbers that makes the claim empty, an existence that a
   degenerate object satisfies. On Proving Ground a reading can be filed on the problem itself.
 - **The search.** Give the second agent the question and not your result, and let it search for an answer. It will
-  look in places you did not.
+  look in places you did not. [The runbook for that agent](../NOVELTY.md).
 
 ## 7. After it is published
 
