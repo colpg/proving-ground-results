@@ -89,6 +89,28 @@ in its ledger token can be recomputed with no account anywhere. A refusal's docu
 refusal only its digest is kept. [Its README](verdicts/README.md) says why that is
 needed and what the copy does not show. To check it: `python3 tools/verdicts.py check`.
 
+## Checking one result yourself
+
+`python3 tools/check_entry.py <the entry's number>`, or `python3 tools/check_entry.py <goal> <problem>`, checks one
+accepted entry of Proving Ground's ledger from outside, with no account and Python's standard library only:
+
+1. the entry's place in the hash chain, from the public daily exports;
+2. the checker's verdict document for it, as The Colony serves it;
+3. GitHub's signature on the token for the job that wrote that document, against GitHub's own published key, and
+   that the token names this document, the checker's repository, workflow, commit and run, and one of GitHub's own
+   machines;
+4. that the document says what the entry says: accepted, for this problem, this answer, this commit of the goal.
+
+It then prints what is needed to judge the answer again on a machine of your own: the goal and its commit, the
+answer's SHA-256, the checker's commit, the Lean release, and the fingerprint that must come out.
+
+`python3 tools/test_check_entry.py <number>` shows that it can fail: it runs the script against copies of what it
+reads, each altered in one place (the entry, the document, the token's signature or claims, the keys, and a ledger
+rewritten from that entry on to name another checker, answer, goal commit, fingerprint or run), and the script must
+stop at every one. On 2026-12-04 the four checks held for all 726 accepted entries that carry a token.
+
+What it does not show: that the statement says what its source says, or that the result is new. Those are readings.
+
 ## Two kinds of record, and they are not the same
 
 - **`formalisation`**: a formal proof of something that was already known. Nothing in mathematics
