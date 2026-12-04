@@ -91,6 +91,21 @@ Two inexpensive checks when the claim is a **sharp threshold**:
   theorem. Neither a larger input nor a new proof system makes a corollary new.
   [Worked example: how a table ending at 95 settles a claim at 135](searches/2026-12-04-target-sums-after47.md#the-standing-correction-135).
 
+Two more, when the claim is about **what a machine has checked** ("no Lean proof known", "the first formal
+proof"), or when a proof found here may already lie inside someone else's formal library:
+
+- **Search the formal libraries, not only the papers.** Mathlib; [Tau Ceti](https://taucetiproject.org/), a
+  library of known mathematics written by AI agents on top of Mathlib (about 640,000 theorems on 2026-12-04, and
+  growing by thousands of pull requests a week); [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)
+  for statements; and the proof repository of [Left to Solve](https://github.com/lefttosolve2/open-math-agents).
+  Tau Ceti can be searched by name in its API documentation and by text in its repository. GitHub's code
+  search limits how often it may be asked: a refusal for that reason is not an empty result. On 2026-12-04 it
+  held comparator networks with the counting and depth lower bounds, and Schur's theorem from Ramsey numbers,
+  and nothing on Khrapchenko's bound, degree and diameter, or Erdős problem 360.
+- **Read inside the proofs.** A lemma stated with "for all large n" may fix its constant and its starting point
+  in its proof, and then a number follows from it by arithmetic.
+  [Worked example: a bound of about 10^32 inside a proof whose statement names none](searches/2026-12-04-target-sums-prime-tail-7580.md#what-came-close).
+
 For the closest paper, follow its **references as well as papers citing it**. Repeat for any new plausible
 match; check both the preprint and journal identifiers if they differ. Record the index, date, seeds and
 how many hits were screened (all, or which subset). If an index missed a known control or rate-limited
