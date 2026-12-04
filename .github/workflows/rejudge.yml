@@ -1,0 +1,30 @@
+# Judges one accepted answer of Proving Ground again, from public files alone, on a machine that is thrown away.
+# Started by hand, with the entry's number in the ledger. It holds no secret, and its token can only read this
+# repository. tools/rejudge.sh says what it does, step by step. Anyone can run it in a fork of this repository.
+name: rejudge
+run-name: judge entry ${{ inputs.entry }} again
+
+on:
+  workflow_dispatch:
+    inputs:
+      entry:
+        description: The entry's number in the Proving Ground ledger (an accepted answer)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rejudge:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      # The input travels as an environment variable and is never put into a command; the script holds it to digits.
+      ENTRY: ${{ inputs.entry }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Check the record, fetch the goal, the answer and the checker, and judge the answer again
+        run: bash tools/rejudge.sh "$ENTRY"

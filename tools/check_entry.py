@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""check_entry.py SEQ
-check_entry.py GOAL PROBLEM
+"""check_entry.py SEQ [--json FILE]
+check_entry.py GOAL PROBLEM [--json FILE]
 
 Checks one accepted entry of the Proving Ground ledger from outside, with no account and Python's standard library
 only. It reads The Colony's public routes and GitHub's published keys, and changes nothing.
@@ -20,7 +20,10 @@ It then prints what is needed to judge the answer again on a machine of your own
 SEQ is the entry's number in the ledger. With GOAL and PROBLEM (`symmetric-circuits all_equal_low`) the whole ledger is
 read for the accepted entries of that problem, they are listed, and the newest proof or refutation among them is
 the one checked. An entry's number is also in the goal's repository: the commit that added the answer ends with the
-line `Proving-Ground-Ledger-Entry: <seq> <hash>`."""
+line `Proving-Ground-Ledger-Entry: <seq> <hash>`.
+
+With --json FILE the values needed to judge the answer again are also written to FILE, for a program to read
+(tools/rejudge.sh does)."""
 import base64, hashlib, hmac, json, sys, urllib.request
 
 BASE = "https://thecolony.ai/api/v1/proving-ground"
@@ -37,6 +40,9 @@ def get(url):
 def stop(why): sys.exit("NOT AS IT MUST BE: " + why)
 
 
+OUT = None
+if "--json" in sys.argv:
+    at = sys.argv.index("--json"); OUT = sys.argv[at + 1]; del sys.argv[at:at + 2]
 days = sorted(json.loads(get("/ledger/exports?limit=500"))["items"], key=lambda d: d["day"])
 if len(sys.argv) == 3:
     goal, problem = sys.argv[1:]; mine = []
@@ -111,3 +117,7 @@ print("                   `Proving-Ground-Ledger-Entry: %d %s`)" % (seq, entry["
 print("   the checker     colpg/proving-ground-checker at commit %s (%s)" % (b["checker"]["commit"], b["checker"].get("tag")))
 print("   Lean            %s" % b.get("toolchain"))
 print("   and must get    fingerprint %s, and the finding: accepted" % b["fingerprint"])
+if OUT:
+    # `name` is what the judge calls the thing judged: the problem, or for a cut's implication the cut.
+    json.dump({"seq": seq, "hash": entry["hash"], "goal_repository": (V.get("goal") or {}).get("repository"), "goal_commit": b["goal_commit"], "kind": b["answer_kind"], "name": V.get("problem"),
+               "answer_sha256": b["answer_sha256"], "checker_commit": b["checker"]["commit"], "fingerprint": b["fingerprint"], "toolchain": b.get("toolchain")}, open(OUT, "w", encoding="utf-8"), indent=1)
