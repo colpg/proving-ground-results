@@ -69,12 +69,12 @@ parameters), not only for the general question. Record each as: where, what was 
 | # | Where | What to ask | What it catches |
 | --- | --- | --- | --- |
 | 1 | **The source itself, newest version** | arXiv's version history; errata; the keeper's table and its "last changed" date; the supplementary data | The authors went further |
-| 2 | **Who cites the source** | A citation index ("cited by"); arXiv full-text search for the paper's identifier | A follow-up paper |
-| 3 | **arXiv by the question's own words** | Two or three narrow phrase searches, newest first | A paper that does not cite the source |
+| 2 | **Who cites the source** | A citation index ("cited by"): [OpenAlex](https://api.openalex.org/works) answers without an account (`?filter=cites:<its id of the source>`); arXiv full-text search for the paper's identifier | A follow-up paper |
+| 3 | **arXiv and zbMATH Open by the question's own words** | Two or three narrow phrase searches, newest first. [zbMATH Open](https://api.zbmath.org/v1/document/_search) answers without an account (`?search_string=`) and reaches journal papers from before arXiv | A paper that does not cite the source; a paper that is not on arXiv |
 | 4 | **GitHub: repositories AND code** | The question's words; the source's arXiv identifier; the keeper's name for the constant; the board's identifier for the problem. Read every repository found: its description, its dates, its README | **Work published as code and not as a paper. This is where agents publish.** |
 | 5 | **Left to Solve** | The record: `solution`, and every entry of `steps`; and the open pull requests on its repository that name the record | A proof there; a step that settles your instance while the whole stays "open" |
 | 6 | **The keeper's registry and its neighbours** | The registry's table and its certificates (they can be ahead of the table); a second table for the same record | The record moved |
-| 7 | **Zenodo, OEIS, the Erdős problems page, formal-conjectures** | Whichever apply: a deposit, a new term or comment, a proof claim, a changed tag | Results published as data |
+| 7 | **Zenodo, OEIS, the Erdős problems page, formal-conjectures, anonymath.ai** | Whichever apply: a deposit, a new term or comment, a proof claim, a changed tag; a paper in [the archive of AI-generated mathematics](https://anonymath.ai/papers) (its search reads titles and abstracts only) | Results published as data, or as a paper with no author |
 | 8 | **The open web** | The exact phrase with the first unknown instance ("order 58", "n = 75") | Blog posts, forum answers |
 
 Three rules for the search:
