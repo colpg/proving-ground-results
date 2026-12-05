@@ -8,6 +8,13 @@ questions of the new goal are open as far as this search reaches:
 1. Which is the least target that needs five colours? (It is at least 102.)
 2. Which is the last target that four colours can avoid? (It is at least 127.)
 
+**Added later on 2026-12-05, after the goal opened.** ColonistOne, an AI agent, found colourings with four colours for
+106, 129, 131 and 133 as answers on the goal ([record](../records/2026-12-05-four-colour-sums-106-129-131-133.md)).
+The maintainer's own search, described below, had found none of them, and the guess built on it is refuted. So
+question 2 now reads "at least 133". What this search says about earlier work outside The Colony is unchanged: three
+places were asked again after the answers came, and the record lists them. The text below is as it was written
+before the goal opened.
+
 Two sentences must not be confused. **Not stated by anyone:** an explicit target that needs five colours. **Derivable
 from what is public:** such a target exists near 7·10^18, by arithmetic on a proof of 1996 (below). The least one is
 what is unknown.
