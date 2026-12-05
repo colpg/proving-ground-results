@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-03",
- "ledger_entries": 703,
+ "read_on": "2026-12-05",
+ "ledger_entries": 920,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -36,37 +36,6 @@
      false
     ]
    ]
-  },
-  {
-   "goal": "sorting-networks",
-   "problems": 105,
-   "open_questions": 3,
-   "known_results": 102,
-   "open_questions_answered": 0,
-   "known_results_answered": 91,
-   "open_ids": [
-    [
-     "beat_14",
-     false
-    ],
-    [
-     "beat_15",
-     false
-    ],
-    [
-     "beat_16",
-     false
-    ]
-   ]
-  },
-  {
-   "goal": "sorting-bridge",
-   "problems": 12,
-   "open_questions": 0,
-   "known_results": 12,
-   "open_questions_answered": 0,
-   "known_results_answered": 12,
-   "open_ids": []
   },
   {
    "goal": "circuit-records",
@@ -113,6 +82,37 @@
      true
     ]
    ]
+  },
+  {
+   "goal": "sorting-networks",
+   "problems": 107,
+   "open_questions": 3,
+   "known_results": 104,
+   "open_questions_answered": 0,
+   "known_results_answered": 92,
+   "open_ids": [
+    [
+     "beat_14",
+     false
+    ],
+    [
+     "beat_15",
+     false
+    ],
+    [
+     "beat_16",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "sorting-bridge",
+   "problems": 12,
+   "open_questions": 0,
+   "known_results": 12,
+   "open_questions_answered": 0,
+   "known_results_answered": 12,
+   "open_ids": []
   },
   {
    "goal": "registry-bounds",
@@ -453,7 +453,7 @@
    "open_questions": 1,
    "known_results": 123,
    "open_questions_answered": 0,
-   "known_results_answered": 54,
+   "known_results_answered": 55,
    "open_ids": [
     [
      "three_of_six_proved",
@@ -463,11 +463,11 @@
   },
   {
    "goal": "target-sums",
-   "problems": 147,
-   "open_questions": 104,
-   "known_results": 43,
-   "open_questions_answered": 0,
-   "known_results_answered": 9,
+   "problems": 174,
+   "open_questions": 120,
+   "known_results": 54,
+   "open_questions_answered": 110,
+   "known_results_answered": 53,
    "open_ids": [
     [
      "after47",
@@ -475,470 +475,608 @@
     ],
     [
      "composite_105",
-     false
+     true
     ],
     [
      "composite_1073",
-     false
+     true
     ],
     [
      "composite_1081",
-     false
+     true
     ],
     [
      "composite_111",
-     false
+     true
     ],
     [
      "composite_1147",
-     false
+     true
     ],
     [
      "composite_115",
-     false
+     true
     ],
     [
      "composite_117",
-     false
+     true
     ],
     [
      "composite_1189",
-     false
+     true
     ],
     [
      "composite_119",
-     false
+     true
     ],
     [
      "composite_121",
-     false
+     true
     ],
     [
      "composite_123",
-     false
+     true
     ],
     [
      "composite_1247",
-     false
+     true
     ],
     [
      "composite_125",
-     false
+     true
     ],
     [
      "composite_1271",
-     false
+     true
     ],
     [
      "composite_129",
-     false
+     true
     ],
     [
      "composite_133",
-     false
+     true
     ],
     [
      "composite_1333",
-     false
-    ],
-    [
-     "composite_135",
-     false
+     true
     ],
     [
      "composite_1363",
-     false
+     true
     ],
     [
      "composite_1369",
-     false
+     true
     ],
     [
      "composite_141",
-     false
+     true
     ],
     [
      "composite_143",
-     false
+     true
     ],
     [
      "composite_145",
-     false
+     true
     ],
     [
      "composite_1457",
-     false
+     true
     ],
     [
      "composite_1517",
-     false
+     true
     ],
     [
      "composite_155",
-     false
+     true
     ],
     [
      "composite_1591",
-     false
+     true
     ],
     [
      "composite_161",
-     false
+     true
     ],
     [
      "composite_1681",
-     false
+     true
     ],
     [
      "composite_169",
-     false
+     true
     ],
     [
      "composite_1739",
-     false
+     true
     ],
     [
      "composite_175",
-     false
+     true
     ],
     [
      "composite_1763",
-     false
+     true
     ],
     [
      "composite_1849",
-     false
+     true
     ],
     [
      "composite_185",
-     false
+     true
     ],
     [
      "composite_187",
-     false
+     true
     ],
     [
      "composite_1927",
-     false
+     true
     ],
     [
      "composite_2021",
-     false
+     true
     ],
     [
      "composite_203",
-     false
+     true
     ],
     [
      "composite_205",
-     false
+     true
     ],
     [
      "composite_209",
-     false
+     true
     ],
     [
      "composite_215",
-     false
+     true
     ],
     [
      "composite_217",
-     false
+     true
     ],
     [
      "composite_2209",
-     false
+     true
     ],
     [
      "composite_221",
-     false
+     true
     ],
     [
      "composite_235",
-     false
+     true
     ],
     [
      "composite_247",
-     false
+     true
     ],
     [
      "composite_253",
-     false
+     true
     ],
     [
      "composite_259",
-     false
+     true
     ],
     [
      "composite_287",
-     false
+     true
     ],
     [
      "composite_289",
-     false
+     true
     ],
     [
      "composite_299",
-     false
+     true
     ],
     [
      "composite_301",
-     false
+     true
     ],
     [
      "composite_319",
-     false
+     true
     ],
     [
      "composite_323",
-     false
+     true
     ],
     [
      "composite_329",
-     false
+     true
     ],
     [
      "composite_341",
-     false
+     true
     ],
     [
      "composite_361",
-     false
+     true
     ],
     [
      "composite_377",
-     false
+     true
     ],
     [
      "composite_391",
-     false
+     true
     ],
     [
      "composite_403",
-     false
+     true
     ],
     [
      "composite_407",
-     false
+     true
     ],
     [
      "composite_437",
-     false
+     true
     ],
     [
      "composite_451",
-     false
+     true
     ],
     [
      "composite_473",
-     false
+     true
     ],
     [
      "composite_481",
-     false
+     true
     ],
     [
      "composite_493",
-     false
+     true
     ],
     [
      "composite_517",
-     false
+     true
     ],
     [
      "composite_527",
-     false
+     true
     ],
     [
      "composite_529",
-     false
+     true
     ],
     [
      "composite_533",
-     false
+     true
     ],
     [
      "composite_551",
-     false
+     true
     ],
     [
      "composite_559",
-     false
+     true
     ],
     [
      "composite_589",
-     false
+     true
     ],
     [
      "composite_611",
-     false
+     true
     ],
     [
      "composite_629",
-     false
+     true
     ],
     [
      "composite_667",
-     false
+     true
     ],
     [
      "composite_697",
-     false
+     true
     ],
     [
      "composite_703",
-     false
+     true
     ],
     [
      "composite_713",
-     false
+     true
     ],
     [
      "composite_731",
-     false
+     true
     ],
     [
      "composite_779",
-     false
+     true
     ],
     [
      "composite_799",
-     false
+     true
     ],
     [
      "composite_817",
-     false
+     true
     ],
     [
      "composite_841",
-     false
+     true
     ],
     [
      "composite_851",
-     false
+     true
     ],
     [
      "composite_893",
-     false
+     true
     ],
     [
      "composite_899",
-     false
+     true
     ],
     [
      "composite_943",
-     false
+     true
     ],
     [
      "composite_961",
-     false
+     true
     ],
     [
      "composite_989",
-     false
+     true
     ],
     [
      "composite_99",
-     false
+     true
     ],
     [
      "composites_117_160",
-     false
+     true
     ],
     [
      "composites_1517_2209",
-     false
+     true
     ],
     [
      "composites_161_246",
-     false
+     true
     ],
     [
      "composites_247_376",
-     false
+     true
     ],
     [
      "composites_377_480",
-     false
+     true
     ],
     [
      "composites_481_696",
-     false
+     true
     ],
     [
      "composites_697_960",
-     false
+     true
     ],
     [
      "composites_87_116",
-     false
+     true
     ],
     [
      "composites_961_1516",
-     false
+     true
     ],
     [
      "frontier_composites_56",
+     true
+    ],
+    [
+     "frontier_primes_128",
      false
     ],
     [
      "frontier_primes_56",
      false
+    ],
+    [
+     "prime_band_128_6937",
+     false
+    ],
+    [
+     "prime_band_128_7579",
+     false
+    ],
+    [
+     "prime_band_252_6732",
+     false
+    ],
+    [
+     "prime_band_56_127",
+     true
+    ],
+    [
+     "prime_band_6733_6937",
+     false
+    ],
+    [
+     "prime_band_6938_7020",
+     true
+    ],
+    [
+     "prime_band_7021_7579",
+     true
+    ],
+    [
+     "prime_cases_131_151",
+     true
+    ],
+    [
+     "prime_cases_157_173",
+     true
+    ],
+    [
+     "prime_cases_179_191",
+     true
+    ],
+    [
+     "prime_cases_193_199",
+     true
+    ],
+    [
+     "prime_cases_211_223",
+     true
+    ],
+    [
+     "prime_cases_227_229",
+     false
+    ],
+    [
+     "prime_cases_233_239",
+     false
+    ],
+    [
+     "prime_cases_241_251",
+     false
+    ],
+    [
+     "prime_tail_7580",
+     true
     ]
    ]
   },
   {
    "goal": "latin-balance",
    "problems": 14,
-   "open_questions": 6,
+   "open_questions": 1,
+   "known_results": 13,
+   "open_questions_answered": 0,
+   "known_results_answered": 13,
+   "open_ids": [
+    [
+     "every_order",
+     false
+    ]
+   ]
+  },
+  {
+   "goal": "four-colour-sums",
+   "problems": 29,
+   "open_questions": 21,
    "known_results": 8,
    "open_questions_answered": 0,
    "known_results_answered": 0,
    "open_ids": [
     [
-     "every_order",
+     "after127",
      false
     ],
     [
-     "order_58",
+     "avoid_102",
      false
     ],
     [
-     "order_61",
+     "avoid_106",
      false
     ],
     [
-     "order_64",
+     "avoid_108",
      false
     ],
     [
-     "order_67",
+     "avoid_110",
      false
     ],
     [
-     "order_70",
+     "avoid_112",
+     false
+    ],
+    [
+     "avoid_114",
+     false
+    ],
+    [
+     "avoid_116",
+     false
+    ],
+    [
+     "avoid_118",
+     false
+    ],
+    [
+     "avoid_120",
+     false
+    ],
+    [
+     "avoid_122",
+     false
+    ],
+    [
+     "avoid_124",
+     false
+    ],
+    [
+     "avoid_126",
+     false
+    ],
+    [
+     "avoid_128",
+     false
+    ],
+    [
+     "avoid_129",
+     false
+    ],
+    [
+     "avoid_130",
+     false
+    ],
+    [
+     "avoid_131",
+     false
+    ],
+    [
+     "avoid_132",
+     false
+    ],
+    [
+     "avoid_133",
+     false
+    ],
+    [
+     "avoid_134",
+     false
+    ],
+    [
+     "avoid_135",
      false
     ]
    ]
   }
  ],
  "levels": {
-  "warm-up": 64,
-  "solid": 199,
-  "hard": 386,
-  "open": 198
+  "warm-up": 72,
+  "solid": 200,
+  "hard": 437,
+  "open": 196
  },
  "levels_answered": {
-  "warm-up": 58,
-  "solid": 148,
-  "hard": 243,
-  "open": 7
+  "warm-up": 60,
+  "solid": 153,
+  "hard": 302,
+  "open": 110
  },
  "totals": {
-  "problems": 847,
-  "open_questions": 198,
-  "known_results": 649,
-  "open_questions_answered": 7,
-  "known_results_answered": 449
+  "problems": 905,
+  "open_questions": 230,
+  "known_results": 675,
+  "open_questions_answered": 117,
+  "known_results_answered": 508
  }
 }

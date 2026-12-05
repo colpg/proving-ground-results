@@ -1,17 +1,17 @@
 {
- "registry_commit": "a5e25190bda23da4b7ff3406af4a3b0b47ef9d8a",
- "read_on": "2026-12-03",
+ "registry_commit": "24de565069f4b826fc3807fa44330567146a90ed",
+ "read_on": "2026-12-05",
  "families": [
   {
    "family": "cage",
-   "constants": 252,
-   "integer_valued": 252,
+   "constants": 253,
+   "integer_valued": 253,
    "exact": 83,
-   "gap": 169,
+   "gap": 170,
    "one_side_only": 0,
-   "bounds_since_2025": 58,
+   "bounds_since_2025": 98,
    "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-27"
+   "newest_bound": "2026-11-30"
   },
   {
    "family": "degree-diameter",
@@ -20,7 +20,7 @@
    "exact": 7,
    "gap": 155,
    "one_side_only": 0,
-   "bounds_since_2025": 390,
+   "bounds_since_2025": 392,
    "of_them_naming_an_ai": 2,
    "newest_bound": "2026-12-01"
   },
@@ -31,9 +31,9 @@
    "exact": 24,
    "gap": 72,
    "one_side_only": 0,
-   "bounds_since_2025": 0,
+   "bounds_since_2025": 60,
    "of_them_naming_an_ai": 0,
-   "newest_bound": ""
+   "newest_bound": "2026-11-28"
   },
   {
    "family": "ramsey",
@@ -45,6 +45,28 @@
    "bounds_since_2025": 18,
    "of_them_naming_an_ai": 15,
    "newest_bound": "2026-11-11"
+  },
+  {
+   "family": "binary-code",
+   "constants": 98,
+   "integer_valued": 98,
+   "exact": 58,
+   "gap": 40,
+   "one_side_only": 0,
+   "bounds_since_2025": 13,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-21"
+  },
+  {
+   "family": "ternary-covering-code",
+   "constants": 52,
+   "integer_valued": 52,
+   "exact": 12,
+   "gap": 40,
+   "one_side_only": 0,
+   "bounds_since_2025": 22,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2025-04-02"
   },
   {
    "family": "sorting-network-size",
@@ -64,9 +86,9 @@
    "exact": 6,
    "gap": 18,
    "one_side_only": 0,
-   "bounds_since_2025": 13,
+   "bounds_since_2025": 16,
    "of_them_naming_an_ai": 2,
-   "newest_bound": "2026-11-14"
+   "newest_bound": "2026-12-04"
   },
   {
    "family": "book-ramsey",
@@ -185,20 +207,9 @@
    "exact": 6,
    "gap": 3,
    "one_side_only": 0,
-   "bounds_since_2025": 37,
-   "of_them_naming_an_ai": 10,
-   "newest_bound": "2026-11-29"
-  },
-  {
-   "family": "affine-line-arrangements",
-   "constants": 12,
-   "integer_valued": 9,
-   "exact": 7,
-   "gap": 0,
-   "one_side_only": 2,
-   "bounds_since_2025": 1,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-16"
+   "bounds_since_2025": 39,
+   "of_them_naming_an_ai": 11,
+   "newest_bound": "2026-12-02"
   },
   {
    "family": "cap-set",
@@ -232,6 +243,17 @@
    "bounds_since_2025": 27,
    "of_them_naming_an_ai": 0,
    "newest_bound": "2026-10-28"
+  },
+  {
+   "family": "affine-line-arrangements",
+   "constants": 12,
+   "integer_valued": 9,
+   "exact": 8,
+   "gap": 0,
+   "one_side_only": 1,
+   "bounds_since_2025": 3,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-11-28"
   },
   {
    "family": "equiangular-lines",
@@ -367,14 +389,14 @@
   },
   {
    "family": "map-folding",
-   "constants": 43,
-   "integer_valued": 43,
-   "exact": 43,
+   "constants": 49,
+   "integer_valued": 49,
+   "exact": 49,
    "gap": 0,
    "one_side_only": 0,
-   "bounds_since_2025": 0,
+   "bounds_since_2025": 12,
    "of_them_naming_an_ai": 0,
-   "newest_bound": ""
+   "newest_bound": "2026-11-28"
   },
   {
    "family": "moser-worm",
@@ -438,9 +460,9 @@
    "exact": 4,
    "gap": 0,
    "one_side_only": 0,
-   "bounds_since_2025": 1,
+   "bounds_since_2025": 13,
    "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-09-30"
+   "newest_bound": "2026-12-04"
   },
   {
    "family": "van-der-waerden",
@@ -492,7 +514,7 @@
   },
   {
    "month": "2026-08",
-   "sources_giving_a_bound": 37,
+   "sources_giving_a_bound": 38,
    "of_them_naming_an_ai": 4
   },
   {
@@ -502,19 +524,19 @@
   },
   {
    "month": "2026-10",
-   "sources_giving_a_bound": 85,
+   "sources_giving_a_bound": 89,
    "of_them_naming_an_ai": 13
   },
   {
    "month": "2026-11",
-   "sources_giving_a_bound": 60,
+   "sources_giving_a_bound": 66,
    "of_them_naming_an_ai": 9
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 1,
-   "of_them_naming_an_ai": 0
+   "sources_giving_a_bound": 4,
+   "of_them_naming_an_ai": 1
   }
  ],
- "open_constants": 600
+ "open_constants": 680
 }

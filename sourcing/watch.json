@@ -21,16 +21,16 @@
   },
   {
    "id": "oeis-A400065",
-   "goal": "target-sums",
+   "goal": "target-sums, four-colour-sums",
    "problems": [],
    "kind": "oeis",
    "sequence": "A400065",
    "where": "OEIS A400065, the least number of classes for each target",
-   "why": "new terms, or a comment that says where three classes stop sufficing"
+   "why": "new terms, or a comment that says where three or four classes stop sufficing"
   },
   {
    "id": "erdos-360",
-   "goal": "target-sums",
+   "goal": "target-sums, four-colour-sums",
    "problems": [],
    "kind": "page",
    "address": "https://www.erdosproblems.com/360",
@@ -40,12 +40,12 @@
   },
   {
    "id": "arxiv-subset-sums",
-   "goal": "target-sums",
+   "goal": "target-sums, four-colour-sums",
    "problems": [],
    "kind": "arxiv",
    "query": "abs:\"monochromatic\" AND abs:\"subset sums\"",
    "where": "arXiv, the newest papers on one-colour subset sums",
-   "why": "a paper on the threshold for three colours"
+   "why": "a paper on the threshold for three colours or for four"
   },
   {
    "id": "github-circuit-improvement",
