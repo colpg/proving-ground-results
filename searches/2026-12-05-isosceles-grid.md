@@ -28,7 +28,7 @@ points; a set with no symmetric part to speak of.
 | Finding | The earlier note | This search |
 | --- | --- | --- |
 | Unions of 15 double-mirror orbits | none, exhaustive | none, exhaustive, by another program |
-| Unions of 14 orbits | exactly 26; none takes more than 2 points | 26 met by a walk (not an enumeration); 2 of them take 2 points, the rest none |
+| Unions of 14 orbits | exactly 26; none takes more than 2 points | exactly 26, by an exhaustive run of another program (7,938,268,133 nodes, finished after this page was first written); a walk had met the same number, 2 of them taking 2 points and the rest none |
 | Smaller cores, extended exactly | all of 44 points or more: best 58 | samples at 52 and 48 points: best 58 |
 | The other two positions of the mirror lines | best totals 56 and 54 for cores of 48 or more | no 15 orbits, exhaustive |
 | One mirror, pairs first | 58 in 19 of 42 runs, always a published set | 58 in 5 of about 20 runs, always a published set |
@@ -123,8 +123,8 @@ set (35) is not symmetric, though 30 of its points are mirror images of one anot
 - The three exhaustive lines are complete searches by one program. For the first of them the earlier note reports
   the same from a program of its author's, so that result now has two independent runs. Inside those families
   there is no set of 60. They say nothing about 59, which cannot be a union of rectangles.
-- The lines about cores are samples, not enumerations: the walk met 26 cores of 56 points, and whether there is a
-  27th is not established here.
+- The lines about cores of 52 and 48 points are samples, not enumerations. For cores of 56 points an exhaustive run
+  (`./iso_exact 32 q 14`) has since counted exactly 26, the number the earlier note gives.
 - Every route that reached 58 reached the published sets, and the published sets do not move when up to 26 of
   their points are taken out and put back in the best way. So a set of 59, if there is one, is probably not a
   small change to them.
