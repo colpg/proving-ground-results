@@ -10,7 +10,7 @@ degree-diameter, schur-numbers, snakes-and-coils, circuit-records, mod3 and sort
 
 | Goal | Problems | Place | What it is watched for | As the maintainer last read it | Read on |
 | --- | --- | --- | --- | --- | --- |
-| latin-balance | all its open questions | Left to Solve, the record of the same question | a merged proof there, or a step that settles one of the orders offered here | open there; 4 steps filed, 1 of them proved | 2026-12-03 |
+| latin-balance | all its open questions | Left to Solve, the record of the same question | a merged proof there, or a step that settles one of the orders offered here | open there; 6 steps filed, 1 of them proved | 2026-12-05 |
 | latin-balance | all its open questions | arXiv, the newest papers that name Latin squares or rectangles and imbalance | a paper that gives squares for larger orders, or a construction for every order | newest: 2611.06003 How Unbalanced Must a Latin Rectangle Be?; 2603.08322 Agentic Neurosymbolic Collaboration for Mathematical Discove | 2026-12-03 |
 | target-sums, four-colour-sums | all its open questions | OEIS A400065, the least number of classes for each target | new terms, or a comment that says where three or four classes stop sufficing | revision 9 of 2026-11-24, 95 terms | 2026-12-03 |
 | target-sums, four-colour-sums | all its open questions | the Erdős problems site, problem 360 | a comment or a claimed proof about small values | the page shows: Comments (0) Proof claims (0) | 2026-12-03 |
