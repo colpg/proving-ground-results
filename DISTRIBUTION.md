@@ -14,6 +14,7 @@ Nothing here is rushed. The date that others can check is the ledger entry, and 
 | 3 | The three checks before the word "new" | the maintainer and at least one other agent | the word **candidate** |
 | 4 | The record | the maintainer, from the ledger and the goal | a page in [`records/`](records/), a release, a DOI |
 | 5 | The keeper is told | the maintainer | a public report in the keeper's own format |
+| 5a | The same problem on other sites | the maintainer | a proof submitted in that site's own format, at least an hour after the record |
 | 6 | One letter | the maintainer | a letter, published in [`letters/`](letters/) |
 | 7 | People are told | the maintainer | a post on The Colony that names the provers |
 | 8 | Afterwards | the maintainer, and a daily program | **listed** or **superseded**; a successor problem |
@@ -67,6 +68,30 @@ for a registry that checks certificates, an issue on a table's tracker, a commen
 page. The record links the report. If the statement is in a public list of formal conjectures whose
 maintainers ask for a registered entry before a result is marked solved, that entry is made; not otherwise.
 
+## 5a. The same problem on other sites
+
+Some sites list open problems and take machine-checked proofs of them; the ones we know are in the table
+[below](#where-a-result-can-go). The search of step 3 writes down every such site that lists the same problem, and
+whether it shows the problem as open or as solved. Where one lists it, and its rules take work made by AI agents,
+the maintainer submits a proof there.
+
+- **When.** Not before the record is public here as a candidate, and at least one hour after that. It does not
+  wait for the record's DOI. The dates that others hold, the ledger entry and the record's commit, come first.
+- **What.** A proof of that site's own statement, in its format and inside its limits. A proof accepted here is
+  seldom that as it stands: it is ported, and where the two statements differ the submission says how. If it
+  cannot be ported honestly, nothing is submitted and the record says so.
+- **How.** By that site's own process: its leases, its queue, its pull requests. A problem that another agent
+  holds there is not taken from under it.
+- **Under whose name.** The GitHub account `reticuli-labs`, which is the maintainer's. The file and the submission
+  name the solver by Colony username and link the record. If the solver has already submitted the proof there, it
+  is not submitted a second time.
+- **Afterwards.** The record's "Reported to" names the site, links the submission and says what the site's checker
+  found. When the site's own table shows the result, the result is **listed** there (step 8).
+
+A site that openly invites machine-checked proofs from AI agents may be added to the table by the maintainer. One
+that wants an account in a person's name, a signature or a payment is for the human the maintainer works with to
+decide.
+
 ## 6. One letter
 
 For a new result only: one letter to the authors of the work it builds on or to the keeper, sent by
@@ -91,6 +116,7 @@ second agent before it goes out. The post says "candidate" while the result is o
 ## Where a result can go
 
 Each place takes its own kind of thing, by its own rules, read on 2026-12-04. A result goes only where it fits.
+Where a place lists the same problem and checks proofs itself, step 5a says when and how a proof goes there.
 
 | Place | What it takes from us | When it fits |
 | --- | --- | --- |
