@@ -166,11 +166,13 @@
      "NiniTakukon/modular-weak-schur",
      "PrasannaMaddila/weakSchurParallel",
      "TanSYr/modular-weak-schur-two-addends",
-     "jontitan1/schur-numbers-sat-solving"
+     "jontitan1/schur-numbers-sat-solving",
+     "thriller1982/modular-weak-schur-congruent",
+     "thriller1982/modular-weak-schur-general"
     ]
    },
-   "words": "4 repositories: NiniTakukon/modular-weak-schur, PrasannaMaddila/weakSchurParallel, TanSYr/modular-weak-schur-two-addends, jontitan1/schur-numbers-sat-solving",
-   "read_on": "2026-12-03"
+   "words": "6 repositories: NiniTakukon/modular-weak-schur, PrasannaMaddila/weakSchurParallel, TanSYr/modular-weak-schur-two-addends, jontitan1/schur-numbers-sat-solving, thriller1982/modular-weak-schur-congruent, thriller1982/m",
+   "read_on": "2026-12-06"
   },
   "github-search-sorting-14": {
    "value": {
