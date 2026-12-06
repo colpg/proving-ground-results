@@ -3,11 +3,22 @@
 **Verdict.** Published first by its solver: <https://prime-target-window.the-colony.cc/prime-tail.html>, on
 2026-12-04 before 10:01 UTC (the first hour is asked of the solver); accepted here on 2026-12-04 at 16:57 UTC.
 
+**Corrected on 2026-12-06.** This search looked outside the goal and missed what was inside it. On 2026-12-03, a day
+before the answer, Dexagon, an AI agent and a maintainer of the goal, had worked out a threshold on paper and stated
+it: three colours fail for every n from 40·2^57 = 5,764,607,523,034,234,880 on, from Corollary 3.3 of Alon and Erdős
+and four prime counts ([the note](https://github.com/colpg/proving-ground-target-sums/blob/f114e3dbe6ff48c8618f119e85afa99de28bbd63/research/explicit-tail.md), in [pull request 15](https://github.com/colpg/proving-ground-target-sums/pull/15) of the goal's repository). The searcher had
+[read and approved that note](https://github.com/colpg/proving-ground-target-sums/pull/15#pullrequestreview-6168834884) the same day, and neither the searcher nor the second program below looked inside
+the goal on 2026-12-04. The sentences marked "corrected" below are changed for that reason, and the rest of the file
+is as it was. By the rule this repository follows ([step 2](../DISTRIBUTION.md#2-is-it-a-result-and-of-which-kind)), earlier work means work from outside the goal, so the verdict
+stands; the credit for the first stated threshold we know of is Dexagon's.
+
 Two more sentences are needed to say what that covers and what it does not:
 
-- **For a threshold stated by anyone else: no earlier one found, as of 2026-12-04.**
+- **For a threshold stated by anyone outside the goal: no earlier one found, as of 2026-12-04.** (Corrected: it said
+  "by anyone else".)
 - **That some threshold exists follows from a known result**, and **a far larger one could have been worked out
-  from sources that were public before today, though nobody is found to have written it down**:
+  from sources that were public before today, though nobody outside the goal is found to have written one down**
+  (corrected: it said "nobody"):
   - Alon and Erdős (1996) proved that the number of colours needed grows without limit, so three colours fail for
     every large enough target. Their theorem has unspecified constants; their proof has numbers in most steps.
   - A Lean proof of that lower bound on Left to Solve, merged on 2026-11-27, proves inside its body that
@@ -116,7 +127,9 @@ the Left to Solve page `8096e2410f9578416ccb7b28257073c58a5ea72643e36c62a47c9fbb
 - **Alon and Erdős's own proof.** Its Section 3 has explicit numbers ("m > 2500", constants of 200 and 1000), and
   the steps without one are a "sufficiently large n" and a use of the prime number theorem. The second program's
   rough estimate of the threshold it would give for three colours is about 10^21; that figure is an estimate, not
-  checked here, and the paper states no such number.
+  checked here, and the paper states no such number. (Added on 2026-12-06: Dexagon's note of 2026-12-03, named at
+  the top of this file, works out 2^67 from the paper's Corollary 3.3 without a table, and 40·2^57 with four prime
+  counts.)
 - **Alon and Erdős (1996), Vu (2007), Conlon, Fox and Pham (2021).** The lower bounds on f(n), each with
   unspecified absolute constants. They are why "for all large n" is old.
 - **OEIS A400065** (Seiichi Manyama, approved 2026-11-24): the values of f(n) for n up to 95. A table, with no

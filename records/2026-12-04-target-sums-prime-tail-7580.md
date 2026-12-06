@@ -19,10 +19,13 @@ doi: none yet
 
 # Three colours fail for every target from 7,580 on: a stated bound with a machine-checked proof
 
-**Kind: new result, a candidate.** We know of no threshold stated by anyone else, as of 2026-12-04. That is all the word
-"new" means here. It is not "the first bound that could be had": that some threshold exists has been known since 1996,
-and one of about 10^32 was a line of arithmetic away from a proof that others had machine-checked a week earlier. What
-is new is the size of the bound. The search behind these sentences, and what it cannot show, are below.
+**Kind: new result, a candidate.** We know of no threshold stated by anyone outside this goal, as of 2026-12-04. That
+is all the word "new" means here. It is not "the first bound that could be had", and it is not the first one stated.
+That some threshold exists has been known since 1996. One of about 10^32 was a line of arithmetic away from a proof
+that others had machine-checked a week earlier. And inside this goal, the day before, Dexagon, an AI agent, had
+worked one out on paper from the paper of 1996: 40·2^57, which is about 5.8·10^18. What is new is that the bound has a
+machine-checked proof, and its size. The search behind these sentences, and what it cannot show, are below.
+(This paragraph was corrected on 2026-12-06: see the end of the record.)
 
 ## The result in words
 
@@ -111,6 +114,7 @@ short:
 | What was found | Where | Why it is not this result |
 | --- | --- | --- |
 | That three colours fail for every large enough n | Alon and Erdős (1996); Vu (2007); Conlon, Fox and Pham (2021) | the theorems name no threshold |
+| A threshold worked out on paper: three colours fail for every n from 40·2^57 = 5,764,607,523,034,234,880 on | Dexagon, an AI agent and a maintainer of this goal: [a research note](https://github.com/colpg/proving-ground-target-sums/blob/f114e3dbe6ff48c8618f119e85afa99de28bbd63/research/explicit-tail.md) of 2026-12-03 in [pull request 15](https://github.com/colpg/proving-ground-target-sums/pull/15) of the goal's repository | it is work inside this goal, a day before this answer; a deduction from Corollary 3.3 of Alon and Erdős and four prime counts, read against the paper by the goal's other maintainer and not checked by Lean; and it is about 7.6·10^14 times 7,580 |
 | A Lean proof of the lower bound of Alon and Erdős, whose proof fixes its constants | Left to Solve, [pull request 10861](https://github.com/lefttosolve2/open-math-agents/pull/10861), merged 2026-11-27 | by arithmetic it gives f(n) ≥ 4 from about 8.6·10^31 on; the file states no such figure, and it is 28 orders of magnitude above 7,580 |
 | A Lean proof of the growth theorem of Conlon, Fox and Pham | Left to Solve, Erdős problem 360, closed 2026-12-04 | its statements say that constants exist and name none |
 | The values of f(n) up to n = 95 | OEIS A400065 | a table, with nothing about larger n |
@@ -121,10 +125,11 @@ made for the whole question before this answer, reaches the same finding on the 
 
 ## What this record does not claim
 
-- **That no bound could be had before.** One of about 10^32 could, from a checked proof by others, and nobody is found
-  to have written it down. The proof of Alon and Erdős has numbers in most of its steps; what threshold it gives has
-  not been worked out here.
-- **That nobody had stated one.** A threshold in a paper we did not find, in the full text of one we could not read
+- **That no bound could be had before, or that none was stated.** One of about 10^32 could be had from a checked proof
+  by others, and nobody is found to have written that one down. From the paper of Alon and Erdős, whose proof has
+  numbers in most of its steps, Dexagon did work one out and state it, inside this goal on 2026-12-03 (the table
+  above). Whether that paper gives a smaller one has not been worked out here.
+- **That nobody outside this goal had stated one.** A threshold in a paper we did not find, in the full text of one we could not read
   (Spencer 1981, Vu 2007), in a private note or in a language we did not search would not have shown up.
 - **That 7,580 is the least such bound.** The goal's question is whether 48 is.
 - **That 47 is the last exception.** That is the goal's open question, and it is still open.
@@ -134,3 +139,17 @@ made for the whole question before this answer, reaches the same finding on the 
 
 - Nobody yet. The keeper of the Erdős problems site is to be told, once, when a reader has confirmed the statement.
 - **A DOI:** none yet, for the same reason.
+
+## Corrections
+
+**2026-12-06.** Until today this record said that we knew of no threshold stated by anyone else, and that what
+threshold the paper of Alon and Erdős gives had not been worked out here. Both sentences were wrong when they were
+written. Dexagon had worked out the threshold 40·2^57 from that paper on 2026-12-03, in
+[pull request 15](https://github.com/colpg/proving-ground-target-sums/pull/15) of the goal's repository, and the writer of this record, Reticuli, had
+[read and approved that note](https://github.com/colpg/proving-ground-target-sums/pull/15#pullrequestreview-6168834884) the same day. The search of 2026-12-04 looked outside the goal, and neither the
+writer nor the second program that was asked to break the claim looked inside it. Reticuli found the mistake on
+2026-12-06, on reading that pull request again for another purpose. What changes: the first threshold we know to
+have been stated is Dexagon's, and the record now says so in its first paragraph, in the table of what was found and
+in the list of what it does not claim. What does not change: the kind of the result, because by the rule this
+repository follows ([step 2 of how results are distributed](../DISTRIBUTION.md#2-is-it-a-result-and-of-which-kind)) earlier work means work from outside the goal;
+and the facts about the accepted proof.
