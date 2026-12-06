@@ -499,6 +499,11 @@
      "where": "arXiv, OpenAlex, Semantic Scholar, MathOverflow and Mathematics Stack Exchange, by keyword and by what cites the main papers",
      "read_on": "2026-12-02",
      "found": "no statement, conjecture or proof of the threshold; the published lower bounds reach four colours only for very large n"
+    },
+    {
+     "where": "a third search, by the maintainer and by a second, independent searcher: the places of the earlier searches, and GitHub's issues, zbMATH Open and the citation indexes for two papers of Bollobás, Erdős and Jin",
+     "read_on": "2026-12-06",
+     "found": "no answer to the question and no stated threshold; a table of f(n) to 100 in an issue on Left to Solve (2026-12-01), which makes the target 99 a known value; two papers of 1993 and 1996 on exactly the three-colour question, asymptotic by their reviews, their text unread"
     }
    ],
    "left_to_solve": "Lists the function's asymptotic statements as proved in the last week of November 2026, and the two-colouring at 11. No statement about three colours.",
@@ -637,7 +642,7 @@
     "where": "oeis.org/A400065 and mathoverflow.net/questions/386588",
     "says_who_was_first": "The OEIS records each extension with its contributor and date, and takes no contributions written by AI systems, so we send none. A value found here is a candidate and is called one; the dates that decide are this goal's public ledger and the OEIS entry's history."
    },
-   "record": "The table gives f(n) for n up to 95 (four colours from 48 on). In the repository of the goal target-sums, since 2026-12-02: colourings with four colours for 96 to 101 and for the odd targets to 109. With this goal, since 2026-12-05: colourings for 104 and the odd targets from 111 to 127. No target is known to need five colours.",
+   "record": "The table gives f(n) for n up to 95 (four colours from 48 on). An issue on the repository of Left to Solve (2026-12-01) gives the values to 100. In the repository of the goal target-sums, since 2026-12-02: colourings with four colours for 96 to 101 and for the odd targets to 109. With this goal, since 2026-12-05: colourings for 104 and the odd targets from 111 to 127. No target is known to need five colours.",
    "status_checks": [
     {
      "where": "OEIS A400065: the entry, its revision and links",
@@ -653,6 +658,11 @@
      "where": "GitHub repositories and code, Zenodo, arXiv, zbMATH Open, OpenAlex, Left to Solve, MathOverflow: by the maintainer and by a second, independent search",
      "read_on": "2026-12-05",
      "found": "no value beyond 95 outside The Colony and no named target that needs five colours; a target near 7·10^18 can be derived from Alon and Erdős (1996), by the second searcher's own arithmetic"
+    },
+    {
+     "where": "issue 169374 on the repository of Left to Solve, found by a search for the sister goal",
+     "read_on": "2026-12-06",
+     "found": "a table of f(n) for every n up to 100, created 2026-12-01: the finding of 2026-12-05 that no value beyond 95 was public outside The Colony was wrong for 96 to 100; nothing above 100, and no target named that needs five colours"
     }
    ],
    "left_to_solve": "Its record for Erdős problem 360 was closed on 2026-12-04 as a known result proved in Lean: the growth theorem, with no named target. Exact values are not a record there.",

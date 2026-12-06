@@ -46,6 +46,14 @@
    "words": "newest: 2104.14766 Subset sums, completeness and colorings; 1205.0631 Expanders graphs and sieving in combinatorial structures",
    "read_on": "2026-12-03"
   },
+  "lts-issue-169374": {
+   "value": {
+    "state": "open",
+    "comments": 0
+   },
+   "words": "open, 0 comment(s)",
+   "read_on": "2026-12-06"
+  },
   "github-circuit-improvement": {
    "value": {
     "sha": "451e420f3985403d6d0a520f42f4d12cedbf1495"

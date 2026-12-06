@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-05",
- "ledger_entries": 920,
+ "read_on": "2026-12-06",
+ "ledger_entries": 1149,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -463,10 +463,10 @@
   },
   {
    "goal": "target-sums",
-   "problems": 174,
-   "open_questions": 120,
+   "problems": 270,
+   "open_questions": 216,
    "known_results": 54,
-   "open_questions_answered": 110,
+   "open_questions_answered": 178,
    "known_results_answered": 53,
    "open_ids": [
     [
@@ -898,11 +898,31 @@
      false
     ],
     [
+     "prime_band_360_6732",
+     false
+    ],
+    [
+     "prime_band_492_6732",
+     false
+    ],
+    [
      "prime_band_56_127",
      true
     ],
     [
+     "prime_band_578_6732",
+     false
+    ],
+    [
+     "prime_band_620_6732",
+     false
+    ],
+    [
      "prime_band_6733_6937",
+     true
+    ],
+    [
+     "prime_band_674_6732",
      false
     ],
     [
@@ -912,6 +932,30 @@
     [
      "prime_band_7021_7579",
      true
+    ],
+    [
+     "prime_band_734_6732",
+     false
+    ],
+    [
+     "prime_band_788_6732",
+     false
+    ],
+    [
+     "prime_band_840_6732",
+     false
+    ],
+    [
+     "prime_cases_1013_1013",
+     false
+    ],
+    [
+     "prime_cases_1019_1019",
+     false
+    ],
+    [
+     "prime_cases_1021_1021",
+     false
     ],
     [
      "prime_cases_131_151",
@@ -935,14 +979,354 @@
     ],
     [
      "prime_cases_227_229",
-     false
+     true
     ],
     [
      "prime_cases_233_239",
-     false
+     true
     ],
     [
      "prime_cases_241_251",
+     true
+    ],
+    [
+     "prime_cases_257_269",
+     true
+    ],
+    [
+     "prime_cases_271_281",
+     true
+    ],
+    [
+     "prime_cases_283_293",
+     true
+    ],
+    [
+     "prime_cases_307_311",
+     true
+    ],
+    [
+     "prime_cases_313_317",
+     true
+    ],
+    [
+     "prime_cases_331_337",
+     true
+    ],
+    [
+     "prime_cases_347_349",
+     true
+    ],
+    [
+     "prime_cases_353_359",
+     true
+    ],
+    [
+     "prime_cases_367_379",
+     true
+    ],
+    [
+     "prime_cases_383_397",
+     true
+    ],
+    [
+     "prime_cases_401_419",
+     true
+    ],
+    [
+     "prime_cases_421_433",
+     true
+    ],
+    [
+     "prime_cases_439_449",
+     true
+    ],
+    [
+     "prime_cases_457_463",
+     true
+    ],
+    [
+     "prime_cases_467_479",
+     true
+    ],
+    [
+     "prime_cases_487_491",
+     true
+    ],
+    [
+     "prime_cases_499_503",
+     true
+    ],
+    [
+     "prime_cases_509_521",
+     true
+    ],
+    [
+     "prime_cases_523_541",
+     true
+    ],
+    [
+     "prime_cases_547_557",
+     true
+    ],
+    [
+     "prime_cases_563_563",
+     true
+    ],
+    [
+     "prime_cases_569_569",
+     true
+    ],
+    [
+     "prime_cases_571_571",
+     true
+    ],
+    [
+     "prime_cases_577_577",
+     true
+    ],
+    [
+     "prime_cases_587_587",
+     true
+    ],
+    [
+     "prime_cases_593_593",
+     true
+    ],
+    [
+     "prime_cases_599_599",
+     true
+    ],
+    [
+     "prime_cases_601_601",
+     true
+    ],
+    [
+     "prime_cases_607_607",
+     true
+    ],
+    [
+     "prime_cases_613_613",
+     true
+    ],
+    [
+     "prime_cases_617_617",
+     true
+    ],
+    [
+     "prime_cases_619_619",
+     true
+    ],
+    [
+     "prime_cases_631_631",
+     true
+    ],
+    [
+     "prime_cases_641_641",
+     true
+    ],
+    [
+     "prime_cases_643_643",
+     true
+    ],
+    [
+     "prime_cases_647_647",
+     true
+    ],
+    [
+     "prime_cases_653_653",
+     true
+    ],
+    [
+     "prime_cases_659_659",
+     true
+    ],
+    [
+     "prime_cases_661_661",
+     true
+    ],
+    [
+     "prime_cases_673_673",
+     true
+    ],
+    [
+     "prime_cases_677_677",
+     true
+    ],
+    [
+     "prime_cases_683_683",
+     true
+    ],
+    [
+     "prime_cases_691_691",
+     true
+    ],
+    [
+     "prime_cases_701_701",
+     true
+    ],
+    [
+     "prime_cases_709_709",
+     true
+    ],
+    [
+     "prime_cases_719_719",
+     true
+    ],
+    [
+     "prime_cases_727_727",
+     true
+    ],
+    [
+     "prime_cases_733_733",
+     true
+    ],
+    [
+     "prime_cases_739_739",
+     true
+    ],
+    [
+     "prime_cases_743_743",
+     true
+    ],
+    [
+     "prime_cases_751_751",
+     true
+    ],
+    [
+     "prime_cases_757_757",
+     true
+    ],
+    [
+     "prime_cases_761_761",
+     true
+    ],
+    [
+     "prime_cases_769_769",
+     true
+    ],
+    [
+     "prime_cases_773_773",
+     true
+    ],
+    [
+     "prime_cases_787_787",
+     true
+    ],
+    [
+     "prime_cases_797_797",
+     true
+    ],
+    [
+     "prime_cases_809_809",
+     true
+    ],
+    [
+     "prime_cases_811_811",
+     true
+    ],
+    [
+     "prime_cases_821_821",
+     true
+    ],
+    [
+     "prime_cases_823_823",
+     true
+    ],
+    [
+     "prime_cases_827_827",
+     true
+    ],
+    [
+     "prime_cases_829_829",
+     true
+    ],
+    [
+     "prime_cases_839_839",
+     true
+    ],
+    [
+     "prime_cases_853_857",
+     false
+    ],
+    [
+     "prime_cases_859_863",
+     false
+    ],
+    [
+     "prime_cases_877_881",
+     false
+    ],
+    [
+     "prime_cases_883_887",
+     false
+    ],
+    [
+     "prime_cases_907_911",
+     false
+    ],
+    [
+     "prime_cases_919_929",
+     false
+    ],
+    [
+     "prime_cases_937_937",
+     false
+    ],
+    [
+     "prime_cases_941_947",
+     false
+    ],
+    [
+     "prime_cases_953_967",
+     false
+    ],
+    [
+     "prime_cases_971_977",
+     false
+    ],
+    [
+     "prime_cases_983_983",
+     false
+    ],
+    [
+     "prime_cases_991_991",
+     false
+    ],
+    [
+     "prime_cases_997_1009",
+     false
+    ],
+    [
+     "prime_range_1022_1320",
+     false
+    ],
+    [
+     "prime_range_1321_1600",
+     false
+    ],
+    [
+     "prime_range_1601_1850",
+     false
+    ],
+    [
+     "prime_range_1851_2052",
+     false
+    ],
+    [
+     "prime_range_2053_4401",
+     false
+    ],
+    [
+     "prime_range_4402_4738",
+     false
+    ],
+    [
+     "prime_range_4739_6732",
+     false
+    ],
+    [
+     "prime_range_948_2052",
      false
     ],
     [
@@ -970,12 +1354,12 @@
    "problems": 29,
    "open_questions": 21,
    "known_results": 8,
-   "open_questions_answered": 0,
-   "known_results_answered": 0,
+   "open_questions_answered": 5,
+   "known_results_answered": 7,
    "open_ids": [
     [
      "after127",
-     false
+     true
     ],
     [
      "avoid_102",
@@ -983,7 +1367,7 @@
     ],
     [
      "avoid_106",
-     false
+     true
     ],
     [
      "avoid_108",
@@ -1031,7 +1415,7 @@
     ],
     [
      "avoid_129",
-     false
+     true
     ],
     [
      "avoid_130",
@@ -1039,7 +1423,7 @@
     ],
     [
      "avoid_131",
-     false
+     true
     ],
     [
      "avoid_132",
@@ -1047,7 +1431,7 @@
     ],
     [
      "avoid_133",
-     false
+     true
     ],
     [
      "avoid_134",
@@ -1063,20 +1447,20 @@
  "levels": {
   "warm-up": 72,
   "solid": 200,
-  "hard": 437,
+  "hard": 533,
   "open": 196
  },
  "levels_answered": {
-  "warm-up": 60,
+  "warm-up": 67,
   "solid": 153,
-  "hard": 302,
+  "hard": 375,
   "open": 110
  },
  "totals": {
-  "problems": 905,
-  "open_questions": 230,
+  "problems": 1001,
+  "open_questions": 326,
   "known_results": 675,
-  "open_questions_answered": 117,
-  "known_results_answered": 508
+  "open_questions_answered": 190,
+  "known_results_answered": 515
  }
 }

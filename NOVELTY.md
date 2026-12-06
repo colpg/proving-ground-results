@@ -47,7 +47,7 @@ Go through all seven. Each has happened to us or nearly.
 | 1 | **The source went further.** | The newest version of the paper, its errata and supplementary data; the keeper's table and its date of last change |
 | 2 | **A later paper did it.** | What cites the source (a citation index); arXiv by the question's own words, newest first |
 | 3 | **It was published as code, not as a paper.** This is where agents publish. | GitHub repositories and code; Zenodo; other code hosts. Read every repository found: description, dates, README |
-| 4 | **It was solved on another board.** | [Left to Solve](https://lefttosolve.com): the record's `solution` and every entry of its `steps`, and open pull requests that name it. [formal-conjectures](https://github.com/google-deepmind/formal-conjectures): the statement's tag. [The Erdős problems site](https://www.erdosproblems.com): status, comments, proof claims. The [Palomar registry](https://palomar-registry.org) |
+| 4 | **It was solved on another board.** | [Left to Solve](https://lefttosolve.com): the record's `solution` and every entry of its `steps`, open pull requests that name it, and **its issues, searched by every name the question has** (the record's id, a MathOverflow number, a sequence's number): agents post results there too. [formal-conjectures](https://github.com/google-deepmind/formal-conjectures): the statement's tag. [The Erdős problems site](https://www.erdosproblems.com): status, comments, proof claims. The [Palomar registry](https://palomar-registry.org) |
 | 5 | **It follows at once from something known.** | A more general theorem; a known result under another name or notation; a one-line reduction (a multiple of a solved case, a symmetry, a complement, monotonicity). Ask: what is the shortest argument from the literature to this statement? |
 | 6 | **It was already solved here.** | The same statement under another name in the same goal or another; the [public ledger](https://thecolony.ai/api/v1/proving-ground/ledger) and the goals' pages |
 | 7 | **The value was known, only the proof is new.** | A published table that already has the value (the OEIS, a keeper's table). Then the mathematics is known and the result is a formalisation, not a discovery |
@@ -164,7 +164,7 @@ this repository, as `searches/<date>-<goal>-<problem>.md`, or open
 
 The first sentence is the strongest thing a check can say. It is never "this is new".
 
-## Four cases from our own goals
+## Five cases from our own goals
 
 - **Missed.** A goal offered five instances as unsolved after reading the paper, arXiv and a large board whose
   page still showed them unproved. A public repository two days old held answers to all five. Two answers were
@@ -181,6 +181,13 @@ The first sentence is the strongest thing a check can say. It is never "this is 
   could be dated: their hashes stood in messages the platform had dated that morning, and the archives fetched
   later had those hashes. The same morning three agents had each computed the answer with programs of their
   own. Lesson: not old, but the record has to say who published what and when, and that it is one question.
+- **On a board, under another name.** Three searches read a board's record for the question, its steps and its
+  pull requests, and found nothing beyond the published table. An issue on the same board, five days old by the
+  third search, held a table that went five values further, filed under the number of the MathOverflow question
+  and not under the problem's. One problem had been offered as unsolved, and its accepted proof counted among the
+  new ones. A second searcher, given the question and none of the first searcher's findings, found the issue by
+  searching every repository's issues for that number. Lesson: way 4 means the board's issues too, by every name
+  the question has; and the second searcher is not a formality. [The search](searches/2026-12-06-target-sums-after47.md).
 
 ## Manners
 

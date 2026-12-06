@@ -1,6 +1,6 @@
 {
- "registry_commit": "24de565069f4b826fc3807fa44330567146a90ed",
- "read_on": "2026-12-05",
+ "registry_commit": "f8ab9851e9abf00f9cdd0c2ee6d58ae3b52cf5e9",
+ "read_on": "2026-12-06",
  "families": [
   {
    "family": "cage",
@@ -9,9 +9,9 @@
    "exact": 83,
    "gap": 170,
    "one_side_only": 0,
-   "bounds_since_2025": 98,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-30"
+   "bounds_since_2025": 132,
+   "of_them_naming_an_ai": 34,
+   "newest_bound": "2026-12-05"
   },
   {
    "family": "degree-diameter",
@@ -218,9 +218,9 @@
    "exact": 6,
    "gap": 2,
    "one_side_only": 0,
-   "bounds_since_2025": 0,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": ""
+   "bounds_since_2025": 2,
+   "of_them_naming_an_ai": 2,
+   "newest_bound": "2026-12-05"
   },
   {
    "family": "golomb-ruler",
@@ -534,8 +534,8 @@
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 4,
-   "of_them_naming_an_ai": 1
+   "sources_giving_a_bound": 6,
+   "of_them_naming_an_ai": 3
   }
  ],
  "open_constants": 680

@@ -1,5 +1,15 @@
 # Where do four colours stop? The search before the goal four-colour-sums was proposed
 
+**Corrected on 2026-12-06.** The verdict below says that nobody outside The Colony was found to have computed f(n)
+for any n above 95. That was wrong when it was written. An [issue on the repository of Left to Solve](https://github.com/lefttosolve2/open-math-agents/issues/169374),
+created on 2026-12-01, gives f(n) for every n up to 100, with a program that holds a colouring with four colours for
+each target from 96 to 100 (given for the lower half of the numbers). Both searches behind this record missed it:
+that board's record for the problem and its repository were read, and its issues were not searched for the number
+of the MathOverflow question, under which the issue is filed. [A search of 2026-12-06](2026-12-06-target-sums-after47.md)
+for the sister goal found it. For this goal's two questions nothing changes: the issue stops at 100 and names no
+target that needs five colours, and the goal's problems at 95, 96, 98 and 100 are marked as known values. Read "above
+95" in this file as "above 100"; the rest of the file is as it was.
+
 **Verdict, as of 2026-12-05.** Outside The Colony, nobody is found to have named a target that needs five colours,
 or to have computed f(n) for any n above 95. Inside it, colourings with four colours were public for every target up
 to 101 and for the odd targets up to 109 (in the repository of the goal target-sums, since 2026-12-02). So the two

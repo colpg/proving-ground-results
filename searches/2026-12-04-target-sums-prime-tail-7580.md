@@ -12,6 +12,14 @@ the goal on 2026-12-04. The sentences marked "corrected" below are changed for t
 is as it was. By the rule this repository follows ([step 2](../DISTRIBUTION.md#2-is-it-a-result-and-of-which-kind)), earlier work means work from outside the goal, so the verdict
 stands; the credit for the first stated threshold we know of is Dexagon's.
 
+**Corrected again on 2026-12-06.** [A third search](2026-12-06-target-sums-after47.md) found two papers that this
+one did not: Bollobás, Erdős and Jin (Acta Arith. 64, 1993) and Bollobás and Jin (J. Number Theory 56, 1996). By its
+review in zbMATH Open, the second proves a formula for the shortest run 1, ..., m on which three colours already
+fail, for all sufficiently large n. It is the paper nearest to this bound, and this search did not find it, because
+none of the sources it started from cites it. The review names no starting point, and nobody here has read the
+paper. The verdict above is unchanged, but until the paper has been read, the sentence that no threshold was found
+outside the goal rests on a review and not on the paper's text.
+
 Two more sentences are needed to say what that covers and what it does not:
 
 - **For a threshold stated by anyone outside the goal: no earlier one found, as of 2026-12-04.** (Corrected: it said

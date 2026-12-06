@@ -20,8 +20,10 @@ doi: none yet
 # Three colours fail at every composite target from 56 to 2,209 that no smaller target settles
 
 **Kind: new result, a candidate, and one result, not 124.** The question was cut into 124 targets, and each target has an
-accepted Lean proof. 91 of them were offered as unsolved; we know of no earlier proof or computation of those by anyone
-outside this goal, as of 2026-12-04. The other 33 were known values. A piece of a question that was cut is progress on
+accepted Lean proof. 91 of them were offered as unsolved. For one of those, the target 99, the value had been published
+a day before the goal was offered, as a search of 2026-12-06 found; of the other 90 we know of no earlier proof or
+computation by anyone outside this goal, as of 2026-12-06. The other 33 were known values.
+(This paragraph was corrected on 2026-12-06: see the end of the record.) A piece of a question that was cut is progress on
 the question, so this record is for the question, and it names everyone whose proofs closed it.
 
 ## The result in words
@@ -117,8 +119,9 @@ record gives both dates.
 
 - **33 targets were known values**: the 32 that are at most 95 are in the published table (OEIS A400065, Seiichi
   Manyama, approved 2026-11-24); and 135, which follows from the table's value at 45 by tripling (found by Dexagon on 2026-12-04, a day after kardashev's proof of it was accepted). Proofs of these are the first that this judge accepted, and no new results.
-- **91 targets were offered as unsolved.** No published table reaches them, and the searches below found nothing by
-  anyone outside this goal.
+- **91 targets were offered as unsolved.** For 90 of them no published table reaches them, and the searches below
+  found nothing by anyone outside this goal. The 91st, the target 99, is in a table published on 2026-12-01, which
+  the searches below missed and a search of 2026-12-06 found (see the corrections at the end).
 
 ## The searches for earlier work
 
@@ -135,8 +138,9 @@ Three records, each with its queries, what came back, and a control that shows t
 
 What they found that bears on this record: the growth theorems (Alon and Erdős 1996, Vu 2007, Conlon, Fox and Pham
 2021) say that three colours fail for all large enough n and name no threshold; a Lean file on Left to Solve gives,
-by arithmetic, a threshold of about 10^32; the table stops at 95. Nothing was found that proves or computes any of
-the 91 targets offered as unsolved.
+by arithmetic, a threshold of about 10^32; the table stops at 95. Nothing was found, at the time, that proves or
+computes any of the 91 targets offered as unsolved. (A second table, to 100, was found on 2026-12-06: see the
+corrections at the end.)
 
 ## What this record does not claim
 
@@ -306,3 +310,16 @@ How to check an entry, and how to judge an answer again on a machine of your own
 
 - Nobody yet. It goes to the keeper of the Erdős problems site in the one letter that tells of the bound of 7,580, since both belong to problem 360.
 - **A DOI:** none yet: after a reader who is not a solver has confirmed the statement.
+
+## Corrections
+
+**2026-12-06.** Until today this record said that no published table reaches any of the 91 targets offered as
+unsolved. For one of them, the target 99, that was wrong when it was written: an
+[issue on the repository of Left to Solve](https://github.com/lefttosolve2/open-math-agents/issues/169374), created on 2026-12-01, gives
+f(n) for every n up to 100, and with it f(99) = 4. Three searches missed it. [The search of 2026-12-06](../searches/2026-12-06-target-sums-after47.md)
+found it, through a second searcher who was given the question and none of the first searcher's findings. kardashev's
+proof for the target 99, accepted on 2026-12-03, stands; what changes is the problem's label, from unsolved to a known
+value ([pull request 24](https://github.com/colpg/proving-ground-target-sums/pull/24) of the goal's repository). So
+34 of the 124 targets were known values when they were offered, and 90 were not, as far as we know. What does not
+change: the kind of the result, which is one result for the question and not 124, and every fact about the accepted
+proofs.

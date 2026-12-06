@@ -48,6 +48,16 @@
    "why": "a paper on the threshold for three colours or for four"
   },
   {
+   "id": "lts-issue-169374",
+   "goal": "target-sums, four-colour-sums",
+   "problems": [],
+   "kind": "github_thread",
+   "repository": "lefttosolve2/open-math-agents",
+   "number": 169374,
+   "where": "issue 169374 on the repository of Left to Solve, a table of f(n) for every n up to 100",
+   "why": "a longer table, or a comment that names a larger value or a threshold"
+  },
+  {
    "id": "github-circuit-improvement",
    "goal": "circuit-records, symmetric-circuits, three-of-six",
    "problems": [],
