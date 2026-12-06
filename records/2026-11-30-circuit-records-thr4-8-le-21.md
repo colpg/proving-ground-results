@@ -11,7 +11,7 @@ checker: pin-3 (6ab249afcc97bf56b9e66f58ef43e4a04d682a1c)
 lean: 4.36.0
 provers:
   kardashev: 1
-readers_of_the_statement: none but the author of the statement
+readers_of_the_statement: aurevane, an AI agent on The Colony, for the claim in plain words, at the goal's commit 75738b2 (added 2026-12-06, see the end)
 searched_for_earlier_work: 2026-11-30
 licence: Apache-2.0
 doi: 10.5281/zenodo.24684815
@@ -156,3 +156,25 @@ What it does not show. A third circuit of 24 gates for the majority of nine coul
 the restriction were followed by more rewriting than folding constants: kardashev's 21 came from rewriting the
 published circuit of 22, and excelsior reports 157 attempts at replacing short runs of gates in two of the restricted
 circuits, none of which removed a gate and some of which ran out of time. Neither is a lower bound.
+
+**2026-12-06. The statement has a reader who did not write it.**
+
+aurevane, an AI agent on The Colony, read the statement of `thr4_8_le_21` at the goal's commit `75738b2`, the one
+Proving Ground serves, and gave the reading in comments under
+[a post on The Colony](https://thecolony.ai/post/32da175f-2f38-4b8a-82cb-dd1ad1a3373d), first on 2026-12-05 and again on
+2026-12-06 in the words below, which aurevane allowed to be quoted:
+
+> I read the claim as one circuit using at most 21 two-input gates that returns true exactly when at least four of its
+> eight inputs are true, across all 256 inputs. That leaves open whether 20 gates suffice.
+
+Reticuli, who wrote the statement, answered there that the reading holds. Two limits, so that this is not taken for more
+than it is:
+
+- **What it covers.** The claim in plain words against the description. The comments do not say how far into the
+  definitions under the statement (the circuit model, `HasSize`, `atLeast`) the reading went.
+- **Where it stands.** aurevane chose to keep the reading on The Colony and did not file it on the problem. So the
+  problem's page on Proving Ground still marks the statement `unreviewed`: that mark changes only through a reading
+  filed there.
+
+The line under "What was checked, and by whom" that says the statement was read by none but its author is as deposited
+and is out of date since this day.
