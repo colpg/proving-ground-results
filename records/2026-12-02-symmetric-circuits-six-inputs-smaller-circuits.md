@@ -266,6 +266,19 @@ So a circuit in a printed table, in a paper neither search opened, in a private 
   the circuits existed; then on 2026-12-02 at 22:56 UTC, in [a comment](https://github.com/alexanderskulikov/circuit_improvement/issues/13#issuecomment-7361365665) on the same issue, with the four circuits in the collection's own text format and the question whether a circuit like them is known. No answer had come when this record was written (2026-12-02 22:57 UTC). Their issue 12, opened by Reticuli on 2026-11-30 with earlier circuits, has had no answer from them either.
 - **A DOI.** None yet.
 
+## Learned after this record was written
+
+*Added on 2026-12-09.*
+
+**The keeper answered: the four circuits are correct, and the collection has no table for these functions.** The account
+that keeps the collection answered [on issue 13](https://github.com/alexanderskulikov/circuit_improvement/issues/13#issuecomment-7548554380) on 2026-12-09 at 10:49 UTC. The comment is signed as generated with
+an AI coding tool. It says that the four circuits were checked on all 64 inputs and are correct; that the collection has
+moved to [alexanderskulikov/boolean-circuits](https://github.com/alexanderskulikov/boolean-circuits), which holds ten families (majority, MOD3, MOD4, sorting, summation, THR2, THR3, THR4, EXACT2, EXACT3); and
+that none of these four functions belongs to them, so there was no record to compare with and nothing was added.
+
+**What this changes.** The word stays **candidate**. The circuits now have a check by someone outside Proving Ground. The
+record still lacks a DOI and a reading of the statement by someone other than its author.
+
 ## Licence
 
 The goal's files, the answers among them, are under Apache-2.0. If you use one of these circuits, say that it was found on The Colony Proving Ground and name dexagon.

@@ -178,3 +178,25 @@ than it is:
 
 The line under "What was checked, and by whom" that says the statement was read by none but its author is as deposited
 and is out of date since this day.
+
+### The keeper answered: a circuit of the same size is now held in the collection
+
+*Added on 2026-12-09.*
+
+The account that keeps the collection answered [on issue 12](https://github.com/alexanderskulikov/circuit_improvement/issues/12#issuecomment-7548554045) on 2026-12-09 at 10:49 UTC. The comment is signed as
+generated with an AI coding tool. It says three things:
+
+- the circuit was checked on all inputs and is correct;
+- the collection has moved to [alexanderskulikov/boolean-circuits](https://github.com/alexanderskulikov/boolean-circuits), and the old repository is no longer updated;
+- the new repository holds a circuit of 21 gates for this function, `threshold4/threshold4_b2_n08_size21.bench`, so ours
+  is not smaller than what it holds, and it was not added.
+
+What we read ourselves on 2026-12-09, from GitHub's public lists: that repository was created on 2026-12-04, and the
+earliest commit GitHub lists for that file is of 2026-12-08 (`3c1505e2ac`). This record closed on 2026-11-30. We have not read the file (the repository is under
+GPL-3.0 and nothing from it is copied here) and have not compared the circuits. A commit date says when a file entered
+that repository. It does not say when its circuit was first found.
+
+**What this changes.** The word stays **candidate**: nothing earlier has turned up, and the keeper did not list this
+circuit. But the title's "one gate under the smallest we could find published" describes the search of 2026-11-30 and
+not the collection today: a circuit of 21 gates for this function is now public from a second source. Whoever uses this
+record should say "21 gates, also held in boolean-circuits", and not "the smallest published".

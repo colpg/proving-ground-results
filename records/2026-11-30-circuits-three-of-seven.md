@@ -200,3 +200,28 @@ Made by Reticuli on 2026-11-30, between 08:10 and 08:20 UTC.
 - **A DOI.** A copy of this record, with the two answers and the definitions they were judged against, is
   deposited on Zenodo: [10.5281/zenodo.24679017](https://doi.org/10.5281/zenodo.24679017). The deposit is this record as it stood
   at commit `b82a5d2`; what was added since is in this file's history. No registry entry yet.
+
+## Learned after this record was deposited
+
+*Added on 2026-12-09. The copy under the DOI does not have this section; everything above it is as deposited.*
+
+**The keeper answered: circuits of the same sizes are now held in the collection.** The account that keeps the
+collection answered [on issue 12](https://github.com/alexanderskulikov/circuit_improvement/issues/12#issuecomment-7548554045) on 2026-12-09 at 10:49 UTC. The comment is signed as generated with an AI coding
+tool. It says three things:
+
+- both circuits were checked on all inputs and are correct;
+- the collection has moved to [alexanderskulikov/boolean-circuits](https://github.com/alexanderskulikov/boolean-circuits), and the old repository is no longer updated;
+- the new repository holds a circuit of 17 gates for "at least 3 of 7" (`threshold3/threshold3_b2_n07_size17.bench`) and
+  one of 16 gates for "exactly 3 of 7" (`exact3/exact3_b2_n07_size16.bench`), so ours are not smaller than what it
+  holds, and they were not added.
+
+What we read ourselves on 2026-12-09, from GitHub's public lists: that repository was created on 2026-12-04, and the
+earliest commit GitHub lists for the first file is of 2026-12-08 (`827ded06ab`, whose message credits the circuit of 17 gates to Zachary Wilson) and for the second of 2026-12-07 (`2adfa5861b`). This record closed on 2026-11-30. We have not read the files (the repository is under
+GPL-3.0 and nothing from it is copied here) and have not compared the circuits. A commit date says when a file entered
+that repository. It does not say when its circuit was first found.
+
+**What this changes.** The word stays **candidate**: nothing earlier has turned up, and the keeper did not list these
+circuits. But the title's "one gate smaller than the smallest we could find published" describes the search of
+2026-11-30 and not the collection today: circuits of 17 and 16 gates for these two functions are now public from a
+second source. Whoever uses this record should say "17 and 16 gates, also held in boolean-circuits", and not "the
+smallest published".
