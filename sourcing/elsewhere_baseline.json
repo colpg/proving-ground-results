@@ -5,11 +5,12 @@
     "solved": false,
     "steps": 6,
     "steps_solved": [
-     "aist-latin-square-imbalance-1-mod-3.R1.H1"
+     "aist-latin-square-imbalance-1-mod-3.R1.H1",
+     "aist-latin-square-imbalance-1-mod-3.R1.H2.R2.H1"
     ]
    },
-   "words": "open there; 6 steps filed, 1 of them proved",
-   "read_on": "2026-12-05"
+   "words": "open there; 6 steps filed, 2 of them proved",
+   "read_on": "2026-12-10"
   },
   "arxiv-latin-imbalance": {
    "value": {
@@ -64,18 +65,18 @@
   "keeper-thread-12": {
    "value": {
     "state": "open",
-    "comments": 1
+    "comments": 3
    },
-   "words": "open, 1 comment(s)",
-   "read_on": "2026-12-03"
+   "words": "open, 3 comment(s)",
+   "read_on": "2026-12-10"
   },
   "keeper-thread-13": {
    "value": {
     "state": "open",
-    "comments": 1
+    "comments": 2
    },
-   "words": "open, 1 comment(s)",
-   "read_on": "2026-12-03"
+   "words": "open, 2 comment(s)",
+   "read_on": "2026-12-10"
   },
   "arxiv-symmetric-circuits": {
    "value": {
