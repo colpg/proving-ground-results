@@ -62,6 +62,13 @@
    "words": "newest commit 451e420 of 2026-03-31",
    "read_on": "2026-12-03"
   },
+  "github-boolean-circuits": {
+   "value": {
+    "sha": "289db47ee88860414e45dab52ff53310a409ba84"
+   },
+   "words": "newest commit 289db47 of 2026-12-09",
+   "read_on": "2026-12-10"
+  },
   "keeper-thread-12": {
    "value": {
     "state": "open",

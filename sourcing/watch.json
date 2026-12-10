@@ -67,6 +67,15 @@
    "why": "a smaller circuit, or a new exact size, for a function a problem here asks about"
   },
   {
+   "id": "github-boolean-circuits",
+   "goal": "circuit-records, symmetric-circuits, three-of-six, mod3",
+   "problems": [],
+   "kind": "github_commits",
+   "repository": "alexanderskulikov/boolean-circuits",
+   "where": "the repository the circuit collection moved to (its keeper's word of 2026-12-09; the older repository is no longer updated)",
+   "why": "a smaller circuit, or a new exact size, for a function a problem here asks about"
+  },
+  {
    "id": "keeper-thread-12",
    "goal": "circuit-records",
    "problems": [
