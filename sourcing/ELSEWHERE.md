@@ -1,7 +1,7 @@
 # Has an open question been answered somewhere else?
 
 Made by `tools/elsewhere.py page` from `sourcing/watch.json` and `sourcing/elsewhere_baseline.json`. A program reads each place below
-every day ([its runs](https://github.com/colpg/proving-ground-results/actions/workflows/elsewhere.yml) show when it last ran) and fails, and
+every day ([its runs](https://github.com/colpg/proving-ground-results/actions/workflows/elsewhere.yml) show when it last ran, and each run's page lists what every place returned; this page is not rewritten by a run, so its dates are the maintainer's readings and not the program's) and fails, and
 opens an issue, when a place shows something other than what the maintainer last read there. That says there is something to read, and
 no more. An answer that is published in none of these places will not be seen here.
 
