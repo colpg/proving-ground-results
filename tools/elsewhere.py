@@ -54,6 +54,14 @@ def read(w):
     if k == "github_commits":
         d = json.loads(fetch("https://api.github.com/repos/%s/commits?per_page=1%s" % (w["repository"], ("&path=" + urllib.parse.quote(w["path"])) if w.get("path") else ""), w["id"]))
         return {"sha": d[0]["sha"]}, "newest commit %s of %s" % (d[0]["sha"][:7], d[0]["commit"]["committer"]["date"][:10])
+    if k == "github_circuits":
+        # A collection of circuits whose file names carry the function, the basis, the number of inputs and the size. Its newest commit
+        # moves daily; what matters here is a SIZE for few inputs, so the value is the list of those names and nothing else.
+        d = json.loads(fetch("https://api.github.com/repos/%s/git/trees/HEAD?recursive=1" % w["repository"], w["id"]))
+        assert not d.get("truncated"), "the list of files came back cut short"
+        names = sorted(x["path"] for x in d["tree"] if x["type"] == "blob" and (lambda m: m and int(m.group(1)) <= w["max_inputs"])(re.search(r"_n0*(\d+)_size\d+\.bench$", x["path"])))
+        assert names, "no circuit file was found"
+        return {"circuits": names}, "%d circuits for at most %d inputs, their names %s" % (len(names), w["max_inputs"], hashlib.sha256("\n".join(names).encode()).hexdigest()[:12])
     if k == "github_search":
         # Repositories that GitHub's search finds for a few words. A new name in the list is a repository to read:
         # on 2026-12-03 one such repository held, two days old, the answers to five questions offered as open.
