@@ -106,7 +106,8 @@ On the goal's page and in each problem's manifest:
 - Who else is working on it.
 
 A candidate for this repository's list goes into [`candidates.json`](candidates.json) with the same fields; a
-program refuses one whose status checks are older than 14 days.
+program refuses one whose status checks are older than 14 days, unless we have parked it or decided it
+is not for us.
 
 ## 6. Before it is published: a second reader
 

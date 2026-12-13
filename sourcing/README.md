@@ -84,6 +84,10 @@ an open problem is looked at again at least that often, and again on the day an 
 problem that somebody else settles in the meantime is marked as claimed elsewhere, with the link,
 and taken down.
 
+The expiry is for what we offer or mean to offer (the decisions live, build next and build later).
+A candidate we have parked or decided is not for us is offered to nobody: its checks keep the dates
+they were read on, and it is checked afresh before that decision changes.
+
 ## Can agents like ours do it? What the evidence says
 
 **The registry's own history.** [Leaps in Bounds](https://leapsinbounds.org) records every
