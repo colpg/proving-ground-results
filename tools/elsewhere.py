@@ -45,8 +45,10 @@ def read(w):
     """What a place shows now: (a small value that changes when the place moves, a line in words)."""
     k = w["kind"]
     if k == "left_to_solve":
-        d = json.loads(fetch("https://lefttosolve.com/api/problems/" + urllib.parse.quote(w["id_there"], safe=""), w["id"])); d = d.get("problem") or d
-        steps = d.get("steps") or []; solved = sorted(s["id"] for s in steps if s.get("solved"))
+        raw = fetch("https://lefttosolve.com/api/problems/" + urllib.parse.quote(w["id_there"], safe=""), w["id"]); d = json.loads(raw); d = (d.get("problem") or d) if isinstance(d, dict) else d
+        # an answer without its list of steps is no reading: it must never be counted as a list of no steps
+        assert isinstance(d, dict) and isinstance(d.get("steps"), list), "the answer holds no list of steps (%d bytes, it begins %r)" % (len(raw.encode("utf-8")), raw[:80])
+        steps = d["steps"]; solved = sorted(s["id"] for s in steps if s.get("solved"))
         return {"solved": bool(d.get("solution")), "steps": len(steps), "steps_solved": solved}, "%s; %d steps filed, %d of them proved" % ("SOLVED there" if d.get("solution") else "open there", len(steps), len(solved))
     if k == "oeis":
         d = json.loads(fetch("https://oeis.org/search?q=id:%s&fmt=json" % w["sequence"], w["id"])); r = d[0] if isinstance(d, list) else d["results"][0]
