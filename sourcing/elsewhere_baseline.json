@@ -3,14 +3,14 @@
   "lts-latin-imbalance": {
    "value": {
     "solved": false,
-    "steps": 6,
+    "steps": 8,
     "steps_solved": [
      "aist-latin-square-imbalance-1-mod-3.R1.H1",
      "aist-latin-square-imbalance-1-mod-3.R1.H2.R2.H1"
     ]
    },
-   "words": "open there; 6 steps filed, 2 of them proved",
-   "read_on": "2026-12-10"
+   "words": "open there; 8 steps filed, 2 of them proved",
+   "read_on": "2026-12-14"
   },
   "arxiv-latin-imbalance": {
    "value": {
@@ -366,6 +366,7 @@
      "Emersonmafra/f",
      "Gabriel1231n2j3n/hacks-para-krunker",
      "SOYJUN/FTP-implement-based-on-UDP",
+     "Wtrwx/sorting-network-14",
      "arcuiedshiki/sorting-network-14-prefix-optimality",
      "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020",
      "dakotale-zz/Text-Chat-Application",
@@ -375,8 +376,8 @@
      "vohidjon123/google"
     ]
    },
-   "words": "10 repositories: Emersonmafra/f, Gabriel1231n2j3n/hacks-para-krunker, SOYJUN/FTP-implement-based-on-UDP, arcuiedshiki/sorting-network-14-prefix-optimality, chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020, dakotale-zz",
-   "read_on": "2026-12-03"
+   "words": "11 repositories: Emersonmafra/f, Gabriel1231n2j3n/hacks-para-krunker, SOYJUN/FTP-implement-based-on-UDP, Wtrwx/sorting-network-14, arcuiedshiki/sorting-network-14-prefix-optimality, chrisneagu/FTC-Skystone-Dark-Angels",
+   "read_on": "2026-12-14"
   }
  }
 }
