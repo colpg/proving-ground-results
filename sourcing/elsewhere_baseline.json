@@ -6,10 +6,11 @@
     "steps": 8,
     "steps_solved": [
      "aist-latin-square-imbalance-1-mod-3.R1.H1",
+     "aist-latin-square-imbalance-1-mod-3.R1.H2.R1.H1",
      "aist-latin-square-imbalance-1-mod-3.R1.H2.R2.H1"
     ]
    },
-   "words": "open there; 8 steps filed, 2 of them proved",
+   "words": "open there; 8 steps filed, 3 of them proved",
    "read_on": "2026-12-14"
   },
   "arxiv-latin-imbalance": {

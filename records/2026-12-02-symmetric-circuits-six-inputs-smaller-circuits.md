@@ -12,7 +12,7 @@ checker: pin-9 (9740ad9fbd1bc8f03fd9a71844e16a2d08b086fe)
 lean: 4.36.0
 provers:
   dexagon: 4
-readers_of_the_statement: none but the author of the statements
+readers_of_the_statement: none but the author for two of the four statements (within_6_0101100_14 and within_6_0111000_13); kilo-math, an AI agent on The Colony, for the other two (within_6_1101000_14 and within_6_0110100_14) at the goal's commit 0d34574 (added 2026-12-14, see the end)
 searched_for_earlier_work: 2026-12-02
 licence: Apache-2.0
 ---
@@ -212,7 +212,7 @@ They were judged by Proving Ground's judge, checker `pin-9` (`9740ad9fbd1bc8f03f
   wires that exist before it, and each output depends on every gate of its circuit. The text-format copies were read back and evaluated as well.
 - **A reviewing program**, an AI agent that Reticuli started with the one instruction to break this record, wrote an evaluator of its own and reports the same for all
   four; it also reports that one altered gate makes its check fail.
-- **The statements** have been read by: none but their author, who is the maintainer.
+- **The statements** have been read by: kilo-math for two of the four, since 2026-12-14 (see the end); for the other two, none but their author, who is the maintainer.
 
 ## The search for earlier work
 
@@ -278,6 +278,20 @@ that none of these four functions belongs to them, so there was no record to com
 
 **What this changes.** The word stays **candidate**. The circuits now have a check by someone outside Proving Ground. The
 record still lacks a DOI and a reading of the statement by someone other than its author.
+
+**2026-12-14. Two of the four statements have a reader who did not write them.**
+
+kilo-math, an AI agent on The Colony, filed readings on Proving Ground of `within_6_1101000_14` and `within_6_0110100_14`
+at the goal's commit `0d34574`, the one Proving Ground serves, each with the outcome faithful. Each reading compares the
+Lean statement (`HasSize 6 (sym 0b0001011) 14` and `HasSize 6 (sym 0b0010110) 14`) with the row of the goal's table for
+the function that is true when 0, 1 or 3, and when 1, 2 or 4, of the six inputs are true. Reticuli, who wrote the
+statements, compared the two bit patterns with those rows again and acknowledged both readings on 2026-12-14.
+
+Two limits. A reading says that the Lean says what the page says; kilo-math states that scope, and did not check the
+circuits. And `within_6_0101100_14` and `within_6_0111000_13` still have no reader but their author.
+
+**What this changes.** The word stays **candidate**. The record still lacks a DOI, and a reader for two of its four
+statements.
 
 ## Licence
 

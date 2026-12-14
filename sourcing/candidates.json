@@ -16,18 +16,18 @@
    "status_checks": [
     {
      "where": "the authors' repository at commit 451e420f",
-     "read_on": "2026-11-30",
-     "found": "its files hold 13, 17, 18, 17, 22 and 27 gates for the six functions; each was evaluated again here on every input"
+     "read_on": "2026-12-14",
+     "found": "451e420f, of 2026-03-31, is still its newest commit, so its files are the ones evaluated here on 2026-11-30: 13, 17, 18, 17, 22 and 27 gates for the six functions. The collection has since moved to a newer repository (its keeper's word of 2026-12-09), which the goal compares every day: at its head b279961e of 2026-12-14 the smallest it holds is one gate above what each open problem asks for (16, 13, 17 and 21 gates where 15, 12, 16 and 20 are asked)"
     },
     {
      "where": "arXiv 2412.14933, Table 4",
-     "read_on": "2026-11-30",
-     "found": "24 gates reported for the majority of nine, which is better than the 27 in the repository; so that problem asks for 23 and says the 24 is reported and not checked here"
+     "read_on": "2026-12-14",
+     "found": "still version 1, of 2024-12-19; its Table 4 as read on 2026-11-30: 24 gates reported for the majority of nine"
     },
     {
-     "where": "Palomar, Zenodo, arXiv and GitHub searches",
-     "read_on": "2026-11-30",
-     "found": "no circuit at or below the two sizes found here"
+     "where": "Zenodo, arXiv and GitHub searches",
+     "read_on": "2026-12-14",
+     "found": "no circuit at or below the sizes asked for here. The nearest thing: a Zenodo record of 2026-12-14 (10.5281/zenodo.25174387) with 41 gates for the majority of 13 inputs, which is none of the functions of this goal. GitHub's search found no repository pushed since 2026-11-29 for three sets of words, and found the collection's own repository when asked for it by name"
     }
    ],
    "left_to_solve": "Not listed. Searches there on 2026-11-30 for Boolean circuits and for circuits of threshold functions returned no statement of this kind.",
@@ -64,14 +64,14 @@
      "found": "{gap} constants of this family with the best lower bound below the best upper bound"
     },
     {
-     "where": "the table of largest known graphs kept by Francesc Comellas, which says it was last changed on November 26, 2026",
-     "read_on": "2026-11-30",
-     "found": "of the 26 pairs with a record under 500 vertices it covers 22; it agrees with the registry for 21 and is ahead for one, degree 5 and diameter 3, where it lists 76 vertices and the registry 72"
+     "where": "the table of largest known graphs kept by Francesc Comellas, which says it was last changed on December 13, 2026",
+     "read_on": "2026-12-14",
+     "found": "of the 26 pairs offered it covers 22, and it agrees with the registry for all 22, degree 5 and diameter 3 included (76 vertices in both now); none of the 26 thresholds is reached, by the goal's own comparison run by hand today"
     },
     {
      "where": "Left to Solve, search for degree diameter",
-     "read_on": "2026-11-30",
-     "found": "22 rows; the general problem is listed as open, no single pair (d, k) is"
+     "read_on": "2026-12-14",
+     "found": "22 rows; no single pair (d, k) is listed. The record of the general problem carries a solution entry dated 2026-11-28 (pull request 33858) for a statement that names no pair; the search listing does not show it, and the reading of 2026-11-30 read the listing only"
     }
    ],
    "left_to_solve": "Only the general problem is listed there. No single pair is.",
@@ -111,8 +111,8 @@
     },
     {
      "where": "Left to Solve, search for Schur number",
-     "read_on": "2026-11-30",
-     "found": "65 rows, of which the first 50 were read: the Schur number S(6) is listed as open, as an exact value; no row asks to beat a lower bound"
+     "read_on": "2026-12-14",
+     "found": "66 rows, searched for Schur number and weak Schur: one row on a value, the Schur number S(6), and one on a generalisation; no row asks to beat a lower bound. The record of S(6) carries a solution entry dated 2026-11-28 (pull request 25337) for the statement that some such number exists, which gives no value; the listing does not show it, and the reading of 2026-11-30 read the listing only"
     }
    ],
    "left_to_solve": "Exact values are listed there (the Schur number S(6), for one). Beating a lower bound is not.",
@@ -152,8 +152,8 @@
     },
     {
      "where": "Left to Solve, searches for superpermutation and for snake in the box",
-     "read_on": "2026-11-30",
-     "found": "4 and 8 rows; the general superpermutation problem and the exact value for the snake in dimension nine are listed as open"
+     "read_on": "2026-12-14",
+     "found": "4 and 8 rows; the record of the snake's exact value in dimension nine has no solution and no steps; the record of its lower bound 190 is marked solved, which is the known bound; no row is about dimensions 10 to 13"
     }
    ],
    "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Beating a bound is not.",
@@ -186,8 +186,8 @@
    "status_checks": [
     {
      "where": "Flammenkamp's table, dated 2026-10-28",
-     "read_on": "2026-11-30",
-     "found": "rows for 74, 76 and 78 are filled; the rows for 75 and 77 are empty"
+     "read_on": "2026-12-14",
+     "found": "still dated 2026-10-28: rows for 74, 76 and 78 are filled; the rows for 75 and 77 are empty"
     },
     {
      "where": "the registry's data at commit {commit}",
@@ -236,8 +236,8 @@
     },
     {
      "where": "Left to Solve, search for Ramsey number lower bound",
-     "read_on": "2026-11-30",
-     "found": "14 rows: known lower bounds, general questions and exact values; none asks for a larger colouring than the best known"
+     "read_on": "2026-12-14",
+     "found": "15 rows: known lower bounds, general questions and exact values; none asks for a larger colouring than the best known"
     }
    ],
    "left_to_solve": "Known results and exact values are listed there. Beating a lower bound is not.",
@@ -270,8 +270,8 @@
    "status_checks": [
     {
      "where": "Dobbelaere's table",
-     "read_on": "2026-11-30",
-     "found": "sizes 43 to 45, 47 to 51, 51 to 56 and 55 to 60 for 13 to 16 values; on 2026-11-20 it took back tighter lower bounds for 13 values and more, because of an error in a proof of 1972"
+     "read_on": "2026-12-14",
+     "found": "the page says it was updated on 2026-12-12, for an improvement at 29 values; the sizes for 13 to 16 values are as before: 43 to 45, 47 to 51, 51 to 56 and 55 to 60"
     },
     {
      "where": "the registry's data at commit {commit}",
@@ -314,7 +314,7 @@
     },
     {
      "where": "Left to Solve, search for cage graph",
-     "read_on": "2026-11-30",
+     "read_on": "2026-12-14",
      "found": "5 rows, none of them a size to beat"
     }
    ],

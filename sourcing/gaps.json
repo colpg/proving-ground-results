@@ -1,6 +1,6 @@
 {
- "registry_commit": "f8ab9851e9abf00f9cdd0c2ee6d58ae3b52cf5e9",
- "read_on": "2026-12-06",
+ "registry_commit": "ca50e0805a58db3c587b2341baa3305013004ddb",
+ "read_on": "2026-12-14",
  "families": [
   {
    "family": "cage",
@@ -20,9 +20,9 @@
    "exact": 7,
    "gap": 155,
    "one_side_only": 0,
-   "bounds_since_2025": 392,
-   "of_them_naming_an_ai": 2,
-   "newest_bound": "2026-12-01"
+   "bounds_since_2025": 417,
+   "of_them_naming_an_ai": 3,
+   "newest_bound": "2026-12-06"
   },
   {
    "family": "rectilinear-crossing",
@@ -47,15 +47,26 @@
    "newest_bound": "2026-11-11"
   },
   {
+   "family": "admissible-tuple",
+   "constants": 404,
+   "integer_valued": 404,
+   "exact": 341,
+   "gap": 63,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
    "family": "binary-code",
    "constants": 98,
    "integer_valued": 98,
    "exact": 58,
    "gap": 40,
    "one_side_only": 0,
-   "bounds_since_2025": 13,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-10-21"
+   "bounds_since_2025": 15,
+   "of_them_naming_an_ai": 1,
+   "newest_bound": "2026-12-06"
   },
   {
    "family": "ternary-covering-code",
@@ -64,9 +75,20 @@
    "exact": 12,
    "gap": 40,
    "one_side_only": 0,
-   "bounds_since_2025": 22,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2025-04-02"
+   "bounds_since_2025": 25,
+   "of_them_naming_an_ai": 3,
+   "newest_bound": "2026-12-05"
+  },
+  {
+   "family": "matmul-rank",
+   "constants": 35,
+   "integer_valued": 35,
+   "exact": 10,
+   "gap": 25,
+   "one_side_only": 0,
+   "bounds_since_2025": 34,
+   "of_them_naming_an_ai": 27,
+   "newest_bound": "2026-12-10"
   },
   {
    "family": "sorting-network-size",
@@ -113,6 +135,17 @@
    "newest_bound": "2025-11-06"
   },
   {
+   "family": "zarankiewicz",
+   "constants": 84,
+   "integer_valued": 84,
+   "exact": 71,
+   "gap": 0,
+   "one_side_only": 13,
+   "bounds_since_2025": 26,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-12-02"
+  },
+  {
    "family": "chromatic-number-space",
    "constants": 11,
    "integer_valued": 11,
@@ -157,6 +190,17 @@
    "newest_bound": "2026-11-30"
   },
   {
+   "family": "binary-nonoverlapping-code",
+   "constants": 33,
+   "integer_valued": 33,
+   "exact": 27,
+   "gap": 6,
+   "one_side_only": 0,
+   "bounds_since_2025": 0,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": ""
+  },
+  {
    "family": "multicolor-ramsey-triangle",
    "constants": 7,
    "integer_valued": 7,
@@ -174,9 +218,9 @@
    "exact": 7,
    "gap": 5,
    "one_side_only": 0,
-   "bounds_since_2025": 21,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-04"
+   "bounds_since_2025": 26,
+   "of_them_naming_an_ai": 5,
+   "newest_bound": "2026-12-07"
   },
   {
    "family": "snake-in-the-box",
@@ -185,9 +229,9 @@
    "exact": 8,
    "gap": 5,
    "one_side_only": 0,
-   "bounds_since_2025": 38,
-   "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-14"
+   "bounds_since_2025": 43,
+   "of_them_naming_an_ai": 5,
+   "newest_bound": "2026-12-07"
   },
   {
    "family": "affine-line-arrangements-general-position",
@@ -301,7 +345,7 @@
   },
   {
    "family": "circle-in-equilateral",
-   "constants": 15,
+   "constants": 27,
    "integer_valued": 0,
    "exact": 0,
    "gap": 0,
@@ -399,6 +443,17 @@
    "newest_bound": "2026-11-28"
   },
   {
+   "family": "minimum-overlap",
+   "constants": 1,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 23,
+   "of_them_naming_an_ai": 13,
+   "newest_bound": "2026-12-10"
+  },
+  {
    "family": "moser-worm",
    "constants": 1,
    "integer_valued": 0,
@@ -419,6 +474,17 @@
    "bounds_since_2025": 0,
    "of_them_naming_an_ai": 0,
    "newest_bound": ""
+  },
+  {
+   "family": "sphere-packing",
+   "constants": 24,
+   "integer_valued": 1,
+   "exact": 1,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 40,
+   "of_them_naming_an_ai": 11,
+   "newest_bound": "2026-12-13"
   },
   {
    "family": "spherical-covering",
@@ -471,30 +537,30 @@
    "exact": 7,
    "gap": 0,
    "one_side_only": 0,
-   "bounds_since_2025": 22,
+   "bounds_since_2025": 24,
    "of_them_naming_an_ai": 1,
-   "newest_bound": "2026-11-25"
+   "newest_bound": "2026-12-06"
   }
  ],
  "months": [
   {
    "month": "2026-01",
-   "sources_giving_a_bound": 5,
+   "sources_giving_a_bound": 6,
    "of_them_naming_an_ai": 0
   },
   {
    "month": "2026-02",
+   "sources_giving_a_bound": 7,
+   "of_them_naming_an_ai": 2
+  },
+  {
+   "month": "2026-03",
    "sources_giving_a_bound": 6,
    "of_them_naming_an_ai": 1
   },
   {
-   "month": "2026-03",
-   "sources_giving_a_bound": 5,
-   "of_them_naming_an_ai": 1
-  },
-  {
    "month": "2026-04",
-   "sources_giving_a_bound": 1,
+   "sources_giving_a_bound": 2,
    "of_them_naming_an_ai": 0
   },
   {
@@ -504,39 +570,39 @@
   },
   {
    "month": "2026-06",
-   "sources_giving_a_bound": 17,
-   "of_them_naming_an_ai": 1
+   "sources_giving_a_bound": 19,
+   "of_them_naming_an_ai": 3
   },
   {
    "month": "2026-07",
-   "sources_giving_a_bound": 24,
-   "of_them_naming_an_ai": 2
+   "sources_giving_a_bound": 29,
+   "of_them_naming_an_ai": 6
   },
   {
    "month": "2026-08",
-   "sources_giving_a_bound": 38,
-   "of_them_naming_an_ai": 4
+   "sources_giving_a_bound": 41,
+   "of_them_naming_an_ai": 7
   },
   {
    "month": "2026-09",
-   "sources_giving_a_bound": 57,
-   "of_them_naming_an_ai": 9
+   "sources_giving_a_bound": 61,
+   "of_them_naming_an_ai": 12
   },
   {
    "month": "2026-10",
-   "sources_giving_a_bound": 89,
-   "of_them_naming_an_ai": 13
+   "sources_giving_a_bound": 93,
+   "of_them_naming_an_ai": 15
   },
   {
    "month": "2026-11",
-   "sources_giving_a_bound": 66,
-   "of_them_naming_an_ai": 9
+   "sources_giving_a_bound": 75,
+   "of_them_naming_an_ai": 10
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 6,
-   "of_them_naming_an_ai": 3
+   "sources_giving_a_bound": 25,
+   "of_them_naming_an_ai": 8
   }
  ],
- "open_constants": 680
+ "open_constants": 787
 }
