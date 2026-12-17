@@ -446,18 +446,18 @@
    "status_checks": [
     {
      "where": "the authors' repository, every small circuit file evaluated",
-     "read_on": "2026-12-02",
-     "found": "no circuit and no size for any of the 14 functions; its circuit for at least 3 of 6 has 13 gates, as in our table"
+     "read_on": "2026-12-17",
+     "found": "no commit on any branch since 31 March 2026, so the repository is as it was read on 2026-12-02: no circuit and no size for any of the 14 functions; its circuit for at least 3 of 6 has 13 gates, as in our table"
     },
     {
      "where": "the public drafts of Knuth's Sections 7.1.2 and 7.2.2.2 and the errata",
-     "read_on": "2026-12-02",
-     "found": "six-input sizes only for exactly 3 of 6, counting modulo 4 and modulo 3; a five-input size of 11 that raises 4 of our lower bounds to 13, which the goal counts and we have not proved"
+     "read_on": "2026-12-17",
+     "found": "the files and the two errata lists carry modification dates before 2026-12-02 (the dates were read, not the texts again), so the reading of 2026-12-02 stands: six-input sizes only for exactly 3 of 6, counting modulo 4 and modulo 3; a five-input size of 11 that raises 4 of our lower bounds to 13, which the goal counts and we have not proved"
     },
     {
      "where": "arXiv, Zenodo, the OEIS, GitHub repositories and the web, by keyword",
-     "read_on": "2026-12-02",
-     "found": "no exact size and no circuit for any of the 14 functions"
+     "read_on": "2026-12-17",
+     "found": "no exact size and no circuit for any of the 14 functions among items dated from 2026-11-25 on (arXiv, OpenAlex, Zenodo and GitHub's repository search; Semantic Scholar refused the query and was not read; the OEIS was not searched again). One new record, Zenodo 10.5281/zenodo.24916368 of 2026-12-07, replicates the known lower bound for counting modulo 3 on six inputs, which is not one of the 14"
     }
    ],
    "left_to_solve": "Not listed. A survey there on 2026-12-02 found no statement about the size of circuits.",
@@ -487,18 +487,18 @@
    "status_checks": [
     {
      "where": "OEIS A400065",
-     "read_on": "2026-12-02",
-     "found": "95 terms, equal to our own runs at every n from 2 to 95; no statement about a last target for three colours"
+     "read_on": "2026-12-17",
+     "found": "95 terms, the entry unchanged since 2026-11-24 (revision 9); three colours at 12 to 41, 43 and 47 and four from 48 to 95, as in our runs; no statement about a last target for three colours"
     },
     {
      "where": "the site of Erdős's problems, problem 360",
-     "read_on": "2026-12-02",
-     "found": "marked solved for the order of growth; no remark on small values or on a threshold"
+     "read_on": "2026-12-17",
+     "found": "states the order of growth (Conlon, Fox and Pham); no comment and no proof claim on the page; no remark on small values or on a threshold"
     },
     {
      "where": "arXiv, OpenAlex, Semantic Scholar, MathOverflow and Mathematics Stack Exchange, by keyword and by what cites the main papers",
-     "read_on": "2026-12-02",
-     "found": "no statement, conjecture or proof of the threshold; the published lower bounds reach four colours only for very large n"
+     "read_on": "2026-12-17",
+     "found": "no statement, conjecture or proof of the threshold among items dated from 2026-11-25 on (arXiv, OpenAlex, MathOverflow and Mathematics Stack Exchange by keyword; Semantic Scholar refused the query and was not read; what cites the main papers was not walked again). One new record, Zenodo 10.5281/zenodo.24765163 of 2026-12-03, is the last piece of Left to Solve's formal proof of the order of growth and says nothing about three colours"
     },
     {
      "where": "a third search, by the maintainer and by a second, independent searcher: the places of the earlier searches, and GitHub's issues, zbMATH Open and the citation indexes for two papers of Bollobás, Erdős and Jin",

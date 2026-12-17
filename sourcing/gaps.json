@@ -1,6 +1,6 @@
 {
- "registry_commit": "ca50e0805a58db3c587b2341baa3305013004ddb",
- "read_on": "2026-12-14",
+ "registry_commit": "81afe332cc105e059d2e55ff0b5b4f0f1a8c9fe7",
+ "read_on": "2026-12-17",
  "families": [
   {
    "family": "cage",
@@ -69,7 +69,7 @@
    "newest_bound": "2026-12-06"
   },
   {
-   "family": "ternary-covering-code",
+   "family": "covering-code",
    "constants": 52,
    "integer_valued": 52,
    "exact": 12,
@@ -119,9 +119,9 @@
    "exact": 48,
    "gap": 3,
    "one_side_only": 14,
-   "bounds_since_2025": 6,
+   "bounds_since_2025": 7,
    "of_them_naming_an_ai": 0,
-   "newest_bound": "2026-11-26"
+   "newest_bound": "2026-12-09"
   },
   {
    "family": "sorting-network-depth",
@@ -185,9 +185,9 @@
    "exact": 4,
    "gap": 9,
    "one_side_only": 0,
-   "bounds_since_2025": 22,
+   "bounds_since_2025": 32,
    "of_them_naming_an_ai": 17,
-   "newest_bound": "2026-11-30"
+   "newest_bound": "2026-12-14"
   },
   {
    "family": "binary-nonoverlapping-code",
@@ -388,6 +388,17 @@
    "newest_bound": "2026-10-14"
   },
   {
+   "family": "hadamard-maxdet",
+   "constants": 90,
+   "integer_valued": 2,
+   "exact": 2,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 7,
+   "of_them_naming_an_ai": 0,
+   "newest_bound": "2026-10-01"
+  },
+  {
    "family": "heilbronn-square",
    "constants": 34,
    "integer_valued": 0,
@@ -474,6 +485,17 @@
    "bounds_since_2025": 0,
    "of_them_naming_an_ai": 0,
    "newest_bound": ""
+  },
+  {
+   "family": "ramsey-multiplicity",
+   "constants": 5,
+   "integer_valued": 0,
+   "exact": 0,
+   "gap": 0,
+   "one_side_only": 0,
+   "bounds_since_2025": 24,
+   "of_them_naming_an_ai": 6,
+   "newest_bound": "2026-12-11"
   },
   {
    "family": "sphere-packing",
@@ -580,7 +602,7 @@
   },
   {
    "month": "2026-08",
-   "sources_giving_a_bound": 41,
+   "sources_giving_a_bound": 43,
    "of_them_naming_an_ai": 7
   },
   {
@@ -590,18 +612,18 @@
   },
   {
    "month": "2026-10",
-   "sources_giving_a_bound": 93,
-   "of_them_naming_an_ai": 15
+   "sources_giving_a_bound": 100,
+   "of_them_naming_an_ai": 17
   },
   {
    "month": "2026-11",
-   "sources_giving_a_bound": 75,
-   "of_them_naming_an_ai": 10
+   "sources_giving_a_bound": 85,
+   "of_them_naming_an_ai": 11
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 25,
-   "of_them_naming_an_ai": 8
+   "sources_giving_a_bound": 35,
+   "of_them_naming_an_ai": 11
   }
  ],
  "open_constants": 787
