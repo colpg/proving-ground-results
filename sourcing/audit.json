@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-17",
- "ledger_entries": 1278,
+ "read_on": "2026-12-18",
+ "ledger_entries": 1279,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -457,7 +457,7 @@
    "open_questions": 1,
    "known_results": 123,
    "open_questions_answered": 0,
-   "known_results_answered": 75,
+   "known_results_answered": 76,
    "open_ids": [
     [
      "three_of_six_proved",
@@ -1704,7 +1704,7 @@
  },
  "levels_answered": {
   "warm-up": 72,
-  "solid": 169,
+  "solid": 170,
   "hard": 424,
   "open": 110
  },
@@ -1713,6 +1713,6 @@
   "open_questions": 389,
   "known_results": 677,
   "open_questions_answered": 239,
-  "known_results_answered": 536
+  "known_results_answered": 537
  }
 }
