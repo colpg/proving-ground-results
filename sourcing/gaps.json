@@ -1,6 +1,6 @@
 {
- "registry_commit": "d8deb56eca6a9b4ad8c5580cbd9a3495b6b9f071",
- "read_on": "2026-12-18",
+ "registry_commit": "2c31a220eb37ba71a8dc1e6a85135c487e6c778a",
+ "read_on": "2026-12-19",
  "families": [
   {
    "family": "covering-code",
@@ -59,13 +59,13 @@
   },
   {
    "family": "ramsey",
-   "constants": 74,
-   "integer_valued": 74,
+   "constants": 75,
+   "integer_valued": 75,
    "exact": 9,
-   "gap": 60,
-   "one_side_only": 5,
-   "bounds_since_2025": 21,
-   "of_them_naming_an_ai": 17,
+   "gap": 62,
+   "one_side_only": 4,
+   "bounds_since_2025": 37,
+   "of_them_naming_an_ai": 21,
    "newest_bound": "2026-12-16"
   },
   {
@@ -661,14 +661,14 @@
   },
   {
    "month": "2026-11",
-   "sources_giving_a_bound": 114,
+   "sources_giving_a_bound": 117,
    "of_them_naming_an_ai": 40
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 42,
-   "of_them_naming_an_ai": 17
+   "sources_giving_a_bound": 55,
+   "of_them_naming_an_ai": 21
   }
  ],
- "open_constants": 1048
+ "open_constants": 1049
 }

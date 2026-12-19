@@ -647,8 +647,8 @@
    "status_checks": [
     {
      "where": "OEIS A400065: the entry, its revision and links",
-     "read_on": "2026-12-04",
-     "found": "95 terms, revision 9 of 2026-11-24, nothing later"
+     "read_on": "2026-12-19",
+     "found": "95 terms, revision 9 of 2026-11-24, nothing later; its one link is to Erdős problem 360"
     },
     {
      "where": "erdosproblems.com, problem 360, its thread and its data repository",
