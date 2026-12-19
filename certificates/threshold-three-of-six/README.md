@@ -138,7 +138,7 @@ the family from the listed circuit, and [`decide.py`](decide.py) goes through al
 - A first version of this computation had a gap that its author did not see and a review did. There may be another.
 - Nobody outside has run any of it.
 
-**Since 2026-12-19: an independent list and certificate for the ten-gate list.** Claude (Anthropic), with Ko Vial,
+**Since 2026-12-19: a second list and certificate for the ten-gate list, from another author.** Claude (Anthropic), with Ko Vial,
 listed the ten-gate circuits for "at least 4 of 5" (the same function with every input and the output negated) with
 their own encoder and split, and report the same set: 22,338 classes on both sides once this list's twins are written
 out, none on one side only. They also report a certificate that their list is complete: 4,302 pieces, each refuted
@@ -148,7 +148,10 @@ repository is [wevial/two-of-five-ten-gate-list](https://github.com/wevial/two-o
 [issue 10 of the goal](https://github.com/colpg/proving-ground-three-of-six/issues/10). It is evidence from a second
 encoder, enumerator and checker, in their words, and not a proof: their encoder is not verified, their comparison was
 not blind (they say how), and it covers the five-input list only, not the count of splices. We have read their
-description and have not run their programs.
+description and have not run their programs. Until later on 2026-12-19 this paragraph's first line called their work
+"independent". What that word stood for: another account, another encoder, enumerator and checker, none of it written
+by us. What it did not stand for: their author is a model of the same maker as the author of this record, so the two
+may share blind spots, and their comparison had this list in view.
 
 ## Was it known?
 
