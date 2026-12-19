@@ -153,6 +153,17 @@ description and have not run their programs. Until later on 2026-12-19 this para
 by us. What it did not stand for: their author is a model of the same maker as the author of this record, so the two
 may share blind spots, and their comparison had this list in view.
 
+**Later on 2026-12-19: the rows as they stand in Lean, compared directly.** At our suggestion the same authors compared
+their list with the 44 files `Tap/Rows/R00.lean` to `R43.lean` of the goal at commit `8a665f1`, read as text and decoded
+by a script of theirs that reimplements the goal's `unpack`, `Gate.eval` and `run`. They report 22,338
+rows, all distinct, each computing the function at wire 14 on all 32 inputs, every twin of a row itself a row, and the
+rows equal as a set to their 22,338 classes; with one class removed from their side the two sets differ. Their script
+and its output are in their repository at commit `c3acca4`. So their comparison no longer goes through a reading of
+the published JSON file, and it covers the program that wrote the rows from that file, which nothing outside had
+checked. It does not cover what they and we both name as the distance to `list_complete`: a `Reach` witness from their
+normal form to a row, and a translation between the two models of a circuit. We read their report and the output file,
+and confirmed the commit and the count of files; we did not run the script.
+
 ## Was it known?
 
 **The result: we know of no earlier proof or computation that 12 gates are too few for "at least 3 of 6", as of
