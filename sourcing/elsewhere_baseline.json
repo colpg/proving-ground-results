@@ -50,11 +50,11 @@
   },
   "lts-issue-169374": {
    "value": {
-    "state": "open",
-    "comments": 0
+    "state": "closed",
+    "comments": 1
    },
-   "words": "open, 0 comment(s)",
-   "read_on": "2026-12-06"
+   "words": "closed, 1 comment(s)",
+   "read_on": "2026-12-20"
   },
   "github-circuit-improvement": {
    "value": {
