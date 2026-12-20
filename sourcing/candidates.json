@@ -64,9 +64,9 @@
      "found": "{gap} constants of this family with the best lower bound below the best upper bound"
     },
     {
-     "where": "the table of largest known graphs kept by Francesc Comellas, which says it was last changed on December 13, 2026",
-     "read_on": "2026-12-14",
-     "found": "of the 26 pairs offered it covers 22, and it agrees with the registry for all 22, degree 5 and diameter 3 included (76 vertices in both now); none of the 26 thresholds is reached, by the goal's own comparison run by hand today"
+     "where": "the table of largest known graphs kept by Francesc Comellas, which its server says was last changed on 2026-12-19",
+     "read_on": "2026-12-20",
+     "found": "of the 26 pairs offered it covers 22. On 2026-12-19 it listed 180 and 256 vertices for degrees 7 and 8 at diameter 3, under D. Yugeswardeenoo with the date 18 December 2026, where the registry lists 176 and 253; its page for diameter 3 did not yet describe either graph. The goal withdrew its two problems for those pairs that day and now asks for more than 180 and more than 256. None of the 26 thresholds now offered is reached in the table or in the registry, by the goal's own comparison run on 2026-12-20"
     },
     {
      "where": "Left to Solve, search for degree diameter",
