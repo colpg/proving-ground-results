@@ -1,6 +1,6 @@
 {
- "registry_commit": "2c31a220eb37ba71a8dc1e6a85135c487e6c778a",
- "read_on": "2026-12-19",
+ "registry_commit": "1e83f5e71666296e64e27e6d056de98c50cc5958",
+ "read_on": "2026-12-20",
  "families": [
   {
    "family": "covering-code",
@@ -9,7 +9,7 @@
    "exact": 38,
    "gap": 161,
    "one_side_only": 12,
-   "bounds_since_2025": 70,
+   "bounds_since_2025": 72,
    "of_them_naming_an_ai": 6,
    "newest_bound": "2026-12-05"
   },
@@ -651,7 +651,7 @@
   },
   {
    "month": "2026-09",
-   "sources_giving_a_bound": 61,
+   "sources_giving_a_bound": 62,
    "of_them_naming_an_ai": 12
   },
   {

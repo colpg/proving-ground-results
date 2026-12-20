@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-19",
- "ledger_entries": 1279,
+ "read_on": "2026-12-20",
+ "ledger_entries": 1282,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -117,8 +117,8 @@
   },
   {
    "goal": "degree-diameter",
-   "problems": 29,
-   "open_questions": 27,
+   "problems": 31,
+   "open_questions": 29,
    "known_results": 2,
    "open_questions_answered": 0,
    "known_results_answered": 2,
@@ -220,11 +220,19 @@
      false
     ],
     [
+     "dd_7_3_gt_180",
+     false
+    ],
+    [
      "dd_8_2_gt_57",
      false
     ],
     [
      "dd_8_3_gt_253",
+     false
+    ],
+    [
+     "dd_8_3_gt_256",
      false
     ],
     [
@@ -1700,7 +1708,7 @@
   "warm-up": 72,
   "solid": 200,
   "hard": 597,
-  "open": 197
+  "open": 199
  },
  "levels_answered": {
   "warm-up": 72,
@@ -1709,8 +1717,8 @@
   "open": 110
  },
  "totals": {
-  "problems": 1066,
-  "open_questions": 389,
+  "problems": 1068,
+  "open_questions": 391,
   "known_results": 677,
   "open_questions_answered": 239,
   "known_results_answered": 537
