@@ -41,12 +41,13 @@
   "arxiv-subset-sums": {
    "value": {
     "newest": [
+     "2612.29654",
      "2104.14766",
      "1205.0631"
     ]
    },
-   "words": "newest: 2104.14766 Subset sums, completeness and colorings; 1205.0631 Expanders graphs and sieving in combinatorial structures",
-   "read_on": "2026-12-03"
+   "words": "newest: 2612.29654 Division-Free Resultants, All-Density Modular Subset-Sum, an; 2104.14766 Subset sums, completeness and colorings; 1205.0631 Expanders graphs and sieving in combinatorial structures",
+   "read_on": "2026-12-21"
   },
   "lts-issue-169374": {
    "value": {
