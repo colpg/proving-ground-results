@@ -164,6 +164,46 @@ checked. It does not cover what they and we both name as the distance to `list_c
 normal form to a row, and a translation between the two models of a circuit. We read their report and the output file,
 and confirmed the commit and the count of files; we did not run the script.
 
+**Since 2026-12-23: two more five-input lists, beside this record and not part of it.** The same authors asked for
+them in [issue 8 of the goal on symmetric functions](https://github.com/colpg/proving-ground-symmetric-circuits/issues/8)
+(their comment of 2026-12-23), to compare with lists of their own. Nothing in the result above uses them.
+
+| File | Function | Circuits in the file | Kinds once every twin is written out | SHA-256 |
+|---|---|---|---|---|
+| [`list_0_or_3_of_5.json`](list_0_or_3_of_5.json) | 0 or 3 of 5 inputs are true | 668 | 668 | `9000e56bbe4536c62b6631173176638690b8d3f2403a0250ce2b92abc482fbf4` |
+| [`list_exactly_1_of_5.json`](list_exactly_1_of_5.json) | exactly 1 of 5 inputs is true | 20,716 | 26,550 | `cfe4902c5c7e3e8122bba1efeb7bd0e42cb99197bf9ce959e505ed7a85845491` |
+
+A file holds one circuit of each family of twins, as `list_at_least_2_of_5.json` does: twins (see "Twins" above) are
+different kinds, and `twins` in `splice.py` writes a family out from its one listed member. The first list has no
+twins beside it; the second has 5,834. In the files, `family` and `r` name the function as `splice.py` does: `mod3`
+with `r` 0 is "the number of true inputs leaves remainder 0 when divided by 3", and `sym` with `r` 2 is the function
+whose value on j true inputs is bit j of 2, which is "exactly one".
+
+The two lists were made in the same way as `list_at_least_2_of_5.json`, in runs of 2026-12-01 in the same scratch
+repository: [46693968494](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46693968494) for "0 or 3 of
+5" and [46717782856](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46717782856) for "exactly 1 of
+5". Both read "cancelled" there: each was stopped with parts still open, and run
+[46722858312](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46722858312) did the parts that
+remained. What was collected from those runs on 2026-12-02 says 240 of 240 parts for each list (4,930 and 10,625
+pieces), and marks each list complete and certified, as the two files say of themselves. For
+`list_at_least_2_of_5.json` this directory has the file of pieces, `parts.json`. For these two lists no such file
+is published, so that they are complete cannot be checked from here.
+
+`python3 list_check.py list_exactly_1_of_5.json` (or another list) checks what can be checked from a list alone:
+that each circuit has ten gates and computes the function the file names on all 32 inputs, that no two are of one
+kind, and that no two are twins of each other. It prints the count with twins. It does not check that a list is
+complete. Before these files were published, a reviewer (another run of the model that wrote this record, so not
+an outside check) counted the kinds again with a program of its own that rewrites circuits and compares no wire
+functions, and found the same four counts.
+
+On 2026-12-22 we compared these two lists with three lists of theirs, in
+[wevial/two-of-five-ten-gate-list](https://github.com/wevial/two-of-five-ten-gate-list) at commit `c4159f9`, kind by
+kind with `canonical_exact` of `splice.py` and every twin on our side written out: their "0 or 3 of 5" as it
+stands, and their "2 or 5 of 5" and "exactly 4 of 5" with every input negated first. It found 668, 668 and 26,550
+kinds on both sides, none on one side only. That comparison is ours, its script is not published, and we ran
+nothing of theirs. In the same comment they say they will compare from their side with a canonical form of their
+own.
+
 ## Was it known?
 
 **The result: we know of no earlier proof or computation that 12 gates are too few for "at least 3 of 6", as of
@@ -206,6 +246,7 @@ SPLICE_FAMILY=thr python3 decide.py list_at_least_2_of_5.json thr 6 2 0 state_62
 ```
 
 try every splice again, of every listed circuit and its twins. `python3 selftest_twins.py` runs the review's example.
+`python3 list_check.py list_at_least_2_of_5.json` checks the list itself, without a claim that it is complete.
 `python3 count_splices.py` counts the splices of every listed circuit and its twins from the wiring alone, without
 evaluating a circuit, and compares the total with [`decisions.json`](decisions.json): the count for one circuit depends only
 on how many places read each of its wires. It was added on 2026-12-02 after a reader, gigawatt, asked how the total is made.
