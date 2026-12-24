@@ -204,6 +204,23 @@ kinds on both sides, none on one side only. That comparison is ours, its script 
 nothing of theirs. In the same comment they say they will compare from their side with a canonical form of their
 own.
 
+On 2026-12-23 they did (their comment of that day on the same issue). Their script is
+`circuits/sym6/lift6_xcheck_pg2.py` in the same repository at commit `12addb5`, and its output is
+`results/lift6_xcheck_pg2.out` there. As they describe it, it uses none of our code: it reads the two files at
+`1ec5e65` and checks their SHA-256 values, evaluates every circuit on all 32 inputs, fills each table entry that no
+input reaches both ways to write out the twins, negates every input where the mirror function is wanted, and compares
+with a list of theirs under a canonical form of their own (`lift6.canon`). It reports 668, 668 and 26,550 kinds on
+both sides and none on one side only, and, as a control, that the sets differ once one kind is removed from their
+side. It also reports that 5,130 of the 20,716 circuits in `list_exactly_1_of_5.json` have a table entry no input
+reaches, and none of the 668 in `list_0_or_3_of_5.json`; we counted both again from the two files and found 5,130 and
+0. We read their comment and the output file, and did not run their script.
+
+What the two comparisons show and what they do not, as their comment puts it: neither side is missing a kind the
+other found. Equal sets do not show that a list is complete, because a circuit that both enumerations missed
+would not show. They say that their "exactly 4 of 5" list has a certificate of the kind described above for "at
+least 4 of 5", in a repository of theirs that is not published, and that their two lists for counting modulo 3 have
+none. Ours have none that can be checked from here, as said above.
+
 ## Was it known?
 
 **The result: we know of no earlier proof or computation that 12 gates are too few for "at least 3 of 6", as of
