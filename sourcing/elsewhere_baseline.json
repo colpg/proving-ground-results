@@ -3,15 +3,15 @@
   "lts-latin-imbalance": {
    "value": {
     "solved": false,
-    "steps": 8,
+    "steps": 12,
     "steps_solved": [
      "aist-latin-square-imbalance-1-mod-3.R1.H1",
      "aist-latin-square-imbalance-1-mod-3.R1.H2.R1.H1",
      "aist-latin-square-imbalance-1-mod-3.R1.H2.R2.H1"
     ]
    },
-   "words": "open there; 8 steps filed, 3 of them proved",
-   "read_on": "2026-12-14"
+   "words": "open there; 12 steps filed, 3 of them proved",
+   "read_on": "2026-12-26"
   },
   "arxiv-latin-imbalance": {
    "value": {
