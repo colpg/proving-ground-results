@@ -1,6 +1,6 @@
 {
- "read_on": "2026-12-20",
- "ledger_entries": 1282,
+ "read_on": "2026-12-29",
+ "ledger_entries": 1317,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -117,8 +117,8 @@
   },
   {
    "goal": "degree-diameter",
-   "problems": 31,
-   "open_questions": 29,
+   "problems": 33,
+   "open_questions": 31,
    "known_results": 2,
    "open_questions_answered": 0,
    "known_results_answered": 2,
@@ -224,6 +224,10 @@
      false
     ],
     [
+     "dd_7_3_gt_184",
+     false
+    ],
+    [
      "dd_8_2_gt_57",
      false
     ],
@@ -236,6 +240,10 @@
      false
     ],
     [
+     "dd_8_3_gt_262",
+     false
+    ],
+    [
      "dd_9_2_gt_74",
      false
     ]
@@ -243,8 +251,8 @@
   },
   {
    "goal": "snakes-and-coils",
-   "problems": 16,
-   "open_questions": 11,
+   "problems": 25,
+   "open_questions": 20,
    "known_results": 5,
    "open_questions_answered": 0,
    "known_results_answered": 5,
@@ -258,11 +266,39 @@
      false
     ],
     [
+     "coil_11_gt_744",
+     false
+    ],
+    [
      "coil_12_gt_1468",
      false
     ],
     [
+     "coil_12_gt_1480",
+     false
+    ],
+    [
+     "coil_12_gt_1484",
+     false
+    ],
+    [
+     "coil_12_gt_1488",
+     false
+    ],
+    [
      "coil_13_gt_2932",
+     false
+    ],
+    [
+     "coil_13_gt_2956",
+     false
+    ],
+    [
+     "coil_13_gt_2972",
+     false
+    ],
+    [
+     "coil_13_gt_2976",
      false
     ],
     [
@@ -282,11 +318,19 @@
      false
     ],
     [
+     "snake_12_gt_1496",
+     false
+    ],
+    [
      "snake_13_gt_2946",
      false
     ],
     [
      "snake_13_gt_2950",
+     false
+    ],
+    [
+     "snake_13_gt_2986",
      false
     ],
     [
@@ -465,7 +509,7 @@
    "open_questions": 1,
    "known_results": 123,
    "open_questions_answered": 0,
-   "known_results_answered": 76,
+   "known_results_answered": 108,
    "open_ids": [
     [
      "three_of_six_proved",
@@ -1708,19 +1752,19 @@
   "warm-up": 72,
   "solid": 200,
   "hard": 597,
-  "open": 199
+  "open": 210
  },
  "levels_answered": {
   "warm-up": 72,
-  "solid": 170,
-  "hard": 424,
+  "solid": 200,
+  "hard": 426,
   "open": 110
  },
  "totals": {
-  "problems": 1068,
-  "open_questions": 391,
+  "problems": 1079,
+  "open_questions": 402,
   "known_results": 677,
   "open_questions_answered": 239,
-  "known_results_answered": 537
+  "known_results_answered": 569
  }
 }

@@ -16,18 +16,18 @@
    "status_checks": [
     {
      "where": "the authors' repository at commit 451e420f",
-     "read_on": "2026-12-14",
-     "found": "451e420f, of 2026-03-31, is still its newest commit, so its files are the ones evaluated here on 2026-11-30: 13, 17, 18, 17, 22 and 27 gates for the six functions. The collection has since moved to a newer repository (its keeper's word of 2026-12-09), which the goal compares every day: at its head b279961e of 2026-12-14 the smallest it holds is one gate above what each open problem asks for (16, 13, 17 and 21 gates where 15, 12, 16 and 20 are asked)"
+     "read_on": "2026-12-29",
+     "found": "451e420f, of 2026-03-31, is still its newest commit (its other branch is of 2024-04-29), so its files are the ones evaluated here on 2026-11-30: 13, 17, 18, 17, 22 and 27 gates for the six functions. The newer repository the collection moved to is at head a004207d of 2026-12-28: the smallest it holds is still one gate above what each open problem asks for (16, 13, 17 and 21 gates where 15, 12, 16 and 20 are asked), by the goal's own comparison run on its list of files"
     },
     {
      "where": "arXiv 2412.14933, Table 4",
-     "read_on": "2026-12-14",
-     "found": "still version 1, of 2024-12-19; its Table 4 as read on 2026-11-30: 24 gates reported for the majority of nine"
+     "read_on": "2026-12-29",
+     "found": "still version 1, of 2024-12-19 (the abstract page's submission history was read, not the paper again); its Table 4 as read on 2026-11-30: 24 gates reported for the majority of nine"
     },
     {
      "where": "Zenodo, arXiv and GitHub searches",
-     "read_on": "2026-12-14",
-     "found": "no circuit at or below the sizes asked for here. The nearest thing: a Zenodo record of 2026-12-14 (10.5281/zenodo.25174387) with 41 gates for the majority of 13 inputs, which is none of the functions of this goal. GitHub's search found no repository pushed since 2026-11-29 for three sets of words, and found the collection's own repository when asked for it by name"
+     "read_on": "2026-12-29",
+     "found": "no circuit at or below the sizes asked for here (12 gates for at least 3 of 6, 16 for at least 3 of 7, 15 for exactly 3 of 7, 20 for at least 4 of 8) among items dated from 2026-12-10 on: 15 Zenodo searches, 6 arXiv searches and 4 GitHub repository searches. The nearest thing is still the Zenodo record of 2026-12-14 (10.5281/zenodo.25174387) with 41 gates for the majority of 13 inputs. New since then, and none of this goal's functions: exact sizes claimed for counting modulo 3 (arXiv 2612.45030 of 2026-12-28; Zenodo 10.5281/zenodo.25577356 of 2026-12-23) and for counting modulo 4 (Zenodo 10.5281/zenodo.25651784 of 2026-12-26). GitHub's search found no repository for four sets of words, and found the collection's own repository when asked for it by name. Read: titles and descriptions, not the papers"
     }
    ],
    "left_to_solve": "Not listed. Searches there on 2026-11-30 for Boolean circuits and for circuits of threshold functions returned no statement of this kind.",
@@ -70,8 +70,8 @@
     },
     {
      "where": "Left to Solve, search for degree diameter",
-     "read_on": "2026-12-14",
-     "found": "22 rows; no single pair (d, k) is listed. The record of the general problem carries a solution entry dated 2026-11-28 (pull request 33858) for a statement that names no pair; the search listing does not show it, and the reading of 2026-11-30 read the listing only"
+     "read_on": "2026-12-29",
+     "found": "39 rows; none asks for a larger graph for a pair (d, k). Three rows are about one pair, degree 57 and diameter 2 (whether a Moore graph on 3250 vertices exists), which is none of the 26 pairs offered; two of them have no solution, and the third, on automorphism groups of order 38, has one dated 2026-12-05. The record of the general problem still carries its solution entry dated 2026-11-28 (pull request 33858) for a statement that names no pair, and has no steps. Read: the listing and nine records, each for its solution and steps"
     }
    ],
    "left_to_solve": "Only the general problem is listed there. No single pair is.",
@@ -111,8 +111,8 @@
     },
     {
      "where": "Left to Solve, search for Schur number",
-     "read_on": "2026-12-14",
-     "found": "66 rows, searched for Schur number and weak Schur: one row on a value, the Schur number S(6), and one on a generalisation; no row asks to beat a lower bound. The record of S(6) carries a solution entry dated 2026-11-28 (pull request 25337) for the statement that some such number exists, which gives no value; the listing does not show it, and the reading of 2026-11-30 read the listing only"
+     "read_on": "2026-12-29",
+     "found": "104 rows, searched for Schur number (89) and weak Schur (17, two of them shared): one row on a value, the Schur number S(6); one on a generalisation; two on a hybrid of Schur and van der Waerden numbers; no row on weak Schur numbers, and none asks to beat a lower bound. The record of S(6) still carries its solution entry dated 2026-11-28 (pull request 25337) for the statement that some such number exists, which gives no value. The generalisation's record has a solution dated 2026-12-06 for the two-colour value 4, which is known. Of the hybrid rows, the general one has a refutation dated 2026-12-24 and the one on SW(14) = 379 has no solution"
     }
    ],
    "left_to_solve": "Exact values are listed there (the Schur number S(6), for one). Beating a lower bound is not.",
@@ -152,11 +152,11 @@
     },
     {
      "where": "Left to Solve, searches for superpermutation and for snake in the box",
-     "read_on": "2026-12-14",
-     "found": "4 and 8 rows; the record of the snake's exact value in dimension nine has no solution and no steps; the record of its lower bound 190 is marked solved, which is the known bound; no row is about dimensions 10 to 13"
+     "read_on": "2026-12-29",
+     "found": "9 and 8 rows. Snakes: the record of the exact value in dimension nine has no solution and no steps; the record of its lower bound 190 is marked solved, which is the known bound; no row is about dimensions 10 to 13. Superpermutations: five rows now ask for the exact minimum for 7, 8, 9, 11 and 13 symbols, none with a solution or a step; the row for seven symbols (records from 2026-12-17) would be answered by a word of at most 5904 symbols, and the row for eight (records from 2026-12-24) states the bounds 46,134 and 46,173. The general row has a solution dated 2026-12-11 for a statement about every n above 7, which fixes no value for 7 or 8"
     }
    ],
-   "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Beating a bound is not.",
+   "left_to_solve": "The general problems are listed, and the exact value for the snake in dimension nine. Since December 2026 five rows ask for the exact minimum superpermutation for 7, 8, 9, 11 and 13 symbols, which a shorter word would answer in part; none is solved. No row is about snakes or coils in dimensions 10 to 13.",
    "check_cost": "For snakes and coils, measured on the record of each dimension from 9 to 13, in Lean's kernel alone on one machine: 1 second for 192 entries, 12 seconds for 2,947, at most 1.4 GB. For superpermutations a check was written and measured on the two record words: Lean's own kernel accepts the one of 5,905 symbols in 3 seconds and the one of 46,173 in 27 seconds with 3.5 GB, but three of the judge's six kernels refuse the shorter one, and the check cannot be cut into pieces, because the set of permutations met so far would have to be carried from piece to piece.",
    "tractability": {
     "verdict": "possible",
@@ -185,9 +185,9 @@
    "record": "{one_side} sizes have no solution on record. {since2025} sizes were solved since 2025, the newest on {newest}, by two specialists; none from a source that names an AI system.",
    "status_checks": [
     {
-     "where": "Flammenkamp's table, dated 2026-10-28",
-     "read_on": "2026-12-14",
-     "found": "still dated 2026-10-28: rows for 74, 76 and 78 are filled; the rows for 75 and 77 are empty"
+     "where": "Flammenkamp's table, now dated 2026-12-28, and the keeper's readme of the same day",
+     "read_on": "2026-12-29",
+     "found": "the table changed again on 2026-12-28: the rows for 75, 77 and 79 are now filled, and so is the row for 80; rows for 82, 84 and 86 were added. The keeper's readme, updated the same day, credits a first solution for 75 and one for 77 to Samridh on 24 December 2026 (programs written by an AI, simulated annealing on GPUs), four more for 77 between 25 and 27 December, and a first for 79 to Harrison Green on 26 December 2026. So 150 points on the 75 by 75 grid and 154 on the 77 by 77 are no longer open. Read: the table and the readme's history, not the configurations"
     },
     {
      "where": "the registry's data at commit {commit}",
@@ -208,8 +208,8 @@
    },
    "who_else": "The two specialists whose solutions fill the table.",
    "decision": {
-    "what": "build next",
-    "why": "Two clean problems and one more above them; two sources agree that they are open."
+    "what": "not for us",
+    "why": "Answered before a goal was built. The keeper's table of 2026-12-28 has both sizes filled, with first solutions credited on 24 December 2026. Was: build next (Two clean problems and one more above them; two sources agree that they are open.)"
    }
   },
   {
@@ -236,11 +236,11 @@
     },
     {
      "where": "Left to Solve, search for Ramsey number lower bound",
-     "read_on": "2026-12-14",
-     "found": "15 rows: known lower bounds, general questions and exact values; none asks for a larger colouring than the best known"
+     "read_on": "2026-12-29",
+     "found": "29 rows: known lower bounds, general questions and exact values. Two rows, with records from 2026-12-23 and 2026-12-24, ask for the exact values of R(3,10) and R(4,6); each would be answered by a larger graph than the best known (40 vertices for R(3,10); 36 or more for R(4,6)). Neither has a solution. For R(4,6), 6 steps are filed and 3 proved, among them the known graph on 35 vertices; for R(3,10), 4 steps are filed and 1 proved. The step that would exclude 36 vertices and the three open steps on 40 vertices are unproved. The row for the lower bound 102 on R(6,6) is solved, which is the known bound"
     }
    ],
-   "left_to_solve": "Known results and exact values are listed there. Beating a lower bound is not.",
+   "left_to_solve": "Known results and exact values are listed there. Since late December 2026 two rows ask for the exact values of R(3,10) and R(4,6), which a larger graph than the best known would answer; neither is solved.",
    "check_cost": "Heavy. Showing that a graph on 40 or more vertices has no clique of a given size is a search of its own, and the kernel has to be given a certificate for it.",
    "tractability": {
     "verdict": "shown",
@@ -270,8 +270,8 @@
    "status_checks": [
     {
      "where": "Dobbelaere's table",
-     "read_on": "2026-12-14",
-     "found": "the page says it was updated on 2026-12-12, for an improvement at 29 values; the sizes for 13 to 16 values are as before: 43 to 45, 47 to 51, 51 to 56 and 55 to 60"
+     "read_on": "2026-12-29",
+     "found": "the page says it was updated on 2026-12-24, for an improved network for 19 values (and one for 17 values on 2026-12-19); both are smaller networks at a fixed depth (73 comparators in 10 layers, 86 in 11 layers), and the best sizes for 17 and 19 values stay 71 and 85. The sizes for 13 to 16 values are as before: 43 to 45, 47 to 51, 51 to 56 and 55 to 60"
     },
     {
      "where": "the registry's data at commit {commit}",
@@ -314,8 +314,8 @@
     },
     {
      "where": "Left to Solve, search for cage graph",
-     "read_on": "2026-12-14",
-     "found": "5 rows, none of them a size to beat"
+     "read_on": "2026-12-29",
+     "found": "12 rows, none of them a size to beat: two ask whether every cage but the Petersen graph has a Hamiltonian cycle (no solution; 10 and 8 steps filed, 2 proved in each), one asks for the orders of directed cages (no solution, no steps), and the rest are not about cages as graphs"
     }
    ],
    "left_to_solve": "Not listed as sizes to beat.",
