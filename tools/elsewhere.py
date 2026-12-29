@@ -49,7 +49,9 @@ def read(w):
         # an answer without its list of steps is no reading: it must never be counted as a list of no steps
         assert isinstance(d, dict) and isinstance(d.get("steps"), list), "the answer holds no list of steps (%d bytes, it begins %r)" % (len(raw.encode("utf-8")), raw[:80])
         steps = d["steps"]; solved = sorted(s["id"] for s in steps if s.get("solved"))
-        return {"solved": bool(d.get("solution")), "steps": len(steps), "steps_solved": solved}, "%s; %d steps filed, %d of them proved" % ("SOLVED there" if d.get("solution") else "open there", len(steps), len(solved))
+        # The number of steps FILED is in the words and not in the value that is compared: a step somebody filed settles nothing, the
+        # number changed three times on 2026-12-29 (15, 27, 23), and each change made this reading fail. What is watched: solved, and which steps are proved.
+        return {"solved": bool(d.get("solution")), "steps_solved": solved}, "%s; %d steps filed, %d of them proved" % ("SOLVED there" if d.get("solution") else "open there", len(steps), len(solved))
     if k == "oeis":
         d = json.loads(fetch("https://oeis.org/search?q=id:%s&fmt=json" % w["sequence"], w["id"])); r = d[0] if isinstance(d, list) else d["results"][0]
         return {"revision": r["revision"], "terms": len(r["data"].split(","))}, "revision %s of %s, %d terms" % (r["revision"], r["time"][:10], len(r["data"].split(",")))
