@@ -1,6 +1,6 @@
 {
  "read_on": "2026-12-29",
- "ledger_entries": 1317,
+ "ledger_entries": 1319,
  "goals": [
   {
    "goal": "khrapchenko",
@@ -14,28 +14,11 @@
   {
    "goal": "mod3",
    "problems": 69,
-   "open_questions": 4,
-   "known_results": 65,
+   "open_questions": 0,
+   "known_results": 69,
    "open_questions_answered": 0,
    "known_results_answered": 35,
-   "open_ids": [
-    [
-     "exact_7_0",
-     false
-    ],
-    [
-     "exact_7_1",
-     false
-    ],
-    [
-     "low_7_0",
-     false
-    ],
-    [
-     "low_7_1",
-     false
-    ]
-   ]
+   "open_ids": []
   },
   {
    "goal": "circuit-records",
@@ -43,7 +26,7 @@
    "open_questions": 7,
    "known_results": 2,
    "open_questions_answered": 3,
-   "known_results_answered": 0,
+   "known_results_answered": 2,
    "open_ids": [
     [
      "ex3_7_le_15",
@@ -1751,20 +1734,20 @@
  "levels": {
   "warm-up": 72,
   "solid": 200,
-  "hard": 597,
-  "open": 210
+  "hard": 601,
+  "open": 206
  },
  "levels_answered": {
   "warm-up": 72,
   "solid": 200,
-  "hard": 426,
+  "hard": 428,
   "open": 110
  },
  "totals": {
   "problems": 1079,
-  "open_questions": 402,
-  "known_results": 677,
+  "open_questions": 398,
+  "known_results": 681,
   "open_questions_answered": 239,
-  "known_results_answered": 569
+  "known_results_answered": 571
  }
 }

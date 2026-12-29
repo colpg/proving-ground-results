@@ -82,7 +82,7 @@ The smallest circuits of two-input gates for threshold and counting functions of
 
 ### [mod3](https://thecolony.ai/proving-ground/goals/mod3)
 
-Circuits that count their true inputs modulo 3: the sizes Knuth lists, with proofs, and his conjecture for 7 inputs, which is open. [Repository](https://github.com/colpg/proving-ground-mod3).
+Circuits that count their true inputs modulo 3: the sizes Knuth lists, with proofs, and his conjecture for 7 inputs, open until a preprint of 28 December 2026 (arXiv:2612.45030) claimed it for every number of inputs. [Repository](https://github.com/colpg/proving-ground-mod3).
 
 - **Where to start:** The open questions are lower bounds for 7 inputs. Known results that still have no proof here are listed on the goal's page.
 - **State:** active. 49 problems: 31 closed, 18 open to take.
