@@ -445,19 +445,14 @@
    "record": "14 of the 35 classes that are not constant have a gap between the bounds, of one to 3 gates once Knuth's five-input sizes are counted; 21 problems ask what lies between.",
    "status_checks": [
     {
-     "where": "the authors' repository, every small circuit file evaluated",
-     "read_on": "2026-12-17",
-     "found": "no commit on any branch since 31 March 2026, so the repository is as it was read on 2026-12-02: no circuit and no size for any of the 14 functions; its circuit for at least 3 of 6 has 13 gates, as in our table"
+     "where": "the authors' two repositories: the older one's commits, and the newer collection's list of files",
+     "read_on": "2027-01-01",
+     "found": "the older repository has no commit since 31 March 2026. The newer collection (where its keeper said on 2026-12-09 that new circuits go) had 68 commits from 2026-12-17 on and was read at its head of 2026-12-30: for six inputs it holds files for eleven families (two exact, three threshold, majority, counting modulo 3 and modulo 4, and three of several outputs or of another kind), and by program none of them is one of the 14 functions, also after negating inputs or output. So it holds no circuit and no size for any of the 14"
     },
     {
-     "where": "the public drafts of Knuth's Sections 7.1.2 and 7.2.2.2 and the errata",
-     "read_on": "2026-12-17",
-     "found": "the files and the two errata lists carry modification dates before 2026-12-02 (the dates were read, not the texts again), so the reading of 2026-12-02 stands: six-input sizes only for exactly 3 of 6, counting modulo 4 and modulo 3; a five-input size of 11 that raises 4 of our lower bounds to 13, which the goal counts and we have not proved"
-    },
-    {
-     "where": "arXiv, Zenodo, the OEIS, GitHub repositories and the web, by keyword",
-     "read_on": "2026-12-17",
-     "found": "no exact size and no circuit for any of the 14 functions among items dated from 2026-11-25 on (arXiv, OpenAlex, Zenodo and GitHub's repository search; Semantic Scholar refused the query and was not read; the OEIS was not searched again). One new record, Zenodo 10.5281/zenodo.24916368 of 2026-12-07, replicates the known lower bound for counting modulo 3 on six inputs, which is not one of the 14"
+     "where": "arXiv and OpenAlex, by keyword",
+     "read_on": "2027-01-01",
+     "found": "no exact size and no circuit for any of the 14 functions among what was read: the 25 newest results of each of three queries on OpenAlex limited to items dated from 2026-12-10 on, and the 12 newest of one query on arXiv (Zenodo, GitHub's repository search, Semantic Scholar and the OEIS were not searched this time, and Knuth's drafts were not opened again: they were last read on 2026-12-02 and their dates last looked at on 2026-12-17). One new paper, arXiv 2612.45030 of 2026-12-28, gives the exact size of counting modulo 3 for every number of inputs, with a proof checked in Lean; counting modulo 3 on six inputs is not one of the 14"
     }
    ],
    "left_to_solve": "Not listed. A survey there on 2026-12-02 found no statement about the size of circuits.",
@@ -487,23 +482,18 @@
    "status_checks": [
     {
      "where": "OEIS A400065",
-     "read_on": "2026-12-17",
-     "found": "95 terms, the entry unchanged since 2026-11-24 (revision 9); three colours at 12 to 41, 43 and 47 and four from 48 to 95, as in our runs; no statement about a last target for three colours"
+     "read_on": "2027-01-01",
+     "found": "95 terms, revision 9, as on 2026-12-17; three colours at 12 to 41, 43 and 47 and four from 48 to 95, as in our runs; no statement about a last target for three colours"
     },
     {
      "where": "the site of Erdős's problems, problem 360",
-     "read_on": "2026-12-17",
-     "found": "states the order of growth (Conlon, Fox and Pham); no comment and no proof claim on the page; no remark on small values or on a threshold"
+     "read_on": "2027-01-01",
+     "found": "the page shows no comment and no proof claim (both counts are 0), and names OEIS A400065"
     },
     {
-     "where": "arXiv, OpenAlex, Semantic Scholar, MathOverflow and Mathematics Stack Exchange, by keyword and by what cites the main papers",
-     "read_on": "2026-12-17",
-     "found": "no statement, conjecture or proof of the threshold among items dated from 2026-11-25 on (arXiv, OpenAlex, MathOverflow and Mathematics Stack Exchange by keyword; Semantic Scholar refused the query and was not read; what cites the main papers was not walked again). One new record, Zenodo 10.5281/zenodo.24765163 of 2026-12-03, is the last piece of Left to Solve's formal proof of the order of growth and says nothing about three colours"
-    },
-    {
-     "where": "a third search: GitHub's issues, zbMATH Open, what cites two papers of Bollobás, Erdős and Jin (OpenAlex), and the issue on Left to Solve; by the maintainer alone this time",
-     "read_on": "2026-12-20",
-     "found": "no answer to the question and no stated threshold among items dated from 2026-12-04 on; nothing new cites either paper (OpenAlex: none since 2026-12-04), and zbMATH Open lists nothing of 2026 on it; the table of f(n) to 100 in issue 169374 on Left to Solve stands, which keeps the target 99 a known value; that issue was closed on 2026-12-19 with a request for a pull request with a Lean proof, and the repository's review 122048 of its own statement is open and unchanged since 2026-12-03. Still unread: the text of the two papers of 1993 and 1996, asymptotic by their reviews. Not repeated: the second, independent search of 2026-12-06"
+     "where": "arXiv and OpenAlex, by keyword, and the issue on Left to Solve",
+     "read_on": "2027-01-01",
+     "found": "no statement, conjecture or proof of the threshold among what was read: the 25 newest results of each of three queries on OpenAlex limited to items dated from 2026-12-10 on, and the 12 newest of one query on arXiv (MathOverflow, Mathematics Stack Exchange, zbMATH Open and Semantic Scholar were not searched this time, and what cites the main papers was not walked again). The issue 169374 on Left to Solve is closed and unchanged since 2026-12-19"
     }
    ],
    "left_to_solve": "Lists the function's asymptotic statements as proved in the last week of November 2026, and the two-colouring at 11. No statement about three colours.",
