@@ -1,5 +1,5 @@
 {
- "read_on": "2026-12-29",
+ "read_on": "2027-01-01",
  "ledger_entries": 1319,
  "goals": [
   {
@@ -22,9 +22,9 @@
   },
   {
    "goal": "circuit-records",
-   "problems": 9,
-   "open_questions": 7,
-   "known_results": 2,
+   "problems": 16,
+   "open_questions": 9,
+   "known_results": 7,
    "open_questions_answered": 3,
    "known_results_answered": 2,
    "open_ids": [
@@ -35,6 +35,14 @@
     [
      "ex3_7_le_16",
      true
+    ],
+    [
+     "maj7_le_15",
+     false
+    ],
+    [
+     "maj9_le_22",
+     false
     ],
     [
      "thr3_6_le_12",
@@ -324,14 +332,26 @@
   },
   {
    "goal": "schur-numbers",
-   "problems": 18,
-   "open_questions": 14,
+   "problems": 23,
+   "open_questions": 19,
    "known_results": 4,
    "open_questions_answered": 0,
    "known_results_answered": 4,
    "open_ids": [
     [
      "schur_10_ge_62374",
+     false
+    ],
+    [
+     "schur_10_ge_62389",
+     false
+    ],
+    [
+     "schur_10_ge_63815",
+     false
+    ],
+    [
+     "schur_10_ge_65579",
      false
     ],
     [
@@ -355,11 +375,19 @@
      false
     ],
     [
+     "schur_9_ge_19790",
+     false
+    ],
+    [
      "weak_10_ge_75994",
      false
     ],
     [
      "weak_10_ge_76337",
+     false
+    ],
+    [
+     "weak_10_ge_79159",
      false
     ],
     [
@@ -1732,10 +1760,10 @@
   }
  ],
  "levels": {
-  "warm-up": 72,
-  "solid": 200,
+  "warm-up": 74,
+  "solid": 203,
   "hard": 601,
-  "open": 206
+  "open": 213
  },
  "levels_answered": {
   "warm-up": 72,
@@ -1744,9 +1772,9 @@
   "open": 110
  },
  "totals": {
-  "problems": 1079,
-  "open_questions": 398,
-  "known_results": 681,
+  "problems": 1091,
+  "open_questions": 405,
+  "known_results": 686,
   "open_questions_answered": 239,
   "known_results_answered": 571
  }

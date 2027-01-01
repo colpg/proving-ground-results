@@ -1,6 +1,6 @@
 {
- "registry_commit": "fbe2d4dacbadde304acbab1dd7565c070fbb5e95",
- "read_on": "2026-12-29",
+ "registry_commit": "8432533bb6e560fc3112eb75d3b8eca62ece9416",
+ "read_on": "2027-01-01",
  "families": [
   {
    "family": "covering-code",
@@ -75,9 +75,9 @@
    "exact": 9,
    "gap": 62,
    "one_side_only": 4,
-   "bounds_since_2025": 38,
+   "bounds_since_2025": 40,
    "of_them_naming_an_ai": 21,
-   "newest_bound": "2026-12-16"
+   "newest_bound": "2026-12-23"
   },
   {
    "family": "admissible-tuple",
@@ -94,10 +94,10 @@
    "family": "covering-design",
    "constants": 203,
    "integer_valued": 203,
-   "exact": 156,
-   "gap": 46,
+   "exact": 157,
+   "gap": 45,
    "one_side_only": 1,
-   "bounds_since_2025": 10,
+   "bounds_since_2025": 11,
    "of_them_naming_an_ai": 4,
    "newest_bound": "2026-12-28"
   },
@@ -273,9 +273,9 @@
    "exact": 6,
    "gap": 3,
    "one_side_only": 0,
-   "bounds_since_2025": 39,
-   "of_them_naming_an_ai": 11,
-   "newest_bound": "2026-12-02"
+   "bounds_since_2025": 41,
+   "of_them_naming_an_ai": 12,
+   "newest_bound": "2026-12-23"
   },
   {
    "family": "cap-set",
@@ -339,9 +339,9 @@
    "exact": 0,
    "gap": 0,
    "one_side_only": 0,
-   "bounds_since_2025": 24,
+   "bounds_since_2025": 25,
    "of_them_naming_an_ai": 21,
-   "newest_bound": "2026-12-12"
+   "newest_bound": "2026-12-25"
   },
   {
    "family": "barnard-steinerberger",
@@ -350,9 +350,9 @@
    "exact": 0,
    "gap": 0,
    "one_side_only": 0,
-   "bounds_since_2025": 17,
+   "bounds_since_2025": 20,
    "of_them_naming_an_ai": 17,
-   "newest_bound": "2026-11-12"
+   "newest_bound": "2026-12-23"
   },
   {
    "family": "busy-beaver-ones",
@@ -678,7 +678,7 @@
   },
   {
    "month": "2026-10",
-   "sources_giving_a_bound": 115,
+   "sources_giving_a_bound": 116,
    "of_them_naming_an_ai": 28
   },
   {
@@ -688,9 +688,9 @@
   },
   {
    "month": "2026-12",
-   "sources_giving_a_bound": 87,
-   "of_them_naming_an_ai": 25
+   "sources_giving_a_bound": 94,
+   "of_them_naming_an_ai": 26
   }
  ],
- "open_constants": 1172
+ "open_constants": 1171
 }
